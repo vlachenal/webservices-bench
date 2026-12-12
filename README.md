@@ -143,7 +143,7 @@ You can consult results for my laptop configuration (Laptop Core i7-4510U, RAM 8
 
 You can consult results for my desktop configuration (Desktop Core i7 920, RAM 24GB, SSD, Tomcat 8.5 with APR) [here](https://github.com/vlachenal/webservices-bench/blob/master/results-desktop.md). Protocol Buffers results are only relevant for manual mapping: MapStruct and Dozer mappers have not been implemented (and throws exceptions).
 
-You can consult the comparison between this server and its C++ implementation ([webservices-bench-cpp](https://github.com/vlachenal/webservices-bench-cpp), on PostgreSQL, with CPU and memory monitoring) [here](results-java-vs-cpp.md) (laptop, AMD Ryzen 5 5600H) and [here](results-java-vs-cpp-desktop.md) (desktop, AMD Ryzen 7 7800X3D), up to 64 simultaneous calls [here](results-java-vs-cpp-desktop-scale.md). The gain of the AnCH SQL and JSON optimizations on the C++ server is measured [here](results-cpp-anch-optimizations-desktop.md).
+You can consult the comparison between this server and its C++ implementation ([webservices-bench-cpp](https://github.com/vlachenal/webservices-bench-cpp), on PostgreSQL, with CPU and memory monitoring) [here](results-java-vs-cpp.md) (laptop, AMD Ryzen 5 5600H) and [here](results-java-vs-cpp-desktop.md) (desktop, AMD Ryzen 7 7800X3D), up to 64 simultaneous calls [here](results-java-vs-cpp-desktop-scale.md). The gain of the AnCH SQL and JSON optimizations on the C++ server is measured [here](results-cpp-anch-optimizations-desktop.md). The full comparison with these optimizations is [here](results-java-vs-cpp-desktop-full.md).
 
 ## Conclusions
 

@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="186" viewBox="0 0 960 186" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" role="img">
+<title>CPU time (ms) per 1000 calls, 1 call at a time</title>
+<rect width="960" height="186" fill="#ffffff"/>
+<text x="0.0" y="18.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">CPU time (ms) per 1000 calls, 1 call at a time</text>
+<rect x="0.0" y="33.0" width="10.0" height="10.0" fill="#7c3aed" fill-opacity="1"></rect>
+<text x="15.0" y="42.0" font-size="12" fill="#6b7280" text-anchor="start" font-weight="normal">Server</text>
+<rect x="73.3" y="33.0" width="10.0" height="10.0" fill="#ca8a04" fill-opacity="1"></rect>
+<text x="88.3" y="42.0" font-size="12" fill="#6b7280" text-anchor="start" font-weight="normal">Client</text>
+<rect x="146.6" y="33.0" width="10.0" height="10.0" fill="#64748b" fill-opacity="1"></rect>
+<text x="161.6" y="42.0" font-size="12" fill="#6b7280" text-anchor="start" font-weight="normal">PostgreSQL</text>
+<text x="0.0" y="70.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">REST (JSON)</text>
+<line x1="112.0" y1="78.0" x2="112.0" y2="166.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="112.0" y="180.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">0</text>
+<line x1="166.0" y1="78.0" x2="166.0" y2="166.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="166.0" y="180.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">500</text>
+<line x1="220.0" y1="78.0" x2="220.0" y2="166.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="220.0" y="180.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">1 000</text>
+<line x1="274.0" y1="78.0" x2="274.0" y2="166.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="274.0" y="180.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">1 500</text>
+<text x="106.0" y="95.0" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal">C++</text>
+<rect x="112.0" y="82.0" width="18.1" height="18.0" fill="#7c3aed" fill-opacity="1"><title>C++: Server 168 ms, Client 107 ms, PostgreSQL 252 ms</title></rect>
+<rect x="130.1" y="82.0" width="11.6" height="18.0" fill="#ca8a04" fill-opacity="1"><title>C++: Server 168 ms, Client 107 ms, PostgreSQL 252 ms</title></rect>
+<rect x="141.7" y="82.0" width="27.2" height="18.0" fill="#64748b" fill-opacity="1"><title>C++: Server 168 ms, Client 107 ms, PostgreSQL 252 ms</title></rect>
+<text x="172.9" y="95.0" font-size="11" fill="#1f2937" text-anchor="start" font-weight="normal">527</text>
+<text x="106.0" y="123.0" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal">Java (manual)</text>
+<rect x="112.0" y="110.0" width="24.4" height="18.0" fill="#7c3aed" fill-opacity="1"><title>Java (manual): Server 226 ms, Client 750 ms, PostgreSQL 174 ms</title></rect>
+<rect x="136.4" y="110.0" width="81.0" height="18.0" fill="#ca8a04" fill-opacity="1"><title>Java (manual): Server 226 ms, Client 750 ms, PostgreSQL 174 ms</title></rect>
+<rect x="217.4" y="110.0" width="18.8" height="18.0" fill="#64748b" fill-opacity="1"><title>Java (manual): Server 226 ms, Client 750 ms, PostgreSQL 174 ms</title></rect>
+<text x="240.2" y="123.0" font-size="11" fill="#1f2937" text-anchor="start" font-weight="normal">1 150</text>
+<text x="106.0" y="151.0" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal">Java (MapStruct)</text>
+<rect x="112.0" y="138.0" width="24.8" height="18.0" fill="#7c3aed" fill-opacity="1"><title>Java (MapStruct): Server 230 ms, Client 773 ms, PostgreSQL 166 ms</title></rect>
+<rect x="136.8" y="138.0" width="83.5" height="18.0" fill="#ca8a04" fill-opacity="1"><title>Java (MapStruct): Server 230 ms, Client 773 ms, PostgreSQL 166 ms</title></rect>
+<rect x="220.3" y="138.0" width="17.9" height="18.0" fill="#64748b" fill-opacity="1"><title>Java (MapStruct): Server 230 ms, Client 773 ms, PostgreSQL 166 ms</title></rect>
+<text x="242.3" y="151.0" font-size="11" fill="#1f2937" text-anchor="start" font-weight="normal">1 169</text>
+<text x="320.0" y="70.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">Thrift (HTTP, compact)</text>
+<line x1="432.0" y1="78.0" x2="432.0" y2="166.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="432.0" y="180.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">0</text>
+<line x1="486.0" y1="78.0" x2="486.0" y2="166.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="486.0" y="180.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">500</text>
+<line x1="540.0" y1="78.0" x2="540.0" y2="166.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="540.0" y="180.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">1 000</text>
+<line x1="594.0" y1="78.0" x2="594.0" y2="166.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="594.0" y="180.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">1 500</text>
+<text x="426.0" y="95.0" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal">C++</text>
+<rect x="432.0" y="82.0" width="20.8" height="18.0" fill="#7c3aed" fill-opacity="1"><title>C++: Server 193 ms, Client 151 ms, PostgreSQL 232 ms</title></rect>
+<rect x="452.8" y="82.0" width="16.3" height="18.0" fill="#ca8a04" fill-opacity="1"><title>C++: Server 193 ms, Client 151 ms, PostgreSQL 232 ms</title></rect>
+<rect x="469.2" y="82.0" width="25.1" height="18.0" fill="#64748b" fill-opacity="1"><title>C++: Server 193 ms, Client 151 ms, PostgreSQL 232 ms</title></rect>
+<text x="498.2" y="95.0" font-size="11" fill="#1f2937" text-anchor="start" font-weight="normal">576</text>
+<text x="426.0" y="123.0" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal">Java (manual)</text>
+<rect x="432.0" y="110.0" width="26.4" height="18.0" fill="#7c3aed" fill-opacity="1"><title>Java (manual): Server 244 ms, Client 435 ms, PostgreSQL 163 ms</title></rect>
+<rect x="458.4" y="110.0" width="47.0" height="18.0" fill="#ca8a04" fill-opacity="1"><title>Java (manual): Server 244 ms, Client 435 ms, PostgreSQL 163 ms</title></rect>
+<rect x="505.3" y="110.0" width="17.6" height="18.0" fill="#64748b" fill-opacity="1"><title>Java (manual): Server 244 ms, Client 435 ms, PostgreSQL 163 ms</title></rect>
+<text x="526.9" y="123.0" font-size="11" fill="#1f2937" text-anchor="start" font-weight="normal">842</text>
+<text x="426.0" y="151.0" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal">Java (MapStruct)</text>
+<rect x="432.0" y="138.0" width="26.2" height="18.0" fill="#7c3aed" fill-opacity="1"><title>Java (MapStruct): Server 243 ms, Client 444 ms, PostgreSQL 168 ms</title></rect>
+<rect x="458.2" y="138.0" width="48.0" height="18.0" fill="#ca8a04" fill-opacity="1"><title>Java (MapStruct): Server 243 ms, Client 444 ms, PostgreSQL 168 ms</title></rect>
+<rect x="506.2" y="138.0" width="18.1" height="18.0" fill="#64748b" fill-opacity="1"><title>Java (MapStruct): Server 243 ms, Client 444 ms, PostgreSQL 168 ms</title></rect>
+<text x="528.3" y="151.0" font-size="11" fill="#1f2937" text-anchor="start" font-weight="normal">855</text>
+<text x="640.0" y="70.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">Protocol Buffers</text>
+<line x1="752.0" y1="78.0" x2="752.0" y2="166.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="752.0" y="180.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">0</text>
+<line x1="806.0" y1="78.0" x2="806.0" y2="166.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="806.0" y="180.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">500</text>
+<line x1="860.0" y1="78.0" x2="860.0" y2="166.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="860.0" y="180.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">1 000</text>
+<line x1="914.0" y1="78.0" x2="914.0" y2="166.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="914.0" y="180.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">1 500</text>
+<text x="746.0" y="95.0" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal">C++</text>
+<rect x="752.0" y="82.0" width="20.1" height="18.0" fill="#7c3aed" fill-opacity="1"><title>C++: Server 186 ms, Client 144 ms, PostgreSQL 240 ms</title></rect>
+<rect x="772.1" y="82.0" width="15.6" height="18.0" fill="#ca8a04" fill-opacity="1"><title>C++: Server 186 ms, Client 144 ms, PostgreSQL 240 ms</title></rect>
+<rect x="787.6" y="82.0" width="25.9" height="18.0" fill="#64748b" fill-opacity="1"><title>C++: Server 186 ms, Client 144 ms, PostgreSQL 240 ms</title></rect>
+<text x="817.6" y="95.0" font-size="11" fill="#1f2937" text-anchor="start" font-weight="normal">570</text>
+<text x="746.0" y="123.0" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal">Java (manual)</text>
+<rect x="752.0" y="110.0" width="22.7" height="18.0" fill="#7c3aed" fill-opacity="1"><title>Java (manual): Server 210 ms, Client 731 ms, PostgreSQL 151 ms</title></rect>
+<rect x="774.7" y="110.0" width="78.9" height="18.0" fill="#ca8a04" fill-opacity="1"><title>Java (manual): Server 210 ms, Client 731 ms, PostgreSQL 151 ms</title></rect>
+<rect x="853.6" y="110.0" width="16.3" height="18.0" fill="#64748b" fill-opacity="1"><title>Java (manual): Server 210 ms, Client 731 ms, PostgreSQL 151 ms</title></rect>
+<text x="873.9" y="123.0" font-size="11" fill="#1f2937" text-anchor="start" font-weight="normal">1 092</text>
+<text x="746.0" y="151.0" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal">Java (MapStruct)</text>
+<rect x="752.0" y="138.0" width="22.1" height="18.0" fill="#7c3aed" fill-opacity="1"><title>Java (MapStruct): Server 205 ms, Client 727 ms, PostgreSQL 175 ms</title></rect>
+<rect x="774.1" y="138.0" width="78.5" height="18.0" fill="#ca8a04" fill-opacity="1"><title>Java (MapStruct): Server 205 ms, Client 727 ms, PostgreSQL 175 ms</title></rect>
+<rect x="852.7" y="138.0" width="18.9" height="18.0" fill="#64748b" fill-opacity="1"><title>Java (MapStruct): Server 205 ms, Client 727 ms, PostgreSQL 175 ms</title></rect>
+<text x="875.6" y="151.0" font-size="11" fill="#1f2937" text-anchor="start" font-weight="normal">1 107</text>
+</svg>
