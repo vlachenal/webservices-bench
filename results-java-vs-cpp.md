@@ -1,6 +1,6 @@
 # Java vs C++ on PostgreSQL
 
-This campaign compares two complete stacks on the same PostgreSQL database:
+This campaign compares two complete stacks on the same PostgreSQL database, on a laptop (the same campaign on a desktop is in [results-java-vs-cpp-desktop.md](results-java-vs-cpp-desktop.md)):
 
 | | Server | Client |
 |---|---|---|

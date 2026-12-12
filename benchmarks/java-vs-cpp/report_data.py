@@ -2,12 +2,14 @@
 """Build data/*.csv from a bench.py run (medians of the repetitions of each test suite): results.json, idle.json, samples/*.csv, and calls.csv / windows.csv
 extracted from PostgreSQL with calls.sql and windows.sql.
 
-Usage: python3 report_data.py <run folder> <test suites comment prefix>"""
+Usage: python3 report_data.py <run folder> <test suites comment prefix>
+WSBENCH_REPORT=<name> writes data-<name>/*.csv instead of data/*.csv (results of another machine)."""
 import csv, json, os, re, statistics, sys
 
 RUN = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else 'run')
 PREFIX = (sys.argv[2] if len(sys.argv) > 2 else 'cmp') + '-'
-DATA = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data')
+REPORT = os.environ.get('WSBENCH_REPORT', '')
+DATA = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'data' + ('-' + REPORT if REPORT else ''))
 TICK = os.sysconf('SC_CLK_TCK')
 CALLS = 3003  # 1001 customers x (create, list, get)
 

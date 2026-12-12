@@ -1,11 +1,15 @@
 #!/usr/bin/env python3
 """Draw charts/*.svg from data/*.csv (no dependency: plain SVG).
 
-Usage: python3 make_charts.py"""
+Usage: python3 make_charts.py
+WSBENCH_REPORT=<name> draws charts-<name>/*.svg from data-<name>/*.csv (results of another machine)."""
 import csv, os
 from xml.sax.saxutils import escape
 
 DIR = os.path.dirname(os.path.abspath(__file__))
+REPORT = os.environ.get('WSBENCH_REPORT', '')
+DATA = f'{DIR}/data' + ('-' + REPORT if REPORT else '')
+CHARTS = f'{DIR}/charts' + ('-' + REPORT if REPORT else '')
 STACKS = ['C++', 'Java (manual)', 'Java (MapStruct)']
 STACK_COLORS = {'C++': '#2563eb', 'Java (manual)': '#ea580c', 'Java (MapStruct)': '#0d9488'}
 ROLE_COLORS = ['#7c3aed', '#ca8a04', '#64748b']  # server, client, PostgreSQL
@@ -16,7 +20,7 @@ TEXT, MUTED, GRID = '#1f2937', '#6b7280', '#e5e7eb'
 
 
 def load(name):
-    rows = list(csv.DictReader(open(f'{DIR}/data/{name}.csv')))
+    rows = list(csv.DictReader(open(f'{DATA}/{name}.csv')))
     for r in rows:
         for k, v in r.items():
             try:
@@ -75,7 +79,7 @@ class Svg:
             x += 15 + text_width(label) + 18
 
     def save(self, name):
-        with open(f'{DIR}/charts/{name}', 'w') as f:
+        with open(f'{CHARTS}/{name}', 'w') as f:
             f.write('\n'.join(self.parts + ['</svg>\n']))
 
 
@@ -220,7 +224,7 @@ def memory(suites, idle):
 
 
 if __name__ == '__main__':
-    os.makedirs(f'{DIR}/charts', exist_ok=True)
+    os.makedirs(CHARTS, exist_ok=True)
     suites, lat, idle = load('suites'), load('latencies'), load('idle')
     throughput(suites)
     latency(lat, 1)
@@ -230,4 +234,4 @@ if __name__ == '__main__':
     stacked(suites, 1, [('server_cpu_ms_per_1k', 'Server'), ('client_cpu_ms_per_1k', 'Client'), ('postgres_cpu_ms_per_1k', 'PostgreSQL')],
             'ms', 'CPU time (ms) per 1000 calls, 1 call at a time', 'cpu-1.svg')
     memory(suites, idle)
-    print('Charts written in', f'{DIR}/charts')
+    print('Charts written in', CHARTS)
