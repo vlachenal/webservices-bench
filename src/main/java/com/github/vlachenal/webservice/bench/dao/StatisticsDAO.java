@@ -48,7 +48,22 @@ public class StatisticsDAO {
 
   /** JDBC template */
   private JdbcTemplate jdbc;
+
+  /** Database engine specificities */
+  private final SQLDialect dialect;
   // Attributes -
+
+
+  // Constructors +
+  /**
+   * {@link StatisticsDAO} constructor
+   *
+   * @param dialect the database engine specificities
+   */
+  public StatisticsDAO(final SQLDialect dialect) {
+    this.dialect = dialect;
+  }
+  // Constructors -
 
 
   // Methods +
@@ -72,7 +87,7 @@ public class StatisticsDAO {
     Optional.ofNullable(testSuite).ifPresent(test -> {
       final UUID uuid = UUID.randomUUID();
       jdbc.update(INS_TEST_SUITE, ps -> {
-        ps.setObject(1, uuid);
+        ps.setObject(1, dialect.uuid(uuid));
         ps.setString(2, test.getClientCpu());
         ps.setString(3, test.getClientMemory());
         ps.setString(4, test.getClientJvmVersion());
@@ -109,7 +124,7 @@ public class StatisticsDAO {
       public void setValues(final PreparedStatement ps, final int i) throws SQLException {
         final CallDTO call = calls.get(i);
         ps.setInt(1, call.getSeq());
-        ps.setObject(2, uuid);
+        ps.setObject(2, dialect.uuid(uuid));
         ps.setString(3, call.getMethod());
         ps.setLong(4, call.getClientStart());
         ps.setLong(5, call.getServerStart());

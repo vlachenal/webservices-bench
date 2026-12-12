@@ -6,10 +6,11 @@
  */
 package com.github.vlachenal.webservice.bench.dao;
 
-import java.sql.Array;
 import java.sql.Connection;
 import java.sql.PreparedStatement;
 import java.sql.SQLException;
+import java.util.ArrayList;
+import java.util.Collections;
 import java.util.List;
 import java.util.UUID;
 
@@ -23,6 +24,7 @@ import org.springframework.jdbc.core.JdbcTemplate;
 import org.springframework.stereotype.Repository;
 import org.springframework.transaction.annotation.Transactional;
 
+import com.github.vlachenal.sql.ClauseMaker;
 import com.github.vlachenal.sql.Clauses;
 import com.github.vlachenal.sql.SQL;
 import com.github.vlachenal.sql.SQLQuery;
@@ -71,6 +73,9 @@ public class CustomerDAO {
 
   /** JDBC template */
   private JdbcTemplate jdbc;
+
+  /** Database engine specificities */
+  private final SQLDialect dialect;
   // Attributes -
 
 
@@ -80,10 +85,12 @@ public class CustomerDAO {
    *
    * @param phoneDAO the phone DAO to use
    * @param addressDAO the address DAO to use
+   * @param dialect the database engine specificities
    */
-  public CustomerDAO(final PhoneDAO phoneDAO, final AddressDAO addressDAO) {
+  public CustomerDAO(final PhoneDAO phoneDAO, final AddressDAO addressDAO, final SQLDialect dialect) {
     this.phoneDAO = phoneDAO;
     this.addressDAO = addressDAO;
+    this.dialect = dialect;
   }
   // Constructors -
 
@@ -109,7 +116,7 @@ public class CustomerDAO {
   public Boolean customerExists(final UUID customerId) {
     return jdbc.query(REQ_CUSTOMER_EXISTS, res -> {
       return res.next();
-    }, customerId);
+    }, dialect.uuid(customerId));
   }
 
   /**
@@ -120,7 +127,18 @@ public class CustomerDAO {
    * @return the customers
    */
   public List<CustomerDTO> search(final SearchRequestDTO request) {
-    final Array ids = request.getIds() == null ? null : jdbc.execute((final Connection conn) -> conn.createArrayOf("uuid", request.getIds().toArray()));
+    ClauseMaker idsClause = Clauses::equalsAny;
+    Object ids = null;
+    if(request.getIds() != null) {
+      if(dialect.isNativeUuid()) {
+        ids = jdbc.execute((final Connection conn) -> conn.createArrayOf("uuid", request.getIds().toArray()));
+      } else if(request.getIds().isEmpty()) {
+        return new ArrayList<>(); // same result as '= ANY(<empty array>)'
+      } else { // No array support: 'IN (?,?,...)' with bound values
+        idsClause = Clauses::in;
+        ids = new SQLQuery(String.join(",", Collections.nCopies(request.getIds().size(), "?")), new ArrayList<>(request.getIds()));
+      }
+    }
     final SQLQuery query = SQL.select().field("id").field("first_name").field("last_name")
         .from("Customer")
         .where(SQL.clauses("first_name", Clauses::like, request.getFirstName())
@@ -129,7 +147,7 @@ public class CustomerDAO {
                .and("birth_date", Clauses::equalsTo, request.getBirthDate())
                .and("birth_date", Clauses::greaterEquals, request.getBornAfter())
                .and("birth_date", Clauses::lesserEquals, request.getBornBefore())
-               .and("id", Clauses::equalsAny, ids))
+               .and("id", idsClause, ids))
         .build();
     return jdbc.query(query.getQuery(), (res, rowNum) -> new CustomerDTO(res.getString(1), res.getString(2), res.getString(3)), query.values());
   }
@@ -153,7 +171,7 @@ public class CustomerDAO {
         cust.setEmail(res.getString(5));
       }
       return cust;
-    }, customerId);
+    }, dialect.uuid(customerId));
     if(customer != null) {
       customer.setAddress(addressDAO.getAddress(customerId));
       customer.setPhones(phoneDAO.getPhones(customerId));
@@ -172,7 +190,7 @@ public class CustomerDAO {
   public String createCustomer(final CustomerDTO customer) {
     final UUID customerId = UUID.randomUUID();
     jdbc.update(REQ_ADD_CUSTOMER,
-                customerId,
+                dialect.uuid(customerId),
                 customer.getFirstName(),
                 customer.getLastName(),
                 customer.getBirthDate(),
@@ -203,7 +221,7 @@ public class CustomerDAO {
    * @param customerId the customer's identifier
    */
   public void deleteCustomer(final UUID customerId) {
-    jdbc.update(REQ_DELETE, customerId);
+    jdbc.update(REQ_DELETE, dialect.uuid(customerId));
   }
 
   /**

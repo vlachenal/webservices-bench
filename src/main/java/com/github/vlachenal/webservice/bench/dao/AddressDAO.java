@@ -45,7 +45,22 @@ public class AddressDAO {
 
   /** JDBC template */
   private JdbcTemplate jdbc;
+
+  /** Database engine specificities */
+  private final SQLDialect dialect;
   // Attributes -
+
+
+  // Constructors +
+  /**
+   * {@link AddressDAO} constructor
+   *
+   * @param dialect the database engine specificities
+   */
+  public AddressDAO(final SQLDialect dialect) {
+    this.dialect = dialect;
+  }
+  // Constructors -
 
 
   // Methods +
@@ -95,8 +110,8 @@ public class AddressDAO {
     stmt.setString(7, address.getZipCode());
     stmt.setString(8, address.getCity());
     stmt.setString(9, address.getCountry());
-    stmt.setObject(10, customerId);
-    stmt.setObject(11, addressId);
+    stmt.setObject(10, dialect.uuid(customerId));
+    stmt.setObject(11, dialect.uuid(addressId));
   }
 
   /**
@@ -131,7 +146,7 @@ public class AddressDAO {
                                                          res.getString(4),
                                                          res.getString(5),
                                                          res.getString(6))
-                                        : null, customerId);
+                                        : null, dialect.uuid(customerId));
   }
 
   /**
@@ -140,7 +155,7 @@ public class AddressDAO {
    * @param customerId the customer's identifier
    */
   public void deleteAddress(final UUID customerId) {
-    jdbc.update(REQ_DELETE_ADDRESS, customerId);
+    jdbc.update(REQ_DELETE_ADDRESS, dialect.uuid(customerId));
   }
   // Methods -
 

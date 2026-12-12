@@ -126,7 +126,7 @@ dependencies {
   // SQL
   implementation 'org.springframework.boot:spring-boot-starter-jdbc'
   implementation 'org.postgresql:postgresql:42.7.15'
-  //implementation 'com.mysql:mysql-connector-j'
+  runtimeOnly 'com.mysql:mysql-connector-j'
   implementation 'com.github.vlachenal:sql-request-builder:0.14'
   // Thrift
   implementation 'org.apache.thrift:libthrift:0.25.0'

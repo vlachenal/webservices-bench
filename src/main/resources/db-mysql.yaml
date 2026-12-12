@@ -7,4 +7,5 @@ ds:
     poolSize: 10
     maximumPoolSize: 25
     testOnBorrow: true
-    vacuum: OPTIMIZE TABLE customer,address,phone
+    nativeUuid: false
+    vacuum: OPTIMIZE TABLE Customer,Address,Phone

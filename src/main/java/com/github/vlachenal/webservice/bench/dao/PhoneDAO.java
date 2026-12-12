@@ -38,18 +38,33 @@ public class PhoneDAO {
       + "VALUES (?,?,?,?)";
 
   /** Get customer phone SQL request */
-  private static final String REQ_GET_CUST_PHONE = "SELECT id,phone_type,number FROM phone WHERE id = ? AND customer_id = ?";
+  private static final String REQ_GET_CUST_PHONE = "SELECT id,phone_type,number FROM Phone WHERE id = ? AND customer_id = ?";
 
   /** Get customer phones SQL request */
-  private static final String REQ_GET_CUST_PHONES = "SELECT id,phone_type,number FROM phone WHERE customer_id = ?";
+  private static final String REQ_GET_CUST_PHONES = "SELECT id,phone_type,number FROM Phone WHERE customer_id = ?";
 
   /** Delete phone */
-  private static final String REQ_DELETE_PHONE = "DELETE FROM phone WHERE id = ? AND customer_id = ?";
+  private static final String REQ_DELETE_PHONE = "DELETE FROM Phone WHERE id = ? AND customer_id = ?";
   // SQL requests -
 
   /** JDBC template */
   private JdbcTemplate jdbc;
+
+  /** Database engine specificities */
+  private final SQLDialect dialect;
   // Attributes -
+
+
+  // Constructors +
+  /**
+   * {@link PhoneDAO} constructor
+   *
+   * @param dialect the database engine specificities
+   */
+  public PhoneDAO(final SQLDialect dialect) {
+    this.dialect = dialect;
+  }
+  // Constructors -
 
 
   // Methods +
@@ -71,7 +86,7 @@ public class PhoneDAO {
    * @return the customer's phones
    */
   public List<PhoneDTO> getPhones(final UUID customerId) {
-    return jdbc.query(REQ_GET_CUST_PHONES, (res, rowNum) -> getPhone(res), customerId);
+    return jdbc.query(REQ_GET_CUST_PHONES, (res, rowNum) -> getPhone(res), dialect.uuid(customerId));
   }
 
   /**
@@ -111,10 +126,10 @@ public class PhoneDAO {
    * @throws SQLException any SQL error
    */
   private void setPhoneValues(final PreparedStatement stmt, final UUID phoneId, final UUID customerId, final PhoneDTO phone) throws SQLException {
-    stmt.setObject(1, customerId);
+    stmt.setObject(1, dialect.uuid(customerId));
     stmt.setShort(2, phone.getType().getCode());
     stmt.setString(3, phone.getNumber());
-    stmt.setObject(4, phoneId);
+    stmt.setObject(4, dialect.uuid(phoneId));
   }
 
   /**
@@ -143,7 +158,7 @@ public class PhoneDAO {
    * @return the phone
    */
   public PhoneDTO getPhone(final UUID phoneId, final UUID customerId) {
-    return jdbc.query(REQ_GET_CUST_PHONE, res -> res.next() ? getPhone(res) : null, phoneId, customerId);
+    return jdbc.query(REQ_GET_CUST_PHONE, res -> res.next() ? getPhone(res) : null, dialect.uuid(phoneId), dialect.uuid(customerId));
   }
 
   /**
@@ -153,7 +168,7 @@ public class PhoneDAO {
    * @param customerId the customer identifier
    */
   public void deletePhone(final UUID phoneId, final UUID customerId) {
-    jdbc.update(REQ_DELETE_PHONE, phoneId, customerId);
+    jdbc.update(REQ_DELETE_PHONE, dialect.uuid(phoneId), dialect.uuid(customerId));
   }
   // Methods -
 
