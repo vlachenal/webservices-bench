@@ -56,7 +56,7 @@ Run side by side, both versions have the same throughput. AnCH 0.4.0 is itself 5
 
 The C++ client was rebuilt with the same AnCH version as the server. Its CPU per 1000 calls is within ±7 % of the first campaign from 16 calls, and varies by −16 to +32 % below 16 calls, without trend: suites last only 0.2 to 0.35 s from 8 calls, i.e. 10 to 17 `/proc` samples.
 
-PostgreSQL uses more CPU per 1000 calls than in the first campaign at most points (−18 to +18 %, for example 212 → 250 ms in REST with 1 call). The server code does not change the SQL queries: the database was not reset between both campaigns, it holds the customers and the measures of every test suite run since, and grows by 1001 customers and 3003 calls per suite.
+PostgreSQL uses more CPU per 1000 calls than in the first campaign at most points (−18 to +18 %, for example 212 → 250 ms in REST with 1 call). The server code does not change the SQL queries. Each test suite deletes its customers, but the measures of every test suite stay in the `testcall` table (3003 calls per suite), which was not reset between both campaigns: the profiling runs made between them added about 650 000 calls.
 
 ## Micro-benchmark
 
