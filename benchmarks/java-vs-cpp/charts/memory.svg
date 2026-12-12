@@ -7,19 +7,19 @@
 <rect x="73.3" y="33.0" width="10.0" height="10.0" fill="#ca8a04" fill-opacity="1"></rect>
 <text x="88.3" y="42.0" font-size="12" fill="#6b7280" text-anchor="start" font-weight="normal">Client</text>
 <text x="122.0" y="82.0" font-size="12" fill="#1f2937" text-anchor="end" font-weight="normal">C++</text>
-<rect x="130.0" y="58.0" width="33.2" height="18.0" fill="#7c3aed" fill-opacity="1"><title>C++ server: 35.9 MB</title></rect>
-<text x="168.2" y="71.0" font-size="11" fill="#1f2937" text-anchor="start" font-weight="normal">36 MB</text>
-<rect x="130.0" y="82.0" width="26.8" height="18.0" fill="#ca8a04" fill-opacity="1"><title>C++ client: 29.0 MB</title></rect>
-<text x="161.8" y="95.0" font-size="11" fill="#1f2937" text-anchor="start" font-weight="normal">29 MB</text>
+<rect x="130.0" y="58.0" width="33.3" height="18.0" fill="#7c3aed" fill-opacity="1"><title>C++ server: 36.0 MB</title></rect>
+<text x="168.3" y="71.0" font-size="11" fill="#1f2937" text-anchor="start" font-weight="normal">36 MB</text>
+<rect x="130.0" y="82.0" width="27.0" height="18.0" fill="#ca8a04" fill-opacity="1"><title>C++ client: 29.2 MB</title></rect>
+<text x="162.0" y="95.0" font-size="11" fill="#1f2937" text-anchor="start" font-weight="normal">29 MB</text>
 <text x="122.0" y="144.0" font-size="12" fill="#1f2937" text-anchor="end" font-weight="normal">Java (manual)</text>
-<rect x="130.0" y="120.0" width="685.8" height="18.0" fill="#7c3aed" fill-opacity="1"><title>Java (manual) server: 741.4 MB</title></rect>
-<text x="820.8" y="133.0" font-size="11" fill="#1f2937" text-anchor="start" font-weight="normal">741 MB</text>
-<rect x="130.0" y="144.0" width="410.5" height="18.0" fill="#ca8a04" fill-opacity="1"><title>Java (manual) client: 443.8 MB</title></rect>
-<text x="545.5" y="157.0" font-size="11" fill="#1f2937" text-anchor="start" font-weight="normal">444 MB</text>
+<rect x="130.0" y="120.0" width="698.1" height="18.0" fill="#7c3aed" fill-opacity="1"><title>Java (manual) server: 754.7 MB</title></rect>
+<text x="833.1" y="133.0" font-size="11" fill="#1f2937" text-anchor="start" font-weight="normal">755 MB</text>
+<rect x="130.0" y="144.0" width="404.9" height="18.0" fill="#ca8a04" fill-opacity="1"><title>Java (manual) client: 437.7 MB</title></rect>
+<text x="539.9" y="157.0" font-size="11" fill="#1f2937" text-anchor="start" font-weight="normal">438 MB</text>
 <text x="122.0" y="206.0" font-size="12" fill="#1f2937" text-anchor="end" font-weight="normal">Java (MapStruct)</text>
-<rect x="130.0" y="182.0" width="706.2" height="18.0" fill="#7c3aed" fill-opacity="1"><title>Java (MapStruct) server: 763.5 MB</title></rect>
-<text x="841.2" y="195.0" font-size="11" fill="#1f2937" text-anchor="start" font-weight="normal">764 MB</text>
-<rect x="130.0" y="206.0" width="403.4" height="18.0" fill="#ca8a04" fill-opacity="1"><title>Java (MapStruct) client: 436.1 MB</title></rect>
-<text x="538.4" y="219.0" font-size="11" fill="#1f2937" text-anchor="start" font-weight="normal">436 MB</text>
-<text x="0.0" y="266.0" font-size="11" fill="#6b7280" text-anchor="start" font-weight="normal">Idle servers (before any call): Java 438 MB, C++ 17 MB. Java server: default JVM heap (1/4 of RAM).</text>
+<rect x="130.0" y="182.0" width="705.1" height="18.0" fill="#7c3aed" fill-opacity="1"><title>Java (MapStruct) server: 762.3 MB</title></rect>
+<text x="840.1" y="195.0" font-size="11" fill="#1f2937" text-anchor="start" font-weight="normal">762 MB</text>
+<rect x="130.0" y="206.0" width="405.6" height="18.0" fill="#ca8a04" fill-opacity="1"><title>Java (MapStruct) client: 438.5 MB</title></rect>
+<text x="540.6" y="219.0" font-size="11" fill="#1f2937" text-anchor="start" font-weight="normal">438 MB</text>
+<text x="0.0" y="266.0" font-size="11" fill="#6b7280" text-anchor="start" font-weight="normal">Idle servers (before any call): Java 428 MB, C++ 17 MB. Java server: default JVM heap (1/4 of RAM).</text>
 </svg>
