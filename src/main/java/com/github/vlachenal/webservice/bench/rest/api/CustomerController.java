@@ -47,7 +47,7 @@ import io.swagger.v3.oas.annotations.tags.Tag;
  * @author Vincent Lachenal
  */
 @RestController
-@RequestMapping(path="/rest/customer/")
+@RequestMapping(path="/rest/customer")
 @Tag(name="RESTful - Customer",description = "RESTful API to manage customers")
 public class CustomerController extends AbstractBenchService {
 
