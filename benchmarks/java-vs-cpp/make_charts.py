@@ -87,7 +87,7 @@ def stack_legend():
 def throughput(suites):
     pw, ph, top, w = 320, 230, 54, 960
     svg = Svg(w, top + ph + 10, 'Throughput (calls/s) by number of simultaneous calls')
-    svg.text(0, 18, 'Throughput (calls per second) by number of simultaneous calls', 15, TEXT, weight='bold')
+    svg.text(0, 18, 'Throughput (calls per second) by number of simultaneous calls: median, bars from slowest to fastest run', 15, TEXT, weight='bold')
     svg.legend(0, 42, stack_legend())
     tv, vmax = ticks(max(r['throughput'] for r in suites))
     for i, (proto, label) in enumerate(PROTOCOLS):
@@ -108,7 +108,12 @@ def throughput(suites):
                 continue
             svg.polyline([(xs[int(r['nb'])], y(r['throughput'])) for r in pts], STACK_COLORS[s])
             for r in pts:
-                svg.circle(xs[int(r['nb'])], y(r['throughput']), 3.5, STACK_COLORS[s], f"{s}, {int(r['nb'])} calls: {fmt(r['throughput'])} calls/s")
+                tip = f"{s}, {int(r['nb'])} calls: {fmt(r['throughput'])} calls/s"
+                if 'throughput_min' in r:  # range of the repetitions
+                    dx = (STACKS.index(s) - 1) * 5
+                    svg.line(xs[int(r['nb'])] + dx, y(r['throughput_min']), xs[int(r['nb'])] + dx, y(r['throughput_max']), STACK_COLORS[s], 1.5)
+                    tip += f" (runs: {fmt(r['throughput_min'])} to {fmt(r['throughput_max'])})"
+                svg.circle(xs[int(r['nb'])], y(r['throughput']), 3.5, STACK_COLORS[s], tip)
             labels.append((y(pts[-1]['throughput']), pts[-1]['throughput'], s))
         prev = -1e9
         for yy, v, s in sorted(labels):

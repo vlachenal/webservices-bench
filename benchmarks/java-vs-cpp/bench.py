@@ -22,7 +22,12 @@ TAG = os.environ.get('WSBENCH_TAG', 'cmp-' + time.strftime('%Y%m%d'))
 
 TICK = os.sysconf('SC_CLK_TCK')
 PAGE = os.sysconf('SC_PAGE_SIZE')
-PERIOD = 0.2
+# CPU sampling period: CPU of a test suite is interpolated at its first and last call, from the surrounding samples
+PERIOD = float(os.environ.get('WSBENCH_PERIOD', '0.02'))
+# Processes list and memory refresh period (listing /proc is too expensive for every CPU sample)
+SLOW_PERIOD = 0.2
+# Executions of each test suite (results are the medians)
+REPEAT = int(os.environ.get('WSBENCH_REPEAT', '3'))
 
 
 def _cpu():
@@ -120,24 +125,37 @@ class Monitor(threading.Thread):
         self.samples = []
         self.samples_file = samples_file
         self.last = {}  # (group, pid) -> ticks: processes ending between samples keep their last value
+        self.pids = {}  # group -> pids, refreshed every SLOW_PERIOD
+        self.mem = {}  # group -> memory, refreshed every SLOW_PERIOD
+        self.refreshed = 0.0
 
     def sample(self):
-        row = {'t': time.monotonic()}
+        now = time.monotonic()
+        slow = now - self.refreshed >= SLOW_PERIOD
+        if slow:
+            self.refreshed = now
+        row = {'t': now}
         for name, (pids_fn, mem_fn) in self.groups.items():
+            if slow or name not in self.pids:
+                self.pids[name] = pids_fn()
             mem = 0
-            for pid in pids_fn():
+            for pid in self.pids[name]:
                 t = cpu_ticks(pid)
                 if t is not None:
                     self.last[(name, pid)] = t
-                    mem += mem_fn(pid)
+                    if slow:
+                        mem += mem_fn(pid)
+            if slow:
+                self.mem[name] = mem
             row[name + '_ticks'] = sum(v for (g, _), v in self.last.items() if g == name)
-            row[name + '_mem'] = mem
+            row[name + '_mem'] = self.mem.get(name, 0)
         return row
 
     def run(self):
         while not self.stop_evt.is_set():
             self.samples.append(self.sample())
             self.stop_evt.wait(PERIOD)
+        self.refreshed = 0.0
         self.samples.append(self.sample())
 
     def stop(self):
@@ -152,8 +170,14 @@ class Monitor(threading.Thread):
             ticks = [s[name + '_ticks'] for s in self.samples]
             mems = [s[name + '_mem'] for s in self.samples]
             cpu_s = (ticks[-1] - ticks[0]) / TICK
-            peaks = [((ticks[i] - ticks[i - 5]) / TICK) / (self.samples[i]['t'] - self.samples[i - 5]['t']) * 100
-                     for i in range(5, len(ticks))] or [0]
+            # Peak CPU over 1 s
+            peaks, j = [], 0
+            for i, s in enumerate(self.samples):
+                while s['t'] - self.samples[j]['t'] > 1.0:
+                    j += 1
+                if s['t'] - self.samples[j]['t'] >= 0.5:
+                    peaks.append((ticks[i] - ticks[j]) / TICK / (s['t'] - self.samples[j]['t']) * 100)
+            peaks = peaks or [0]
             res[name] = {'cpu_s': round(cpu_s, 2),
                          'cpu_avg_pct': round(cpu_s / res['wall_s'] * 100, 1),
                          'cpu_peak_pct': round(max(peaks), 1),
@@ -285,12 +309,14 @@ def main():
             idles[server.name] = idle_res
             with open(f'{OUT}/idle.json', 'w') as f:
                 json.dump(idles, f, indent=1)
-            for proto in PROTOCOLS:  # warm-up (JIT, connections pools), not recorded
-                run(server, client_fn, proto, 4, mappers[0], f'{TAG}-warmup-{server.name}-{proto}', None)
-            for mapper in mappers:
+            for mapper in mappers:  # warm-up (JIT of every mapper, connections pools), not recorded
                 for proto in PROTOCOLS:
-                    for nb in NB_CALLS:
-                        run(server, client_fn, proto, nb, mapper, f'{TAG}-{server.name}-{mapper}-{proto}-{nb}', results)
+                    run(server, client_fn, proto, 4, mapper, f'{TAG}-warmup-{server.name}-{mapper}-{proto}', None)
+            for rep in range(1, REPEAT + 1):  # repetitions spread in time, mappers order alternated
+                for mapper in (mappers if rep % 2 else mappers[::-1]):
+                    for proto in PROTOCOLS:
+                        for nb in NB_CALLS:
+                            run(server, client_fn, proto, nb, mapper, f'{TAG}-{server.name}-{mapper}-{proto}-{nb}-r{rep}', results)
         finally:
             server.stop()
             time.sleep(2)
