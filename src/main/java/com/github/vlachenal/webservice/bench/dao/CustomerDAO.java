@@ -212,7 +212,13 @@ public class CustomerDAO {
   public void deleteAll() {
     jdbc.update(REQ_DELETE_ALL);
     if(vacuumReqs != null && !vacuumReqs.isEmpty()) {
-      jdbc.batchUpdate(vacuumReqs.split(";"));
+      // One statement at a time: a JDBC batch runs in an implicit transaction block
+      // and PostgreSQL does not allow VACUUM inside a transaction block
+      for(final String req : vacuumReqs.split(";")) {
+        if(!req.isBlank()) {
+          jdbc.execute(req.trim());
+        }
+      }
     }
   }
   // Methods -
