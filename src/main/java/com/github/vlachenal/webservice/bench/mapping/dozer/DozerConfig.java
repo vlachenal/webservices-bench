@@ -271,7 +271,8 @@ public class DozerConfig {
     @Override
     public Date convertFrom(final Long source, final Date destination) {
       Date date = null;
-      if(source != null) {
+      // 0 is the Thrift default value for unset field
+      if(source != null && source != 0L) {
         date = new Date(source);
       }
       return date;

@@ -30,14 +30,15 @@ public class LongDateMapper {
   }
 
   /**
-   * Convert long as date
+   * Convert long as date.<br>
+   * {@code 0} is the Thrift default value for unset field: it is converted to {@code null}.
    *
    * @param date the long
    *
    * @return the date
    */
   public Date asDate(final Long date) {
-    return (date == null) ? null : new Date(date);
+    return (date == null || date == 0L) ? null : new Date(date);
   }
 
 }
