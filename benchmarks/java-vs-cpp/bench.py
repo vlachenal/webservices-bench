@@ -49,6 +49,8 @@ MEM = os.environ.get('WSBENCH_MEMORY', _memory())
 PROTOCOLS = ['rest', 'thrift', 'protobuf']
 # Numbers of simultaneous calls (comma separated)
 NB_CALLS = [int(n) for n in os.environ.get('WSBENCH_NB_CALLS', '1,4,8').split(',')]
+# Servers to run (comma separated: java, cpp)
+SERVERS = os.environ.get('WSBENCH_SERVERS', 'java,cpp').split(',')
 
 
 def log(*args):
@@ -299,6 +301,7 @@ def main():
     results = []
     idles = {}
     plans = [(JavaServer(), java_client, ['manual', 'mapstruct']), (CppServer(), cpp_client, ['manual'])]
+    plans = [plan for plan in plans if plan[0].name in SERVERS]
     for server, client_fn, mappers in plans:
         log('Start', server.name, 'server')
         server.start()

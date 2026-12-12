@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="294" viewBox="0 0 960 294" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" role="img">
+<title>C++ server CPU time (ms) per 1000 calls by number of simultaneous calls</title>
+<rect width="960" height="294" fill="#ffffff"/>
+<text x="0.0" y="18.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">C++ server CPU time (ms) per 1000 calls by number of simultaneous calls</text>
+<rect x="0.0" y="33.0" width="10.0" height="10.0" fill="#94a3b8" fill-opacity="1"></rect>
+<text x="15.0" y="42.0" font-size="12" fill="#6b7280" text-anchor="start" font-weight="normal">AnCH 0.4.0</text>
+<rect x="100.2" y="33.0" width="10.0" height="10.0" fill="#2563eb" fill-opacity="1"></rect>
+<text x="115.2" y="42.0" font-size="12" fill="#6b7280" text-anchor="start" font-weight="normal">AnCH with SQL and JSON optimizations</text>
+<text x="52.0" y="66.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">REST (JSON)</text>
+<line x1="52.0" y1="258.0" x2="270.0" y2="258.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="46.0" y="262.0" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal">0</text>
+<line x1="52.0" y1="198.7" x2="270.0" y2="198.7" stroke="#e5e7eb" stroke-width="1"/>
+<text x="46.0" y="202.7" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal">100</text>
+<line x1="52.0" y1="139.3" x2="270.0" y2="139.3" stroke="#e5e7eb" stroke-width="1"/>
+<text x="46.0" y="143.3" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal">200</text>
+<line x1="52.0" y1="80.0" x2="270.0" y2="80.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="46.0" y="84.0" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal">300</text>
+<text x="62.0" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">1</text>
+<text x="86.8" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">4</text>
+<text x="111.5" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">8</text>
+<text x="136.2" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">12</text>
+<text x="161.0" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">16</text>
+<text x="185.8" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">24</text>
+<text x="210.5" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">32</text>
+<text x="235.2" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">48</text>
+<text x="260.0" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">64</text>
+<polyline points="62.0,147.6 86.8,147.6 111.5,132.8 136.2,125.1 161.0,123.9 185.8,123.9 210.5,125.1 235.2,126.3 260.0,125.7" fill="none" stroke="#94a3b8" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="62.0" cy="147.6" r="3.5" fill="#94a3b8"><title>AnCH 0.4.0, 1 calls: 186 ms</title></circle>
+<circle cx="86.8" cy="147.6" r="3.5" fill="#94a3b8"><title>AnCH 0.4.0, 4 calls: 186 ms</title></circle>
+<circle cx="111.5" cy="132.8" r="3.5" fill="#94a3b8"><title>AnCH 0.4.0, 8 calls: 211 ms</title></circle>
+<circle cx="136.2" cy="125.1" r="3.5" fill="#94a3b8"><title>AnCH 0.4.0, 12 calls: 224 ms</title></circle>
+<circle cx="161.0" cy="123.9" r="3.5" fill="#94a3b8"><title>AnCH 0.4.0, 16 calls: 226 ms</title></circle>
+<circle cx="185.8" cy="123.9" r="3.5" fill="#94a3b8"><title>AnCH 0.4.0, 24 calls: 226 ms</title></circle>
+<circle cx="210.5" cy="125.1" r="3.5" fill="#94a3b8"><title>AnCH 0.4.0, 32 calls: 224 ms</title></circle>
+<circle cx="235.2" cy="126.3" r="3.5" fill="#94a3b8"><title>AnCH 0.4.0, 48 calls: 222 ms</title></circle>
+<circle cx="260.0" cy="125.7" r="3.5" fill="#94a3b8"><title>AnCH 0.4.0, 64 calls: 223 ms</title></circle>
+<polyline points="62.0,157.1 86.8,156.5 111.5,143.5 136.2,137.6 161.0,138.7 185.8,141.1 210.5,139.3 235.2,141.7 260.0,138.7" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="62.0" cy="157.1" r="3.5" fill="#2563eb"><title>AnCH with SQL and JSON optimizations, 1 calls: 170 ms</title></circle>
+<circle cx="86.8" cy="156.5" r="3.5" fill="#2563eb"><title>AnCH with SQL and JSON optimizations, 4 calls: 171 ms</title></circle>
+<circle cx="111.5" cy="143.5" r="3.5" fill="#2563eb"><title>AnCH with SQL and JSON optimizations, 8 calls: 193 ms</title></circle>
+<circle cx="136.2" cy="137.6" r="3.5" fill="#2563eb"><title>AnCH with SQL and JSON optimizations, 12 calls: 203 ms</title></circle>
+<circle cx="161.0" cy="138.7" r="3.5" fill="#2563eb"><title>AnCH with SQL and JSON optimizations, 16 calls: 201 ms</title></circle>
+<circle cx="185.8" cy="141.1" r="3.5" fill="#2563eb"><title>AnCH with SQL and JSON optimizations, 24 calls: 197 ms</title></circle>
+<circle cx="210.5" cy="139.3" r="3.5" fill="#2563eb"><title>AnCH with SQL and JSON optimizations, 32 calls: 200 ms</title></circle>
+<circle cx="235.2" cy="141.7" r="3.5" fill="#2563eb"><title>AnCH with SQL and JSON optimizations, 48 calls: 196 ms</title></circle>
+<circle cx="260.0" cy="138.7" r="3.5" fill="#2563eb"><title>AnCH with SQL and JSON optimizations, 64 calls: 201 ms</title></circle>
+<text x="268.0" y="129.7" font-size="11" fill="#94a3b8" text-anchor="start" font-weight="normal">223</text>
+<text x="268.0" y="142.7" font-size="11" fill="#2563eb" text-anchor="start" font-weight="normal">201</text>
+<text x="372.0" y="66.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">Thrift (HTTP, compact)</text>
+<line x1="372.0" y1="258.0" x2="590.0" y2="258.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="366.0" y="262.0" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal">0</text>
+<line x1="372.0" y1="198.7" x2="590.0" y2="198.7" stroke="#e5e7eb" stroke-width="1"/>
+<text x="366.0" y="202.7" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal">100</text>
+<line x1="372.0" y1="139.3" x2="590.0" y2="139.3" stroke="#e5e7eb" stroke-width="1"/>
+<text x="366.0" y="143.3" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal">200</text>
+<line x1="372.0" y1="80.0" x2="590.0" y2="80.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="366.0" y="84.0" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal">300</text>
+<text x="382.0" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">1</text>
+<text x="406.8" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">4</text>
+<text x="431.5" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">8</text>
+<text x="456.2" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">12</text>
+<text x="481.0" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">16</text>
+<text x="505.8" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">24</text>
+<text x="530.5" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">32</text>
+<text x="555.2" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">48</text>
+<text x="580.0" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">64</text>
+<polyline points="382.0,135.2 406.8,134.6 431.5,117.4 456.2,103.7 481.0,102.5 505.8,105.5 530.5,101.4 555.2,103.7 580.0,104.3" fill="none" stroke="#94a3b8" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="382.0" cy="135.2" r="3.5" fill="#94a3b8"><title>AnCH 0.4.0, 1 calls: 207 ms</title></circle>
+<circle cx="406.8" cy="134.6" r="3.5" fill="#94a3b8"><title>AnCH 0.4.0, 4 calls: 208 ms</title></circle>
+<circle cx="431.5" cy="117.4" r="3.5" fill="#94a3b8"><title>AnCH 0.4.0, 8 calls: 237 ms</title></circle>
+<circle cx="456.2" cy="103.7" r="3.5" fill="#94a3b8"><title>AnCH 0.4.0, 12 calls: 260 ms</title></circle>
+<circle cx="481.0" cy="102.5" r="3.5" fill="#94a3b8"><title>AnCH 0.4.0, 16 calls: 262 ms</title></circle>
+<circle cx="505.8" cy="105.5" r="3.5" fill="#94a3b8"><title>AnCH 0.4.0, 24 calls: 257 ms</title></circle>
+<circle cx="530.5" cy="101.4" r="3.5" fill="#94a3b8"><title>AnCH 0.4.0, 32 calls: 264 ms</title></circle>
+<circle cx="555.2" cy="103.7" r="3.5" fill="#94a3b8"><title>AnCH 0.4.0, 48 calls: 260 ms</title></circle>
+<circle cx="580.0" cy="104.3" r="3.5" fill="#94a3b8"><title>AnCH 0.4.0, 64 calls: 259 ms</title></circle>
+<polyline points="382.0,141.1 406.8,136.4 431.5,122.1 456.2,106.7 481.0,107.3 505.8,107.9 530.5,109.1 555.2,110.9 580.0,108.5" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="382.0" cy="141.1" r="3.5" fill="#2563eb"><title>AnCH with SQL and JSON optimizations, 1 calls: 197 ms</title></circle>
+<circle cx="406.8" cy="136.4" r="3.5" fill="#2563eb"><title>AnCH with SQL and JSON optimizations, 4 calls: 205 ms</title></circle>
+<circle cx="431.5" cy="122.1" r="3.5" fill="#2563eb"><title>AnCH with SQL and JSON optimizations, 8 calls: 229 ms</title></circle>
+<circle cx="456.2" cy="106.7" r="3.5" fill="#2563eb"><title>AnCH with SQL and JSON optimizations, 12 calls: 255 ms</title></circle>
+<circle cx="481.0" cy="107.3" r="3.5" fill="#2563eb"><title>AnCH with SQL and JSON optimizations, 16 calls: 254 ms</title></circle>
+<circle cx="505.8" cy="107.9" r="3.5" fill="#2563eb"><title>AnCH with SQL and JSON optimizations, 24 calls: 253 ms</title></circle>
+<circle cx="530.5" cy="109.1" r="3.5" fill="#2563eb"><title>AnCH with SQL and JSON optimizations, 32 calls: 251 ms</title></circle>
+<circle cx="555.2" cy="110.9" r="3.5" fill="#2563eb"><title>AnCH with SQL and JSON optimizations, 48 calls: 248 ms</title></circle>
+<circle cx="580.0" cy="108.5" r="3.5" fill="#2563eb"><title>AnCH with SQL and JSON optimizations, 64 calls: 252 ms</title></circle>
+<text x="588.0" y="108.3" font-size="11" fill="#94a3b8" text-anchor="start" font-weight="normal">259</text>
+<text x="588.0" y="121.3" font-size="11" fill="#2563eb" text-anchor="start" font-weight="normal">252</text>
+<text x="692.0" y="66.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">Protocol Buffers</text>
+<line x1="692.0" y1="258.0" x2="910.0" y2="258.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="686.0" y="262.0" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal">0</text>
+<line x1="692.0" y1="198.7" x2="910.0" y2="198.7" stroke="#e5e7eb" stroke-width="1"/>
+<text x="686.0" y="202.7" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal">100</text>
+<line x1="692.0" y1="139.3" x2="910.0" y2="139.3" stroke="#e5e7eb" stroke-width="1"/>
+<text x="686.0" y="143.3" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal">200</text>
+<line x1="692.0" y1="80.0" x2="910.0" y2="80.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="686.0" y="84.0" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal">300</text>
+<text x="702.0" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">1</text>
+<text x="726.8" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">4</text>
+<text x="751.5" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">8</text>
+<text x="776.2" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">12</text>
+<text x="801.0" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">16</text>
+<text x="825.8" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">24</text>
+<text x="850.5" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">32</text>
+<text x="875.2" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">48</text>
+<text x="900.0" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">64</text>
+<polyline points="702.0,139.3 726.8,137.6 751.5,121.5 776.2,110.3 801.0,109.7 825.8,110.3 850.5,110.9 875.2,112.6 900.0,110.3" fill="none" stroke="#94a3b8" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="702.0" cy="139.3" r="3.5" fill="#94a3b8"><title>AnCH 0.4.0, 1 calls: 200 ms</title></circle>
+<circle cx="726.8" cy="137.6" r="3.5" fill="#94a3b8"><title>AnCH 0.4.0, 4 calls: 203 ms</title></circle>
+<circle cx="751.5" cy="121.5" r="3.5" fill="#94a3b8"><title>AnCH 0.4.0, 8 calls: 230 ms</title></circle>
+<circle cx="776.2" cy="110.3" r="3.5" fill="#94a3b8"><title>AnCH 0.4.0, 12 calls: 249 ms</title></circle>
+<circle cx="801.0" cy="109.7" r="3.5" fill="#94a3b8"><title>AnCH 0.4.0, 16 calls: 250 ms</title></circle>
+<circle cx="825.8" cy="110.3" r="3.5" fill="#94a3b8"><title>AnCH 0.4.0, 24 calls: 249 ms</title></circle>
+<circle cx="850.5" cy="110.9" r="3.5" fill="#94a3b8"><title>AnCH 0.4.0, 32 calls: 248 ms</title></circle>
+<circle cx="875.2" cy="112.6" r="3.5" fill="#94a3b8"><title>AnCH 0.4.0, 48 calls: 245 ms</title></circle>
+<circle cx="900.0" cy="110.3" r="3.5" fill="#94a3b8"><title>AnCH 0.4.0, 64 calls: 249 ms</title></circle>
+<polyline points="702.0,143.5 726.8,142.9 751.5,120.9 776.2,109.1 801.0,110.9 825.8,113.2 850.5,114.4 875.2,110.9 900.0,113.2" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="702.0" cy="143.5" r="3.5" fill="#2563eb"><title>AnCH with SQL and JSON optimizations, 1 calls: 193 ms</title></circle>
+<circle cx="726.8" cy="142.9" r="3.5" fill="#2563eb"><title>AnCH with SQL and JSON optimizations, 4 calls: 194 ms</title></circle>
+<circle cx="751.5" cy="120.9" r="3.5" fill="#2563eb"><title>AnCH with SQL and JSON optimizations, 8 calls: 231 ms</title></circle>
+<circle cx="776.2" cy="109.1" r="3.5" fill="#2563eb"><title>AnCH with SQL and JSON optimizations, 12 calls: 251 ms</title></circle>
+<circle cx="801.0" cy="110.9" r="3.5" fill="#2563eb"><title>AnCH with SQL and JSON optimizations, 16 calls: 248 ms</title></circle>
+<circle cx="825.8" cy="113.2" r="3.5" fill="#2563eb"><title>AnCH with SQL and JSON optimizations, 24 calls: 244 ms</title></circle>
+<circle cx="850.5" cy="114.4" r="3.5" fill="#2563eb"><title>AnCH with SQL and JSON optimizations, 32 calls: 242 ms</title></circle>
+<circle cx="875.2" cy="110.9" r="3.5" fill="#2563eb"><title>AnCH with SQL and JSON optimizations, 48 calls: 248 ms</title></circle>
+<circle cx="900.0" cy="113.2" r="3.5" fill="#2563eb"><title>AnCH with SQL and JSON optimizations, 64 calls: 244 ms</title></circle>
+<text x="908.0" y="114.3" font-size="11" fill="#94a3b8" text-anchor="start" font-weight="normal">249</text>
+<text x="908.0" y="127.3" font-size="11" fill="#2563eb" text-anchor="start" font-weight="normal">244</text>
+<text x="480.0" y="290.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">simultaneous calls</text>
+</svg>
