@@ -76,3 +76,8 @@ CREATE TABLE TestCall (
 CREATE INDEX TestCall_test_suite_id_idx ON TestCall(test_suite_id);
 CREATE INDEX TestCall_method_idx ON TestCall(method);
 CREATE INDEX TestCall_test_suite_id_method_idx ON TestCall(test_suite_id,method);
+
+--
+-- Grant access to the application user, in case this script was run as another user (e.g. postgres)
+--
+GRANT SELECT, INSERT, UPDATE, DELETE, TRUNCATE ON Customer, Address, Phone, TestSuite, TestCall TO apibenchmark;
