@@ -1,0 +1,82 @@
+suite,stack,protocol,nb,method,calls,errors,client_avg_us,client_p50_us,client_p95_us,server_avg_us,overhead_avg_us
+cpp-manual-protobuf-1,C++,protobuf,1,create,1001,0,748.5,717.2,947.9,631.9,116.6
+cpp-manual-protobuf-1,C++,protobuf,1,get,1001,0,456.1,445.8,523.2,360.0,96.1
+cpp-manual-protobuf-1,C++,protobuf,1,list,1001,0,1139.3,1130.3,1265.3,505.0,634.3
+cpp-manual-protobuf-4,C++,protobuf,4,create,1001,0,853.6,834.0,930.5,738.7,114.9
+cpp-manual-protobuf-4,C++,protobuf,4,get,1001,0,519.3,501.6,636.5,417.2,102.1
+cpp-manual-protobuf-4,C++,protobuf,4,list,1001,0,1413.3,1319.7,2208.7,644.3,769.0
+cpp-manual-protobuf-8,C++,protobuf,8,create,1001,0,973.1,860.6,1129.1,837.9,135.2
+cpp-manual-protobuf-8,C++,protobuf,8,get,1001,0,647.4,634.3,767.4,519.2,128.2
+cpp-manual-protobuf-8,C++,protobuf,8,list,1001,0,1876.1,1672.9,3163.5,916.2,959.9
+cpp-manual-rest-1,C++,rest,1,create,1001,0,743.0,727.3,894.4,626.2,116.8
+cpp-manual-rest-1,C++,rest,1,get,1001,0,372.3,364.0,413.9,275.5,96.8
+cpp-manual-rest-1,C++,rest,1,list,1001,0,1138.9,1134.6,1259.1,433.3,705.6
+cpp-manual-rest-4,C++,rest,4,create,1001,0,855.4,835.9,902.4,741.2,114.2
+cpp-manual-rest-4,C++,rest,4,get,1001,0,435.1,423.4,521.0,332.1,103.0
+cpp-manual-rest-4,C++,rest,4,list,1001,0,1377.3,1348.1,1665.2,523.0,854.3
+cpp-manual-rest-8,C++,rest,8,create,1001,0,902.9,860.3,1143.1,769.4,133.5
+cpp-manual-rest-8,C++,rest,8,get,1001,0,549.4,535.7,663.5,420.1,129.3
+cpp-manual-rest-8,C++,rest,8,list,1001,0,1736.1,1714.5,2250.2,740.0,996.1
+cpp-manual-thrift-1,C++,thrift,1,create,1001,0,757.2,738.7,931.7,637.8,119.4
+cpp-manual-thrift-1,C++,thrift,1,get,1001,0,414.0,405.6,476.3,317.5,96.5
+cpp-manual-thrift-1,C++,thrift,1,list,1001,0,1319.5,1296.7,1477.9,560.1,759.4
+cpp-manual-thrift-4,C++,thrift,4,create,1001,0,861.6,827.9,896.2,747.5,114.1
+cpp-manual-thrift-4,C++,thrift,4,get,1001,0,482.0,467.7,588.9,376.9,105.1
+cpp-manual-thrift-4,C++,thrift,4,list,1001,0,1586.7,1527.7,2062.0,691.6,895.1
+cpp-manual-thrift-8,C++,thrift,8,create,1001,0,1013.8,855.1,1189.2,878.3,135.5
+cpp-manual-thrift-8,C++,thrift,8,get,1001,0,603.7,588.5,727.2,474.4,129.3
+cpp-manual-thrift-8,C++,thrift,8,list,1001,0,2281.7,2126.5,3392.0,1049.9,1231.8
+java-manual-protobuf-1,Java (manual),protobuf,1,create,1001,0,1232.4,1091.8,1549.3,674.0,558.4
+java-manual-protobuf-1,Java (manual),protobuf,1,get,1001,0,543.3,523.8,678.8,298.9,244.4
+java-manual-protobuf-1,Java (manual),protobuf,1,list,1001,0,837.4,786.0,1101.6,408.0,429.4
+java-manual-protobuf-4,Java (manual),protobuf,4,create,1001,0,1805.7,1431.8,2129.7,900.1,905.6
+java-manual-protobuf-4,Java (manual),protobuf,4,get,1001,0,679.7,655.9,843.9,369.2,310.5
+java-manual-protobuf-4,Java (manual),protobuf,4,list,1001,0,1384.6,1211.3,2398.2,621.8,762.8
+java-manual-protobuf-8,Java (manual),protobuf,8,create,1001,0,2386.6,1744.4,2729.4,1043.8,1342.8
+java-manual-protobuf-8,Java (manual),protobuf,8,get,1001,0,1099.7,987.1,1737.6,571.6,528.1
+java-manual-protobuf-8,Java (manual),protobuf,8,list,1001,0,2554.1,2112.0,5503.9,1008.6,1545.5
+java-manual-rest-1,Java (manual),rest,1,create,1001,0,1535.7,1374.6,2215.7,733.7,802.0
+java-manual-rest-1,Java (manual),rest,1,get,1001,0,584.3,553.9,780.4,295.1,289.2
+java-manual-rest-1,Java (manual),rest,1,list,1001,0,1047.0,967.4,1357.5,383.8,663.2
+java-manual-rest-4,Java (manual),rest,4,create,1001,0,2140.9,1957.9,2863.1,1039.5,1101.4
+java-manual-rest-4,Java (manual),rest,4,get,1001,0,766.0,723.7,1054.7,386.2,379.8
+java-manual-rest-4,Java (manual),rest,4,list,1001,0,1743.0,1499.8,2726.0,619.7,1123.3
+java-manual-rest-8,Java (manual),rest,8,create,1001,0,2863.9,2499.7,3868.5,1438.0,1425.9
+java-manual-rest-8,Java (manual),rest,8,get,1001,0,1296.4,1187.9,2035.1,672.4,624.0
+java-manual-rest-8,Java (manual),rest,8,list,1001,0,3369.1,2729.1,7691.9,1113.3,2255.8
+java-manual-thrift-1,Java (manual),thrift,1,create,1001,0,946.5,868.7,1146.1,645.0,301.5
+java-manual-thrift-1,Java (manual),thrift,1,get,1001,0,437.7,420.2,540.9,274.3,163.4
+java-manual-thrift-1,Java (manual),thrift,1,list,1001,0,947.2,889.3,1251.7,376.9,570.3
+java-manual-thrift-4,Java (manual),thrift,4,create,1001,0,1282.2,1122.7,1521.1,821.4,460.8
+java-manual-thrift-4,Java (manual),thrift,4,get,1001,0,602.9,521.2,636.8,339.9,263.0
+java-manual-thrift-4,Java (manual),thrift,4,list,1001,0,1403.2,1280.5,2001.9,499.9,903.3
+java-manual-thrift-8,Java (manual),thrift,8,create,1001,0,1801.9,1342.1,6165.0,1061.7,740.2
+java-manual-thrift-8,Java (manual),thrift,8,get,1001,0,871.8,715.9,1302.2,433.8,438.0
+java-manual-thrift-8,Java (manual),thrift,8,list,1001,0,2507.9,2193.7,4422.9,774.6,1733.3
+java-mapstruct-protobuf-1,Java (MapStruct),protobuf,1,create,1001,0,1164.8,1034.6,1387.6,647.9,516.9
+java-mapstruct-protobuf-1,Java (MapStruct),protobuf,1,get,1001,0,517.8,495.1,671.8,283.5,234.3
+java-mapstruct-protobuf-1,Java (MapStruct),protobuf,1,list,1001,0,830.7,763.7,1153.3,403.6,427.1
+java-mapstruct-protobuf-4,Java (MapStruct),protobuf,4,create,1001,0,1707.8,1335.2,2031.0,832.9,874.9
+java-mapstruct-protobuf-4,Java (MapStruct),protobuf,4,get,1001,0,683.5,654.3,797.7,369.1,314.4
+java-mapstruct-protobuf-4,Java (MapStruct),protobuf,4,list,1001,0,1527.0,1212.9,2775.3,804.2,722.8
+java-mapstruct-protobuf-8,Java (MapStruct),protobuf,8,create,1001,0,2377.0,1691.8,2837.0,1004.4,1372.6
+java-mapstruct-protobuf-8,Java (MapStruct),protobuf,8,get,1001,0,992.1,909.0,1492.2,526.7,465.4
+java-mapstruct-protobuf-8,Java (MapStruct),protobuf,8,list,1001,0,2250.2,1958.3,3987.6,948.5,1301.7
+java-mapstruct-rest-1,Java (MapStruct),rest,1,create,1001,0,1193.0,1112.8,1473.4,650.4,542.6
+java-mapstruct-rest-1,Java (MapStruct),rest,1,get,1001,0,552.6,535.3,678.4,285.1,267.5
+java-mapstruct-rest-1,Java (MapStruct),rest,1,list,1001,0,1005.9,940.2,1268.8,384.5,621.4
+java-mapstruct-rest-4,Java (MapStruct),rest,4,create,1001,0,1641.7,1414.4,2160.9,815.0,826.7
+java-mapstruct-rest-4,Java (MapStruct),rest,4,get,1001,0,729.4,703.5,918.1,371.9,357.5
+java-mapstruct-rest-4,Java (MapStruct),rest,4,list,1001,0,1502.7,1299.8,2560.7,525.1,977.6
+java-mapstruct-rest-8,Java (MapStruct),rest,8,create,1001,0,2339.5,1952.4,3154.8,1102.4,1237.1
+java-mapstruct-rest-8,Java (MapStruct),rest,8,get,1001,0,1143.0,1055.7,1728.4,590.1,552.9
+java-mapstruct-rest-8,Java (MapStruct),rest,8,list,1001,0,2675.4,2153.9,6456.8,862.9,1812.5
+java-mapstruct-thrift-1,Java (MapStruct),thrift,1,create,1001,0,943.6,848.9,1151.6,647.2,296.4
+java-mapstruct-thrift-1,Java (MapStruct),thrift,1,get,1001,0,415.6,399.9,492.0,259.0,156.6
+java-mapstruct-thrift-1,Java (MapStruct),thrift,1,list,1001,0,945.9,900.1,1171.3,369.0,576.9
+java-mapstruct-thrift-4,Java (MapStruct),thrift,4,create,1001,0,1303.4,1104.1,1548.4,816.4,487.0
+java-mapstruct-thrift-4,Java (MapStruct),thrift,4,get,1001,0,548.2,514.9,654.7,334.9,213.3
+java-mapstruct-thrift-4,Java (MapStruct),thrift,4,list,1001,0,1424.6,1291.6,2132.2,508.6,916.0
+java-mapstruct-thrift-8,Java (MapStruct),thrift,8,create,1001,0,1779.0,1434.9,2734.7,1036.8,742.2
+java-mapstruct-thrift-8,Java (MapStruct),thrift,8,get,1001,0,887.1,752.0,1166.5,456.1,431.0
+java-mapstruct-thrift-8,Java (MapStruct),thrift,8,list,1001,0,2394.5,2124.2,4135.6,767.2,1627.3
