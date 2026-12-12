@@ -1,4 +1,4 @@
-[![Build Status](https://travis-ci.org/vlachenal/webservices-bench.svg?branch=master)](https://travis-ci.org/vlachenal/webservices-bench) [![Maintainability](https://api.codeclimate.com/v1/badges/d7b5e8f8a73d8eba8aa5/maintainability)](https://codeclimate.com/github/vlachenal/webservices-bench/maintainability)
+[![CI](https://github.com/vlachenal/webservices-bench/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/vlachenal/webservices-bench/actions/workflows/ci.yml) [![Maintainability](https://api.codeclimate.com/v1/badges/d7b5e8f8a73d8eba8aa5/maintainability)](https://codeclimate.com/github/vlachenal/webservices-bench/maintainability)
 
 # webservices-bench
 Project to test and compare different webservices
