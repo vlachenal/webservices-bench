@@ -5,7 +5,7 @@ Monitors CPU and memory of server, client and PostgreSQL processes through /proc
 Usage: WSBENCH_PROJECTS=<projects folder> ANCH_PREFIX=<AnCH prefix> NGINX_PREFIX=<nginx prefix> python3 bench.py
 The PostgreSQL database of webservices-bench (sql/customer.sql, apibenchmark account) has to be running and port
 8080 free. Results are then extracted by report_data.py (see results-java-vs-cpp.md)."""
-import csv, json, os, shutil, signal, subprocess, sys, threading, time, urllib.request
+import csv, json, os, re, shutil, signal, subprocess, sys, threading, time, urllib.request
 
 # Configuration (environment variables) +
 # Folder of webservices-bench, webservices-bench-client, webservices-bench-cpp and webservices-bench-client-cpp
@@ -51,6 +51,10 @@ PROTOCOLS = ['rest', 'thrift', 'protobuf']
 NB_CALLS = [int(n) for n in os.environ.get('WSBENCH_NB_CALLS', '1,4,8').split(',')]
 # Servers to run (comma separated: java, cpp)
 SERVERS = os.environ.get('WSBENCH_SERVERS', 'java,cpp').split(',')
+# Maximum size of the servers' PostgreSQL connections pools (servers' configuration when empty)
+DB_POOL = os.environ.get('WSBENCH_DB_POOL', '')
+# Threads of the C++ server's nginx thread pool, which executes the handlers (nginx configuration when empty)
+CPP_THREADS = os.environ.get('WSBENCH_CPP_THREADS', '')
 
 
 def log(*args):
@@ -209,8 +213,10 @@ class JavaServer:
     def start(self):
         env = dict(os.environ, HARDWARE_CPU=CPU, HARDWARE_MEMORY=MEM)
         self.log = open(f'{OUT}/java-server.log', 'w')
-        self.proc = subprocess.Popen(['java', '-jar', f'{HOME}/webservices-bench/build/libs/webservices-bench.jar',
-                                      '--logging.level.com.github.vlachenal=INFO'],
+        args = ['--logging.level.com.github.vlachenal=INFO']
+        if DB_POOL:
+            args.append(f'--ds.customer.maximumPoolSize={DB_POOL}')
+        self.proc = subprocess.Popen(['java', '-jar', f'{HOME}/webservices-bench/build/libs/webservices-bench.jar'] + args,
                                      cwd=OUT, env=env, stdout=self.log, stderr=subprocess.STDOUT)
         wait_http('http://127.0.0.1:8080/rest/customer')
         self.pids = lambda: [self.proc.pid]
@@ -230,7 +236,12 @@ class CppServer:
         os.makedirs(f'{work}/logs')
         os.makedirs(f'{work}/tmp')
         p = f'{HOME}/webservices-bench-cpp'
-        shutil.copy(f'{p}/conf/wsbench-postgresql.ini', work)
+        with open(f'{p}/conf/wsbench-postgresql.ini') as f:
+            ini = f.read()
+        if DB_POOL:
+            ini = re.sub(r'(?m)^(\[anch::sql\.wsbench\.pool\][^\[]*?^max-size=)\d+', rf'\g<1>{DB_POOL}', ini)
+        with open(f'{work}/wsbench-postgresql.ini', 'w') as f:
+            f.write(ini)
         with open(f'{p}/nginx/nginx.conf') as f:
             conf = f.read()
         conf = (conf.replace('@NGINX_MODULE@', f'{NGINX}/modules/ngx_http_anch_rest_module.so')
@@ -238,6 +249,8 @@ class CppServer:
                 .replace('@WSBENCH_CONF@', f'{work}/wsbench-postgresql.ini')
                 .replace('@WORK_DIR@', work)
                 .replace('listen 8080', 'listen 127.0.0.1:8080'))
+        if CPP_THREADS:
+            conf = re.sub(r'(?m)^thread_pool default threads=\d+;', f'thread_pool default threads={CPP_THREADS};', conf)
         # nginx removes environment variables from workers: keep hardware ones
         conf = 'env WSBENCH_CPU;\nenv WSBENCH_MEMORY;\n' + conf
         with open(f'{work}/nginx.conf', 'w') as f:
