@@ -1,0 +1,7292 @@
+[
+ {
+  "wall_s": 4.32,
+  "server": {
+   "cpu_s": 1.42,
+   "cpu_avg_pct": 32.9,
+   "cpu_peak_pct": 71.5,
+   "mem_avg_mb": 786.8,
+   "mem_peak_mb": 787.0
+  },
+  "client": {
+   "cpu_s": 6.29,
+   "cpu_avg_pct": 145.6,
+   "cpu_peak_pct": 428.1,
+   "mem_avg_mb": 320.5,
+   "mem_peak_mb": 428.5
+  },
+  "postgres": {
+   "cpu_s": 0.6,
+   "cpu_avg_pct": 13.9,
+   "cpu_peak_pct": 34.5,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-rest-1-r1",
+  "stack": "java",
+  "protocol": "rest",
+  "nb": 1,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.81,
+  "server": {
+   "cpu_s": 1.13,
+   "cpu_avg_pct": 40.2,
+   "cpu_peak_pct": 114.2,
+   "mem_avg_mb": 788.1,
+   "mem_peak_mb": 789.1
+  },
+  "client": {
+   "cpu_s": 6.9,
+   "cpu_avg_pct": 245.7,
+   "cpu_peak_pct": 440.6,
+   "mem_avg_mb": 285.4,
+   "mem_peak_mb": 407.1
+  },
+  "postgres": {
+   "cpu_s": 0.67,
+   "cpu_avg_pct": 23.9,
+   "cpu_peak_pct": 68.3,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-rest-4-r1",
+  "stack": "java",
+  "protocol": "rest",
+  "nb": 4,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.58,
+  "server": {
+   "cpu_s": 1.17,
+   "cpu_avg_pct": 45.4,
+   "cpu_peak_pct": 119.2,
+   "mem_avg_mb": 793.1,
+   "mem_peak_mb": 797.1
+  },
+  "client": {
+   "cpu_s": 7.65,
+   "cpu_avg_pct": 296.9,
+   "cpu_peak_pct": 596.4,
+   "mem_avg_mb": 276.7,
+   "mem_peak_mb": 388.6
+  },
+  "postgres": {
+   "cpu_s": 0.74,
+   "cpu_avg_pct": 28.7,
+   "cpu_peak_pct": 76.0,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-rest-8-r1",
+  "stack": "java",
+  "protocol": "rest",
+  "nb": 8,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.54,
+  "server": {
+   "cpu_s": 1.29,
+   "cpu_avg_pct": 50.9,
+   "cpu_peak_pct": 131.9,
+   "mem_avg_mb": 797.1,
+   "mem_peak_mb": 797.2
+  },
+  "client": {
+   "cpu_s": 7.9,
+   "cpu_avg_pct": 311.5,
+   "cpu_peak_pct": 645.6,
+   "mem_avg_mb": 282.8,
+   "mem_peak_mb": 403.4
+  },
+  "postgres": {
+   "cpu_s": 0.77,
+   "cpu_avg_pct": 30.4,
+   "cpu_peak_pct": 78.7,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-rest-12-r1",
+  "stack": "java",
+  "protocol": "rest",
+  "nb": 12,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.53,
+  "server": {
+   "cpu_s": 1.36,
+   "cpu_avg_pct": 53.7,
+   "cpu_peak_pct": 139.2,
+   "mem_avg_mb": 800.1,
+   "mem_peak_mb": 803.8
+  },
+  "client": {
+   "cpu_s": 8.22,
+   "cpu_avg_pct": 324.8,
+   "cpu_peak_pct": 673.0,
+   "mem_avg_mb": 278.9,
+   "mem_peak_mb": 399.8
+  },
+  "postgres": {
+   "cpu_s": 0.77,
+   "cpu_avg_pct": 30.4,
+   "cpu_peak_pct": 78.8,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-rest-16-r1",
+  "stack": "java",
+  "protocol": "rest",
+  "nb": 16,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.49,
+  "server": {
+   "cpu_s": 1.03,
+   "cpu_avg_pct": 41.4,
+   "cpu_peak_pct": 105.8,
+   "mem_avg_mb": 803.8,
+   "mem_peak_mb": 803.8
+  },
+  "client": {
+   "cpu_s": 8.15,
+   "cpu_avg_pct": 327.8,
+   "cpu_peak_pct": 686.9,
+   "mem_avg_mb": 322.4,
+   "mem_peak_mb": 477.0
+  },
+  "postgres": {
+   "cpu_s": 0.84,
+   "cpu_avg_pct": 33.8,
+   "cpu_peak_pct": 84.2,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-rest-24-r1",
+  "stack": "java",
+  "protocol": "rest",
+  "nb": 24,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.5,
+  "server": {
+   "cpu_s": 0.94,
+   "cpu_avg_pct": 37.5,
+   "cpu_peak_pct": 96.2,
+   "mem_avg_mb": 804.2,
+   "mem_peak_mb": 804.4
+  },
+  "client": {
+   "cpu_s": 8.26,
+   "cpu_avg_pct": 329.8,
+   "cpu_peak_pct": 693.7,
+   "mem_avg_mb": 303.0,
+   "mem_peak_mb": 446.6
+  },
+  "postgres": {
+   "cpu_s": 0.8,
+   "cpu_avg_pct": 31.9,
+   "cpu_peak_pct": 80.8,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-rest-32-r1",
+  "stack": "java",
+  "protocol": "rest",
+  "nb": 32,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.53,
+  "server": {
+   "cpu_s": 1.09,
+   "cpu_avg_pct": 43.2,
+   "cpu_peak_pct": 111.9,
+   "mem_avg_mb": 805.0,
+   "mem_peak_mb": 805.4
+  },
+  "client": {
+   "cpu_s": 8.51,
+   "cpu_avg_pct": 336.9,
+   "cpu_peak_pct": 711.2,
+   "mem_avg_mb": 283.5,
+   "mem_peak_mb": 403.3
+  },
+  "postgres": {
+   "cpu_s": 0.84,
+   "cpu_avg_pct": 33.3,
+   "cpu_peak_pct": 86.2,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-rest-48-r1",
+  "stack": "java",
+  "protocol": "rest",
+  "nb": 48,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.52,
+  "server": {
+   "cpu_s": 0.92,
+   "cpu_avg_pct": 36.5,
+   "cpu_peak_pct": 94.6,
+   "mem_avg_mb": 868.0,
+   "mem_peak_mb": 933.9
+  },
+  "client": {
+   "cpu_s": 8.32,
+   "cpu_avg_pct": 330.5,
+   "cpu_peak_pct": 702.8,
+   "mem_avg_mb": 285.0,
+   "mem_peak_mb": 404.0
+  },
+  "postgres": {
+   "cpu_s": 0.81,
+   "cpu_avg_pct": 32.2,
+   "cpu_peak_pct": 82.0,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-rest-64-r1",
+  "stack": "java",
+  "protocol": "rest",
+  "nb": 64,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 4.1,
+  "server": {
+   "cpu_s": 0.84,
+   "cpu_avg_pct": 20.5,
+   "cpu_peak_pct": 60.0,
+   "mem_avg_mb": 933.9,
+   "mem_peak_mb": 934.0
+  },
+  "client": {
+   "cpu_s": 5.43,
+   "cpu_avg_pct": 132.5,
+   "cpu_peak_pct": 432.5,
+   "mem_avg_mb": 307.8,
+   "mem_peak_mb": 392.1
+  },
+  "postgres": {
+   "cpu_s": 0.58,
+   "cpu_avg_pct": 14.2,
+   "cpu_peak_pct": 34.6,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-thrift-1-r1",
+  "stack": "java",
+  "protocol": "thrift",
+  "nb": 1,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.77,
+  "server": {
+   "cpu_s": 0.93,
+   "cpu_avg_pct": 33.6,
+   "cpu_peak_pct": 92.6,
+   "mem_avg_mb": 933.9,
+   "mem_peak_mb": 934.0
+  },
+  "client": {
+   "cpu_s": 5.88,
+   "cpu_avg_pct": 212.2,
+   "cpu_peak_pct": 451.0,
+   "mem_avg_mb": 315.1,
+   "mem_peak_mb": 478.9
+  },
+  "postgres": {
+   "cpu_s": 0.61,
+   "cpu_avg_pct": 22.0,
+   "cpu_peak_pct": 62.0,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-thrift-4-r1",
+  "stack": "java",
+  "protocol": "thrift",
+  "nb": 4,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.58,
+  "server": {
+   "cpu_s": 0.9,
+   "cpu_avg_pct": 34.9,
+   "cpu_peak_pct": 89.6,
+   "mem_avg_mb": 935.2,
+   "mem_peak_mb": 936.5
+  },
+  "client": {
+   "cpu_s": 6.06,
+   "cpu_avg_pct": 235.2,
+   "cpu_peak_pct": 457.8,
+   "mem_avg_mb": 297.3,
+   "mem_peak_mb": 429.9
+  },
+  "postgres": {
+   "cpu_s": 0.7,
+   "cpu_avg_pct": 27.2,
+   "cpu_peak_pct": 71.3,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-thrift-8-r1",
+  "stack": "java",
+  "protocol": "thrift",
+  "nb": 8,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.6,
+  "server": {
+   "cpu_s": 1.02,
+   "cpu_avg_pct": 39.3,
+   "cpu_peak_pct": 101.3,
+   "mem_avg_mb": 937.3,
+   "mem_peak_mb": 938.1
+  },
+  "client": {
+   "cpu_s": 6.53,
+   "cpu_avg_pct": 251.6,
+   "cpu_peak_pct": 495.5,
+   "mem_avg_mb": 332.5,
+   "mem_peak_mb": 503.9
+  },
+  "postgres": {
+   "cpu_s": 0.78,
+   "cpu_avg_pct": 30.1,
+   "cpu_peak_pct": 79.7,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-thrift-12-r1",
+  "stack": "java",
+  "protocol": "thrift",
+  "nb": 12,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.5,
+  "server": {
+   "cpu_s": 1.26,
+   "cpu_avg_pct": 50.5,
+   "cpu_peak_pct": 125.2,
+   "mem_avg_mb": 939.1,
+   "mem_peak_mb": 940.0
+  },
+  "client": {
+   "cpu_s": 6.46,
+   "cpu_avg_pct": 258.7,
+   "cpu_peak_pct": 529.3,
+   "mem_avg_mb": 368.0,
+   "mem_peak_mb": 583.5
+  },
+  "postgres": {
+   "cpu_s": 0.77,
+   "cpu_avg_pct": 30.8,
+   "cpu_peak_pct": 78.0,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-thrift-16-r1",
+  "stack": "java",
+  "protocol": "thrift",
+  "nb": 16,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.48,
+  "server": {
+   "cpu_s": 0.98,
+   "cpu_avg_pct": 39.5,
+   "cpu_peak_pct": 98.5,
+   "mem_avg_mb": 941.1,
+   "mem_peak_mb": 942.3
+  },
+  "client": {
+   "cpu_s": 6.57,
+   "cpu_avg_pct": 264.9,
+   "cpu_peak_pct": 545.6,
+   "mem_avg_mb": 339.2,
+   "mem_peak_mb": 531.3
+  },
+  "postgres": {
+   "cpu_s": 0.78,
+   "cpu_avg_pct": 31.4,
+   "cpu_peak_pct": 80.0,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-thrift-24-r1",
+  "stack": "java",
+  "protocol": "thrift",
+  "nb": 24,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.44,
+  "server": {
+   "cpu_s": 0.9,
+   "cpu_avg_pct": 36.9,
+   "cpu_peak_pct": 88.6,
+   "mem_avg_mb": 943.0,
+   "mem_peak_mb": 943.8
+  },
+  "client": {
+   "cpu_s": 6.4,
+   "cpu_avg_pct": 262.2,
+   "cpu_peak_pct": 541.5,
+   "mem_avg_mb": 342.2,
+   "mem_peak_mb": 534.8
+  },
+  "postgres": {
+   "cpu_s": 0.81,
+   "cpu_avg_pct": 33.2,
+   "cpu_peak_pct": 82.5,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-thrift-32-r1",
+  "stack": "java",
+  "protocol": "thrift",
+  "nb": 32,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.5,
+  "server": {
+   "cpu_s": 0.91,
+   "cpu_avg_pct": 36.4,
+   "cpu_peak_pct": 89.7,
+   "mem_avg_mb": 944.4,
+   "mem_peak_mb": 945.1
+  },
+  "client": {
+   "cpu_s": 6.95,
+   "cpu_avg_pct": 278.0,
+   "cpu_peak_pct": 573.4,
+   "mem_avg_mb": 375.6,
+   "mem_peak_mb": 603.0
+  },
+  "postgres": {
+   "cpu_s": 0.75,
+   "cpu_avg_pct": 30.0,
+   "cpu_peak_pct": 76.5,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-thrift-48-r1",
+  "stack": "java",
+  "protocol": "thrift",
+  "nb": 48,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.46,
+  "server": {
+   "cpu_s": 0.91,
+   "cpu_avg_pct": 37.0,
+   "cpu_peak_pct": 91.0,
+   "mem_avg_mb": 945.9,
+   "mem_peak_mb": 946.7
+  },
+  "client": {
+   "cpu_s": 6.65,
+   "cpu_avg_pct": 270.1,
+   "cpu_peak_pct": 555.1,
+   "mem_avg_mb": 356.5,
+   "mem_peak_mb": 561.1
+  },
+  "postgres": {
+   "cpu_s": 0.8,
+   "cpu_avg_pct": 32.5,
+   "cpu_peak_pct": 81.8,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-thrift-64-r1",
+  "stack": "java",
+  "protocol": "thrift",
+  "nb": 64,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 4.31,
+  "server": {
+   "cpu_s": 0.95,
+   "cpu_avg_pct": 22.0,
+   "cpu_peak_pct": 55.9,
+   "mem_avg_mb": 947.1,
+   "mem_peak_mb": 947.4
+  },
+  "client": {
+   "cpu_s": 6.4,
+   "cpu_avg_pct": 148.3,
+   "cpu_peak_pct": 432.4,
+   "mem_avg_mb": 314.3,
+   "mem_peak_mb": 408.1
+  },
+  "postgres": {
+   "cpu_s": 0.68,
+   "cpu_avg_pct": 15.8,
+   "cpu_peak_pct": 39.7,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-protobuf-1-r1",
+  "stack": "java",
+  "protocol": "protobuf",
+  "nb": 1,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.79,
+  "server": {
+   "cpu_s": 0.76,
+   "cpu_avg_pct": 27.2,
+   "cpu_peak_pct": 77.2,
+   "mem_avg_mb": 941.2,
+   "mem_peak_mb": 947.4
+  },
+  "client": {
+   "cpu_s": 6.73,
+   "cpu_avg_pct": 240.8,
+   "cpu_peak_pct": 445.6,
+   "mem_avg_mb": 305.2,
+   "mem_peak_mb": 450.8
+  },
+  "postgres": {
+   "cpu_s": 0.79,
+   "cpu_avg_pct": 28.3,
+   "cpu_peak_pct": 80.2,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-protobuf-4-r1",
+  "stack": "java",
+  "protocol": "protobuf",
+  "nb": 4,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.59,
+  "server": {
+   "cpu_s": 0.82,
+   "cpu_avg_pct": 31.7,
+   "cpu_peak_pct": 83.0,
+   "mem_avg_mb": 931.4,
+   "mem_peak_mb": 931.4
+  },
+  "client": {
+   "cpu_s": 7.28,
+   "cpu_avg_pct": 281.2,
+   "cpu_peak_pct": 561.8,
+   "mem_avg_mb": 334.2,
+   "mem_peak_mb": 533.0
+  },
+  "postgres": {
+   "cpu_s": 0.79,
+   "cpu_avg_pct": 30.5,
+   "cpu_peak_pct": 78.9,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-protobuf-8-r1",
+  "stack": "java",
+  "protocol": "protobuf",
+  "nb": 8,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.56,
+  "server": {
+   "cpu_s": 1.01,
+   "cpu_avg_pct": 39.5,
+   "cpu_peak_pct": 103.5,
+   "mem_avg_mb": 931.5,
+   "mem_peak_mb": 931.5
+  },
+  "client": {
+   "cpu_s": 7.65,
+   "cpu_avg_pct": 299.3,
+   "cpu_peak_pct": 612.6,
+   "mem_avg_mb": 285.4,
+   "mem_peak_mb": 405.3
+  },
+  "postgres": {
+   "cpu_s": 0.99,
+   "cpu_avg_pct": 38.7,
+   "cpu_peak_pct": 92.8,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-protobuf-12-r1",
+  "stack": "java",
+  "protocol": "protobuf",
+  "nb": 12,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.51,
+  "server": {
+   "cpu_s": 0.87,
+   "cpu_avg_pct": 34.6,
+   "cpu_peak_pct": 89.4,
+   "mem_avg_mb": 931.5,
+   "mem_peak_mb": 931.6
+  },
+  "client": {
+   "cpu_s": 7.65,
+   "cpu_avg_pct": 304.7,
+   "cpu_peak_pct": 625.3,
+   "mem_avg_mb": 346.4,
+   "mem_peak_mb": 534.3
+  },
+  "postgres": {
+   "cpu_s": 0.84,
+   "cpu_avg_pct": 33.5,
+   "cpu_peak_pct": 86.3,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-protobuf-16-r1",
+  "stack": "java",
+  "protocol": "protobuf",
+  "nb": 16,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.51,
+  "server": {
+   "cpu_s": 0.86,
+   "cpu_avg_pct": 34.2,
+   "cpu_peak_pct": 88.1,
+   "mem_avg_mb": 987.3,
+   "mem_peak_mb": 1044.0
+  },
+  "client": {
+   "cpu_s": 7.98,
+   "cpu_avg_pct": 317.7,
+   "cpu_peak_pct": 662.4,
+   "mem_avg_mb": 370.3,
+   "mem_peak_mb": 576.4
+  },
+  "postgres": {
+   "cpu_s": 0.87,
+   "cpu_avg_pct": 34.6,
+   "cpu_peak_pct": 89.1,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-protobuf-24-r1",
+  "stack": "java",
+  "protocol": "protobuf",
+  "nb": 24,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.5,
+  "server": {
+   "cpu_s": 0.79,
+   "cpu_avg_pct": 31.6,
+   "cpu_peak_pct": 80.7,
+   "mem_avg_mb": 1044.0,
+   "mem_peak_mb": 1044.0
+  },
+  "client": {
+   "cpu_s": 7.51,
+   "cpu_avg_pct": 300.3,
+   "cpu_peak_pct": 618.3,
+   "mem_avg_mb": 343.9,
+   "mem_peak_mb": 534.0
+  },
+  "postgres": {
+   "cpu_s": 0.85,
+   "cpu_avg_pct": 34.0,
+   "cpu_peak_pct": 86.8,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-protobuf-32-r1",
+  "stack": "java",
+  "protocol": "protobuf",
+  "nb": 32,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.52,
+  "server": {
+   "cpu_s": 0.82,
+   "cpu_avg_pct": 32.5,
+   "cpu_peak_pct": 83.4,
+   "mem_avg_mb": 1044.0,
+   "mem_peak_mb": 1044.0
+  },
+  "client": {
+   "cpu_s": 7.69,
+   "cpu_avg_pct": 305.2,
+   "cpu_peak_pct": 630.9,
+   "mem_avg_mb": 344.4,
+   "mem_peak_mb": 536.1
+  },
+  "postgres": {
+   "cpu_s": 0.91,
+   "cpu_avg_pct": 36.1,
+   "cpu_peak_pct": 91.6,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-protobuf-48-r1",
+  "stack": "java",
+  "protocol": "protobuf",
+  "nb": 48,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.65,
+  "server": {
+   "cpu_s": 0.79,
+   "cpu_avg_pct": 29.8,
+   "cpu_peak_pct": 81.1,
+   "mem_avg_mb": 1044.0,
+   "mem_peak_mb": 1044.0
+  },
+  "client": {
+   "cpu_s": 8.0,
+   "cpu_avg_pct": 301.8,
+   "cpu_peak_pct": 604.5,
+   "mem_avg_mb": 347.0,
+   "mem_peak_mb": 525.7
+  },
+  "postgres": {
+   "cpu_s": 0.88,
+   "cpu_avg_pct": 33.2,
+   "cpu_peak_pct": 90.4,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-protobuf-64-r1",
+  "stack": "java",
+  "protocol": "protobuf",
+  "nb": 64,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 4.33,
+  "server": {
+   "cpu_s": 0.72,
+   "cpu_avg_pct": 16.6,
+   "cpu_peak_pct": 53.2,
+   "mem_avg_mb": 1044.0,
+   "mem_peak_mb": 1044.1
+  },
+  "client": {
+   "cpu_s": 6.47,
+   "cpu_avg_pct": 149.3,
+   "cpu_peak_pct": 460.0,
+   "mem_avg_mb": 294.7,
+   "mem_peak_mb": 374.8
+  },
+  "postgres": {
+   "cpu_s": 0.68,
+   "cpu_avg_pct": 15.7,
+   "cpu_peak_pct": 39.6,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-rest-1-r1",
+  "stack": "java",
+  "protocol": "rest",
+  "nb": 1,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.82,
+  "server": {
+   "cpu_s": 0.82,
+   "cpu_avg_pct": 29.1,
+   "cpu_peak_pct": 83.0,
+   "mem_avg_mb": 1044.0,
+   "mem_peak_mb": 1044.0
+  },
+  "client": {
+   "cpu_s": 7.51,
+   "cpu_avg_pct": 266.3,
+   "cpu_peak_pct": 471.4,
+   "mem_avg_mb": 293.1,
+   "mem_peak_mb": 413.6
+  },
+  "postgres": {
+   "cpu_s": 0.7,
+   "cpu_avg_pct": 24.8,
+   "cpu_peak_pct": 69.8,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-rest-4-r1",
+  "stack": "java",
+  "protocol": "rest",
+  "nb": 4,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.58,
+  "server": {
+   "cpu_s": 0.87,
+   "cpu_avg_pct": 33.8,
+   "cpu_peak_pct": 89.5,
+   "mem_avg_mb": 1044.1,
+   "mem_peak_mb": 1044.1
+  },
+  "client": {
+   "cpu_s": 8.05,
+   "cpu_avg_pct": 312.5,
+   "cpu_peak_pct": 638.7,
+   "mem_avg_mb": 324.4,
+   "mem_peak_mb": 470.8
+  },
+  "postgres": {
+   "cpu_s": 0.89,
+   "cpu_avg_pct": 34.5,
+   "cpu_peak_pct": 91.5,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-rest-8-r1",
+  "stack": "java",
+  "protocol": "rest",
+  "nb": 8,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.5,
+  "server": {
+   "cpu_s": 0.92,
+   "cpu_avg_pct": 36.9,
+   "cpu_peak_pct": 93.0,
+   "mem_avg_mb": 1044.1,
+   "mem_peak_mb": 1044.1
+  },
+  "client": {
+   "cpu_s": 7.64,
+   "cpu_avg_pct": 306.0,
+   "cpu_peak_pct": 628.2,
+   "mem_avg_mb": 295.4,
+   "mem_peak_mb": 431.5
+  },
+  "postgres": {
+   "cpu_s": 0.8,
+   "cpu_avg_pct": 32.0,
+   "cpu_peak_pct": 80.9,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-rest-12-r1",
+  "stack": "java",
+  "protocol": "rest",
+  "nb": 12,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.52,
+  "server": {
+   "cpu_s": 0.91,
+   "cpu_avg_pct": 36.2,
+   "cpu_peak_pct": 91.7,
+   "mem_avg_mb": 1044.1,
+   "mem_peak_mb": 1044.1
+  },
+  "client": {
+   "cpu_s": 8.23,
+   "cpu_avg_pct": 327.1,
+   "cpu_peak_pct": 680.8,
+   "mem_avg_mb": 296.2,
+   "mem_peak_mb": 426.0
+  },
+  "postgres": {
+   "cpu_s": 0.86,
+   "cpu_avg_pct": 34.2,
+   "cpu_peak_pct": 87.7,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-rest-16-r1",
+  "stack": "java",
+  "protocol": "rest",
+  "nb": 16,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.54,
+  "server": {
+   "cpu_s": 0.91,
+   "cpu_avg_pct": 35.8,
+   "cpu_peak_pct": 92.6,
+   "mem_avg_mb": 1044.1,
+   "mem_peak_mb": 1044.1
+  },
+  "client": {
+   "cpu_s": 8.53,
+   "cpu_avg_pct": 335.3,
+   "cpu_peak_pct": 702.7,
+   "mem_avg_mb": 302.4,
+   "mem_peak_mb": 433.9
+  },
+  "postgres": {
+   "cpu_s": 0.93,
+   "cpu_avg_pct": 36.6,
+   "cpu_peak_pct": 93.6,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-rest-24-r1",
+  "stack": "java",
+  "protocol": "rest",
+  "nb": 24,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.53,
+  "server": {
+   "cpu_s": 0.91,
+   "cpu_avg_pct": 36.0,
+   "cpu_peak_pct": 92.1,
+   "mem_avg_mb": 1036.1,
+   "mem_peak_mb": 1044.1
+  },
+  "client": {
+   "cpu_s": 8.32,
+   "cpu_avg_pct": 329.2,
+   "cpu_peak_pct": 689.7,
+   "mem_avg_mb": 300.9,
+   "mem_peak_mb": 442.8
+  },
+  "postgres": {
+   "cpu_s": 0.86,
+   "cpu_avg_pct": 34.0,
+   "cpu_peak_pct": 87.0,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-rest-32-r1",
+  "stack": "java",
+  "protocol": "rest",
+  "nb": 32,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.53,
+  "server": {
+   "cpu_s": 0.9,
+   "cpu_avg_pct": 35.6,
+   "cpu_peak_pct": 92.7,
+   "mem_avg_mb": 1028.1,
+   "mem_peak_mb": 1028.1
+  },
+  "client": {
+   "cpu_s": 8.25,
+   "cpu_avg_pct": 325.9,
+   "cpu_peak_pct": 681.4,
+   "mem_avg_mb": 300.8,
+   "mem_peak_mb": 429.3
+  },
+  "postgres": {
+   "cpu_s": 0.89,
+   "cpu_avg_pct": 35.2,
+   "cpu_peak_pct": 89.8,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-rest-48-r1",
+  "stack": "java",
+  "protocol": "rest",
+  "nb": 48,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.53,
+  "server": {
+   "cpu_s": 0.92,
+   "cpu_avg_pct": 36.3,
+   "cpu_peak_pct": 93.2,
+   "mem_avg_mb": 1028.1,
+   "mem_peak_mb": 1028.1
+  },
+  "client": {
+   "cpu_s": 8.56,
+   "cpu_avg_pct": 337.9,
+   "cpu_peak_pct": 716.5,
+   "mem_avg_mb": 318.2,
+   "mem_peak_mb": 466.7
+  },
+  "postgres": {
+   "cpu_s": 0.84,
+   "cpu_avg_pct": 33.2,
+   "cpu_peak_pct": 84.1,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-rest-64-r1",
+  "stack": "java",
+  "protocol": "rest",
+  "nb": 64,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 4.1,
+  "server": {
+   "cpu_s": 0.75,
+   "cpu_avg_pct": 18.3,
+   "cpu_peak_pct": 56.8,
+   "mem_avg_mb": 1028.1,
+   "mem_peak_mb": 1028.1
+  },
+  "client": {
+   "cpu_s": 5.5,
+   "cpu_avg_pct": 134.2,
+   "cpu_peak_pct": 447.7,
+   "mem_avg_mb": 317.7,
+   "mem_peak_mb": 416.0
+  },
+  "postgres": {
+   "cpu_s": 0.68,
+   "cpu_avg_pct": 16.6,
+   "cpu_peak_pct": 39.8,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-thrift-1-r1",
+  "stack": "java",
+  "protocol": "thrift",
+  "nb": 1,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.76,
+  "server": {
+   "cpu_s": 0.79,
+   "cpu_avg_pct": 28.6,
+   "cpu_peak_pct": 78.4,
+   "mem_avg_mb": 1028.1,
+   "mem_peak_mb": 1028.1
+  },
+  "client": {
+   "cpu_s": 5.85,
+   "cpu_avg_pct": 211.6,
+   "cpu_peak_pct": 449.3,
+   "mem_avg_mb": 326.8,
+   "mem_peak_mb": 494.2
+  },
+  "postgres": {
+   "cpu_s": 0.68,
+   "cpu_avg_pct": 24.6,
+   "cpu_peak_pct": 68.2,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-thrift-4-r1",
+  "stack": "java",
+  "protocol": "thrift",
+  "nb": 4,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.6,
+  "server": {
+   "cpu_s": 0.89,
+   "cpu_avg_pct": 34.2,
+   "cpu_peak_pct": 88.6,
+   "mem_avg_mb": 1028.1,
+   "mem_peak_mb": 1028.2
+  },
+  "client": {
+   "cpu_s": 6.24,
+   "cpu_avg_pct": 240.0,
+   "cpu_peak_pct": 471.8,
+   "mem_avg_mb": 336.0,
+   "mem_peak_mb": 525.4
+  },
+  "postgres": {
+   "cpu_s": 0.74,
+   "cpu_avg_pct": 28.5,
+   "cpu_peak_pct": 75.4,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-thrift-8-r1",
+  "stack": "java",
+  "protocol": "thrift",
+  "nb": 8,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.49,
+  "server": {
+   "cpu_s": 0.91,
+   "cpu_avg_pct": 36.5,
+   "cpu_peak_pct": 90.3,
+   "mem_avg_mb": 1028.2,
+   "mem_peak_mb": 1028.2
+  },
+  "client": {
+   "cpu_s": 6.19,
+   "cpu_avg_pct": 248.5,
+   "cpu_peak_pct": 504.2,
+   "mem_avg_mb": 308.1,
+   "mem_peak_mb": 447.2
+  },
+  "postgres": {
+   "cpu_s": 0.78,
+   "cpu_avg_pct": 31.3,
+   "cpu_peak_pct": 79.2,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-thrift-12-r1",
+  "stack": "java",
+  "protocol": "thrift",
+  "nb": 12,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.46,
+  "server": {
+   "cpu_s": 0.93,
+   "cpu_avg_pct": 37.8,
+   "cpu_peak_pct": 92.1,
+   "mem_avg_mb": 1028.2,
+   "mem_peak_mb": 1028.2
+  },
+  "client": {
+   "cpu_s": 6.26,
+   "cpu_avg_pct": 254.3,
+   "cpu_peak_pct": 521.8,
+   "mem_avg_mb": 307.9,
+   "mem_peak_mb": 451.7
+  },
+  "postgres": {
+   "cpu_s": 0.84,
+   "cpu_avg_pct": 34.1,
+   "cpu_peak_pct": 85.0,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-thrift-16-r1",
+  "stack": "java",
+  "protocol": "thrift",
+  "nb": 16,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.44,
+  "server": {
+   "cpu_s": 0.92,
+   "cpu_avg_pct": 37.7,
+   "cpu_peak_pct": 91.4,
+   "mem_avg_mb": 1028.4,
+   "mem_peak_mb": 1028.5
+  },
+  "client": {
+   "cpu_s": 6.36,
+   "cpu_avg_pct": 260.6,
+   "cpu_peak_pct": 538.0,
+   "mem_avg_mb": 342.6,
+   "mem_peak_mb": 532.3
+  },
+  "postgres": {
+   "cpu_s": 0.8,
+   "cpu_avg_pct": 32.8,
+   "cpu_peak_pct": 81.1,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-thrift-24-r1",
+  "stack": "java",
+  "protocol": "thrift",
+  "nb": 24,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.46,
+  "server": {
+   "cpu_s": 0.92,
+   "cpu_avg_pct": 37.5,
+   "cpu_peak_pct": 90.7,
+   "mem_avg_mb": 1028.5,
+   "mem_peak_mb": 1028.5
+  },
+  "client": {
+   "cpu_s": 6.69,
+   "cpu_avg_pct": 272.5,
+   "cpu_peak_pct": 557.8,
+   "mem_avg_mb": 365.0,
+   "mem_peak_mb": 579.5
+  },
+  "postgres": {
+   "cpu_s": 0.91,
+   "cpu_avg_pct": 37.1,
+   "cpu_peak_pct": 92.7,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-thrift-32-r1",
+  "stack": "java",
+  "protocol": "thrift",
+  "nb": 32,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.4,
+  "server": {
+   "cpu_s": 0.88,
+   "cpu_avg_pct": 36.7,
+   "cpu_peak_pct": 87.2,
+   "mem_avg_mb": 1028.5,
+   "mem_peak_mb": 1028.5
+  },
+  "client": {
+   "cpu_s": 6.76,
+   "cpu_avg_pct": 281.8,
+   "cpu_peak_pct": 591.3,
+   "mem_avg_mb": 374.3,
+   "mem_peak_mb": 600.0
+  },
+  "postgres": {
+   "cpu_s": 0.79,
+   "cpu_avg_pct": 32.9,
+   "cpu_peak_pct": 81.1,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-thrift-48-r1",
+  "stack": "java",
+  "protocol": "thrift",
+  "nb": 48,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.43,
+  "server": {
+   "cpu_s": 0.91,
+   "cpu_avg_pct": 37.5,
+   "cpu_peak_pct": 90.0,
+   "mem_avg_mb": 1028.5,
+   "mem_peak_mb": 1028.5
+  },
+  "client": {
+   "cpu_s": 6.55,
+   "cpu_avg_pct": 270.1,
+   "cpu_peak_pct": 561.7,
+   "mem_avg_mb": 365.4,
+   "mem_peak_mb": 570.9
+  },
+  "postgres": {
+   "cpu_s": 0.89,
+   "cpu_avg_pct": 36.7,
+   "cpu_peak_pct": 91.0,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-thrift-64-r1",
+  "stack": "java",
+  "protocol": "thrift",
+  "nb": 64,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 4.18,
+  "server": {
+   "cpu_s": 0.65,
+   "cpu_avg_pct": 15.6,
+   "cpu_peak_pct": 49.1,
+   "mem_avg_mb": 1028.5,
+   "mem_peak_mb": 1028.5
+  },
+  "client": {
+   "cpu_s": 6.21,
+   "cpu_avg_pct": 148.6,
+   "cpu_peak_pct": 444.3,
+   "mem_avg_mb": 297.9,
+   "mem_peak_mb": 381.6
+  },
+  "postgres": {
+   "cpu_s": 0.66,
+   "cpu_avg_pct": 15.8,
+   "cpu_peak_pct": 46.1,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-protobuf-1-r1",
+  "stack": "java",
+  "protocol": "protobuf",
+  "nb": 1,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.78,
+  "server": {
+   "cpu_s": 0.71,
+   "cpu_avg_pct": 25.6,
+   "cpu_peak_pct": 72.2,
+   "mem_avg_mb": 1028.5,
+   "mem_peak_mb": 1028.5
+  },
+  "client": {
+   "cpu_s": 6.67,
+   "cpu_avg_pct": 240.2,
+   "cpu_peak_pct": 426.1,
+   "mem_avg_mb": 308.0,
+   "mem_peak_mb": 447.1
+  },
+  "postgres": {
+   "cpu_s": 0.68,
+   "cpu_avg_pct": 24.5,
+   "cpu_peak_pct": 68.1,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-protobuf-4-r1",
+  "stack": "java",
+  "protocol": "protobuf",
+  "nb": 4,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.6,
+  "server": {
+   "cpu_s": 0.79,
+   "cpu_avg_pct": 30.4,
+   "cpu_peak_pct": 80.7,
+   "mem_avg_mb": 1028.5,
+   "mem_peak_mb": 1028.5
+  },
+  "client": {
+   "cpu_s": 7.36,
+   "cpu_avg_pct": 283.5,
+   "cpu_peak_pct": 571.1,
+   "mem_avg_mb": 318.8,
+   "mem_peak_mb": 479.6
+  },
+  "postgres": {
+   "cpu_s": 0.86,
+   "cpu_avg_pct": 33.1,
+   "cpu_peak_pct": 87.9,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-protobuf-8-r1",
+  "stack": "java",
+  "protocol": "protobuf",
+  "nb": 8,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.51,
+  "server": {
+   "cpu_s": 0.8,
+   "cpu_avg_pct": 31.8,
+   "cpu_peak_pct": 82.2,
+   "mem_avg_mb": 1028.5,
+   "mem_peak_mb": 1028.6
+  },
+  "client": {
+   "cpu_s": 7.25,
+   "cpu_avg_pct": 288.4,
+   "cpu_peak_pct": 590.8,
+   "mem_avg_mb": 295.5,
+   "mem_peak_mb": 441.1
+  },
+  "postgres": {
+   "cpu_s": 0.83,
+   "cpu_avg_pct": 33.0,
+   "cpu_peak_pct": 84.8,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-protobuf-12-r1",
+  "stack": "java",
+  "protocol": "protobuf",
+  "nb": 12,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.53,
+  "server": {
+   "cpu_s": 0.87,
+   "cpu_avg_pct": 34.4,
+   "cpu_peak_pct": 88.8,
+   "mem_avg_mb": 1028.6,
+   "mem_peak_mb": 1028.6
+  },
+  "client": {
+   "cpu_s": 7.64,
+   "cpu_avg_pct": 302.5,
+   "cpu_peak_pct": 630.0,
+   "mem_avg_mb": 327.0,
+   "mem_peak_mb": 494.9
+  },
+  "postgres": {
+   "cpu_s": 0.89,
+   "cpu_avg_pct": 35.2,
+   "cpu_peak_pct": 90.9,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-protobuf-16-r1",
+  "stack": "java",
+  "protocol": "protobuf",
+  "nb": 16,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.51,
+  "server": {
+   "cpu_s": 0.81,
+   "cpu_avg_pct": 32.3,
+   "cpu_peak_pct": 83.0,
+   "mem_avg_mb": 1028.6,
+   "mem_peak_mb": 1028.6
+  },
+  "client": {
+   "cpu_s": 7.69,
+   "cpu_avg_pct": 306.5,
+   "cpu_peak_pct": 635.2,
+   "mem_avg_mb": 378.9,
+   "mem_peak_mb": 602.6
+  },
+  "postgres": {
+   "cpu_s": 0.82,
+   "cpu_avg_pct": 32.7,
+   "cpu_peak_pct": 84.0,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-protobuf-24-r1",
+  "stack": "java",
+  "protocol": "protobuf",
+  "nb": 24,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.5,
+  "server": {
+   "cpu_s": 0.81,
+   "cpu_avg_pct": 32.5,
+   "cpu_peak_pct": 82.4,
+   "mem_avg_mb": 1028.7,
+   "mem_peak_mb": 1028.7
+  },
+  "client": {
+   "cpu_s": 7.8,
+   "cpu_avg_pct": 312.6,
+   "cpu_peak_pct": 645.5,
+   "mem_avg_mb": 371.8,
+   "mem_peak_mb": 597.5
+  },
+  "postgres": {
+   "cpu_s": 0.9,
+   "cpu_avg_pct": 36.1,
+   "cpu_peak_pct": 91.5,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-protobuf-32-r1",
+  "stack": "java",
+  "protocol": "protobuf",
+  "nb": 32,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.53,
+  "server": {
+   "cpu_s": 0.8,
+   "cpu_avg_pct": 31.6,
+   "cpu_peak_pct": 80.9,
+   "mem_avg_mb": 1028.7,
+   "mem_peak_mb": 1028.7
+  },
+  "client": {
+   "cpu_s": 7.97,
+   "cpu_avg_pct": 314.8,
+   "cpu_peak_pct": 655.1,
+   "mem_avg_mb": 352.0,
+   "mem_peak_mb": 554.2
+  },
+  "postgres": {
+   "cpu_s": 0.86,
+   "cpu_avg_pct": 34.0,
+   "cpu_peak_pct": 86.9,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-protobuf-48-r1",
+  "stack": "java",
+  "protocol": "protobuf",
+  "nb": 48,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.5,
+  "server": {
+   "cpu_s": 0.81,
+   "cpu_avg_pct": 32.4,
+   "cpu_peak_pct": 82.3,
+   "mem_avg_mb": 1028.7,
+   "mem_peak_mb": 1028.7
+  },
+  "client": {
+   "cpu_s": 7.72,
+   "cpu_avg_pct": 308.6,
+   "cpu_peak_pct": 636.8,
+   "mem_avg_mb": 354.2,
+   "mem_peak_mb": 544.9
+  },
+  "postgres": {
+   "cpu_s": 0.89,
+   "cpu_avg_pct": 35.6,
+   "cpu_peak_pct": 90.4,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-protobuf-64-r1",
+  "stack": "java",
+  "protocol": "protobuf",
+  "nb": 64,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 4.31,
+  "server": {
+   "cpu_s": 0.7,
+   "cpu_avg_pct": 16.3,
+   "cpu_peak_pct": 51.0,
+   "mem_avg_mb": 1028.7,
+   "mem_peak_mb": 1028.7
+  },
+  "client": {
+   "cpu_s": 6.18,
+   "cpu_avg_pct": 143.5,
+   "cpu_peak_pct": 420.6,
+   "mem_avg_mb": 285.1,
+   "mem_peak_mb": 366.0
+  },
+  "postgres": {
+   "cpu_s": 0.68,
+   "cpu_avg_pct": 15.8,
+   "cpu_peak_pct": 41.8,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-rest-1-r2",
+  "stack": "java",
+  "protocol": "rest",
+  "nb": 1,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.8,
+  "server": {
+   "cpu_s": 0.76,
+   "cpu_avg_pct": 27.1,
+   "cpu_peak_pct": 77.3,
+   "mem_avg_mb": 1028.6,
+   "mem_peak_mb": 1028.6
+  },
+  "client": {
+   "cpu_s": 6.8,
+   "cpu_avg_pct": 242.5,
+   "cpu_peak_pct": 434.5,
+   "mem_avg_mb": 291.0,
+   "mem_peak_mb": 414.8
+  },
+  "postgres": {
+   "cpu_s": 0.76,
+   "cpu_avg_pct": 27.1,
+   "cpu_peak_pct": 77.2,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-rest-4-r2",
+  "stack": "java",
+  "protocol": "rest",
+  "nb": 4,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.6,
+  "server": {
+   "cpu_s": 0.86,
+   "cpu_avg_pct": 33.1,
+   "cpu_peak_pct": 86.7,
+   "mem_avg_mb": 1028.7,
+   "mem_peak_mb": 1028.7
+  },
+  "client": {
+   "cpu_s": 7.85,
+   "cpu_avg_pct": 302.3,
+   "cpu_peak_pct": 597.4,
+   "mem_avg_mb": 279.6,
+   "mem_peak_mb": 397.8
+  },
+  "postgres": {
+   "cpu_s": 0.78,
+   "cpu_avg_pct": 30.0,
+   "cpu_peak_pct": 78.7,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-rest-8-r2",
+  "stack": "java",
+  "protocol": "rest",
+  "nb": 8,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.54,
+  "server": {
+   "cpu_s": 0.89,
+   "cpu_avg_pct": 35.0,
+   "cpu_peak_pct": 91.7,
+   "mem_avg_mb": 1028.7,
+   "mem_peak_mb": 1028.7
+  },
+  "client": {
+   "cpu_s": 7.72,
+   "cpu_avg_pct": 303.9,
+   "cpu_peak_pct": 622.7,
+   "mem_avg_mb": 288.8,
+   "mem_peak_mb": 416.0
+  },
+  "postgres": {
+   "cpu_s": 0.82,
+   "cpu_avg_pct": 32.3,
+   "cpu_peak_pct": 84.5,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-rest-12-r2",
+  "stack": "java",
+  "protocol": "rest",
+  "nb": 12,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.54,
+  "server": {
+   "cpu_s": 0.9,
+   "cpu_avg_pct": 35.4,
+   "cpu_peak_pct": 91.6,
+   "mem_avg_mb": 1028.7,
+   "mem_peak_mb": 1028.8
+  },
+  "client": {
+   "cpu_s": 8.47,
+   "cpu_avg_pct": 333.1,
+   "cpu_peak_pct": 703.6,
+   "mem_avg_mb": 316.5,
+   "mem_peak_mb": 460.5
+  },
+  "postgres": {
+   "cpu_s": 0.94,
+   "cpu_avg_pct": 37.0,
+   "cpu_peak_pct": 95.6,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-rest-16-r2",
+  "stack": "java",
+  "protocol": "rest",
+  "nb": 16,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.53,
+  "server": {
+   "cpu_s": 0.9,
+   "cpu_avg_pct": 35.5,
+   "cpu_peak_pct": 92.1,
+   "mem_avg_mb": 1028.8,
+   "mem_peak_mb": 1028.8
+  },
+  "client": {
+   "cpu_s": 8.57,
+   "cpu_avg_pct": 338.2,
+   "cpu_peak_pct": 710.9,
+   "mem_avg_mb": 287.0,
+   "mem_peak_mb": 410.4
+  },
+  "postgres": {
+   "cpu_s": 0.84,
+   "cpu_avg_pct": 33.1,
+   "cpu_peak_pct": 85.9,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-rest-24-r2",
+  "stack": "java",
+  "protocol": "rest",
+  "nb": 24,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.54,
+  "server": {
+   "cpu_s": 0.91,
+   "cpu_avg_pct": 35.8,
+   "cpu_peak_pct": 92.1,
+   "mem_avg_mb": 1028.8,
+   "mem_peak_mb": 1028.8
+  },
+  "client": {
+   "cpu_s": 8.58,
+   "cpu_avg_pct": 337.9,
+   "cpu_peak_pct": 716.8,
+   "mem_avg_mb": 304.2,
+   "mem_peak_mb": 439.9
+  },
+  "postgres": {
+   "cpu_s": 0.97,
+   "cpu_avg_pct": 38.2,
+   "cpu_peak_pct": 98.2,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-rest-32-r2",
+  "stack": "java",
+  "protocol": "rest",
+  "nb": 32,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.54,
+  "server": {
+   "cpu_s": 0.91,
+   "cpu_avg_pct": 35.8,
+   "cpu_peak_pct": 92.4,
+   "mem_avg_mb": 1028.8,
+   "mem_peak_mb": 1028.8
+  },
+  "client": {
+   "cpu_s": 8.59,
+   "cpu_avg_pct": 338.3,
+   "cpu_peak_pct": 714.8,
+   "mem_avg_mb": 291.4,
+   "mem_peak_mb": 417.8
+  },
+  "postgres": {
+   "cpu_s": 0.8,
+   "cpu_avg_pct": 31.5,
+   "cpu_peak_pct": 81.2,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-rest-48-r2",
+  "stack": "java",
+  "protocol": "rest",
+  "nb": 48,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.53,
+  "server": {
+   "cpu_s": 0.92,
+   "cpu_avg_pct": 36.4,
+   "cpu_peak_pct": 93.3,
+   "mem_avg_mb": 1025.8,
+   "mem_peak_mb": 1028.8
+  },
+  "client": {
+   "cpu_s": 8.61,
+   "cpu_avg_pct": 340.3,
+   "cpu_peak_pct": 719.0,
+   "mem_avg_mb": 319.5,
+   "mem_peak_mb": 473.0
+  },
+  "postgres": {
+   "cpu_s": 0.89,
+   "cpu_avg_pct": 35.2,
+   "cpu_peak_pct": 90.3,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-rest-64-r2",
+  "stack": "java",
+  "protocol": "rest",
+  "nb": 64,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 4.1,
+  "server": {
+   "cpu_s": 0.75,
+   "cpu_avg_pct": 18.3,
+   "cpu_peak_pct": 57.2,
+   "mem_avg_mb": 1022.8,
+   "mem_peak_mb": 1022.8
+  },
+  "client": {
+   "cpu_s": 5.36,
+   "cpu_avg_pct": 130.6,
+   "cpu_peak_pct": 444.9,
+   "mem_avg_mb": 326.8,
+   "mem_peak_mb": 425.6
+  },
+  "postgres": {
+   "cpu_s": 0.62,
+   "cpu_avg_pct": 15.1,
+   "cpu_peak_pct": 38.6,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-thrift-1-r2",
+  "stack": "java",
+  "protocol": "thrift",
+  "nb": 1,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.75,
+  "server": {
+   "cpu_s": 0.8,
+   "cpu_avg_pct": 29.1,
+   "cpu_peak_pct": 78.4,
+   "mem_avg_mb": 1022.8,
+   "mem_peak_mb": 1022.8
+  },
+  "client": {
+   "cpu_s": 5.59,
+   "cpu_avg_pct": 203.4,
+   "cpu_peak_pct": 426.1,
+   "mem_avg_mb": 304.8,
+   "mem_peak_mb": 437.8
+  },
+  "postgres": {
+   "cpu_s": 0.69,
+   "cpu_avg_pct": 25.1,
+   "cpu_peak_pct": 69.2,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-thrift-4-r2",
+  "stack": "java",
+  "protocol": "thrift",
+  "nb": 4,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.54,
+  "server": {
+   "cpu_s": 0.89,
+   "cpu_avg_pct": 35.1,
+   "cpu_peak_pct": 87.5,
+   "mem_avg_mb": 1022.8,
+   "mem_peak_mb": 1022.8
+  },
+  "client": {
+   "cpu_s": 6.03,
+   "cpu_avg_pct": 237.6,
+   "cpu_peak_pct": 469.6,
+   "mem_avg_mb": 297.0,
+   "mem_peak_mb": 435.0
+  },
+  "postgres": {
+   "cpu_s": 0.82,
+   "cpu_avg_pct": 32.3,
+   "cpu_peak_pct": 83.4,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-thrift-8-r2",
+  "stack": "java",
+  "protocol": "thrift",
+  "nb": 8,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.49,
+  "server": {
+   "cpu_s": 0.91,
+   "cpu_avg_pct": 36.6,
+   "cpu_peak_pct": 90.4,
+   "mem_avg_mb": 1019.7,
+   "mem_peak_mb": 1022.9
+  },
+  "client": {
+   "cpu_s": 6.18,
+   "cpu_avg_pct": 248.6,
+   "cpu_peak_pct": 506.1,
+   "mem_avg_mb": 293.4,
+   "mem_peak_mb": 416.8
+  },
+  "postgres": {
+   "cpu_s": 0.79,
+   "cpu_avg_pct": 31.8,
+   "cpu_peak_pct": 80.2,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-thrift-12-r2",
+  "stack": "java",
+  "protocol": "thrift",
+  "nb": 12,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.47,
+  "server": {
+   "cpu_s": 0.91,
+   "cpu_avg_pct": 36.9,
+   "cpu_peak_pct": 91.4,
+   "mem_avg_mb": 1014.9,
+   "mem_peak_mb": 1014.9
+  },
+  "client": {
+   "cpu_s": 6.24,
+   "cpu_avg_pct": 253.0,
+   "cpu_peak_pct": 511.9,
+   "mem_avg_mb": 362.7,
+   "mem_peak_mb": 576.7
+  },
+  "postgres": {
+   "cpu_s": 0.86,
+   "cpu_avg_pct": 34.9,
+   "cpu_peak_pct": 87.9,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-thrift-16-r2",
+  "stack": "java",
+  "protocol": "thrift",
+  "nb": 16,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.46,
+  "server": {
+   "cpu_s": 0.9,
+   "cpu_avg_pct": 36.5,
+   "cpu_peak_pct": 90.4,
+   "mem_avg_mb": 1014.9,
+   "mem_peak_mb": 1014.9
+  },
+  "client": {
+   "cpu_s": 6.49,
+   "cpu_avg_pct": 263.4,
+   "cpu_peak_pct": 546.3,
+   "mem_avg_mb": 347.7,
+   "mem_peak_mb": 540.7
+  },
+  "postgres": {
+   "cpu_s": 0.8,
+   "cpu_avg_pct": 32.5,
+   "cpu_peak_pct": 82.1,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-thrift-24-r2",
+  "stack": "java",
+  "protocol": "thrift",
+  "nb": 24,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.43,
+  "server": {
+   "cpu_s": 0.91,
+   "cpu_avg_pct": 37.5,
+   "cpu_peak_pct": 90.1,
+   "mem_avg_mb": 1014.9,
+   "mem_peak_mb": 1014.9
+  },
+  "client": {
+   "cpu_s": 6.5,
+   "cpu_avg_pct": 267.9,
+   "cpu_peak_pct": 562.3,
+   "mem_avg_mb": 367.1,
+   "mem_peak_mb": 582.5
+  },
+  "postgres": {
+   "cpu_s": 0.84,
+   "cpu_avg_pct": 34.6,
+   "cpu_peak_pct": 85.0,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-thrift-32-r2",
+  "stack": "java",
+  "protocol": "thrift",
+  "nb": 32,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.46,
+  "server": {
+   "cpu_s": 0.89,
+   "cpu_avg_pct": 36.2,
+   "cpu_peak_pct": 88.4,
+   "mem_avg_mb": 1014.9,
+   "mem_peak_mb": 1014.9
+  },
+  "client": {
+   "cpu_s": 6.7,
+   "cpu_avg_pct": 272.8,
+   "cpu_peak_pct": 568.8,
+   "mem_avg_mb": 377.2,
+   "mem_peak_mb": 602.5
+  },
+  "postgres": {
+   "cpu_s": 0.89,
+   "cpu_avg_pct": 36.2,
+   "cpu_peak_pct": 91.5,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-thrift-48-r2",
+  "stack": "java",
+  "protocol": "thrift",
+  "nb": 48,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.43,
+  "server": {
+   "cpu_s": 0.88,
+   "cpu_avg_pct": 36.3,
+   "cpu_peak_pct": 86.4,
+   "mem_avg_mb": 1014.9,
+   "mem_peak_mb": 1014.9
+  },
+  "client": {
+   "cpu_s": 6.93,
+   "cpu_avg_pct": 285.7,
+   "cpu_peak_pct": 601.1,
+   "mem_avg_mb": 379.4,
+   "mem_peak_mb": 601.7
+  },
+  "postgres": {
+   "cpu_s": 0.88,
+   "cpu_avg_pct": 36.3,
+   "cpu_peak_pct": 88.5,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-thrift-64-r2",
+  "stack": "java",
+  "protocol": "thrift",
+  "nb": 64,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 4.18,
+  "server": {
+   "cpu_s": 0.63,
+   "cpu_avg_pct": 15.1,
+   "cpu_peak_pct": 48.1,
+   "mem_avg_mb": 1014.9,
+   "mem_peak_mb": 1014.9
+  },
+  "client": {
+   "cpu_s": 6.12,
+   "cpu_avg_pct": 146.5,
+   "cpu_peak_pct": 432.7,
+   "mem_avg_mb": 308.5,
+   "mem_peak_mb": 395.4
+  },
+  "postgres": {
+   "cpu_s": 0.63,
+   "cpu_avg_pct": 15.1,
+   "cpu_peak_pct": 35.5,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-protobuf-1-r2",
+  "stack": "java",
+  "protocol": "protobuf",
+  "nb": 1,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.77,
+  "server": {
+   "cpu_s": 0.71,
+   "cpu_avg_pct": 25.6,
+   "cpu_peak_pct": 72.3,
+   "mem_avg_mb": 1014.9,
+   "mem_peak_mb": 1014.9
+  },
+  "client": {
+   "cpu_s": 6.73,
+   "cpu_avg_pct": 243.0,
+   "cpu_peak_pct": 444.0,
+   "mem_avg_mb": 316.4,
+   "mem_peak_mb": 459.6
+  },
+  "postgres": {
+   "cpu_s": 0.75,
+   "cpu_avg_pct": 27.1,
+   "cpu_peak_pct": 75.3,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-protobuf-4-r2",
+  "stack": "java",
+  "protocol": "protobuf",
+  "nb": 4,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.56,
+  "server": {
+   "cpu_s": 0.78,
+   "cpu_avg_pct": 30.4,
+   "cpu_peak_pct": 78.8,
+   "mem_avg_mb": 1014.9,
+   "mem_peak_mb": 1014.9
+  },
+  "client": {
+   "cpu_s": 7.14,
+   "cpu_avg_pct": 278.5,
+   "cpu_peak_pct": 557.8,
+   "mem_avg_mb": 320.8,
+   "mem_peak_mb": 462.2
+  },
+  "postgres": {
+   "cpu_s": 0.85,
+   "cpu_avg_pct": 33.2,
+   "cpu_peak_pct": 85.9,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-protobuf-8-r2",
+  "stack": "java",
+  "protocol": "protobuf",
+  "nb": 8,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.51,
+  "server": {
+   "cpu_s": 0.79,
+   "cpu_avg_pct": 31.5,
+   "cpu_peak_pct": 81.2,
+   "mem_avg_mb": 1014.9,
+   "mem_peak_mb": 1015.0
+  },
+  "client": {
+   "cpu_s": 7.28,
+   "cpu_avg_pct": 290.0,
+   "cpu_peak_pct": 593.1,
+   "mem_avg_mb": 337.2,
+   "mem_peak_mb": 518.1
+  },
+  "postgres": {
+   "cpu_s": 0.85,
+   "cpu_avg_pct": 33.9,
+   "cpu_peak_pct": 87.3,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-protobuf-12-r2",
+  "stack": "java",
+  "protocol": "protobuf",
+  "nb": 12,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.51,
+  "server": {
+   "cpu_s": 0.81,
+   "cpu_avg_pct": 32.3,
+   "cpu_peak_pct": 82.8,
+   "mem_avg_mb": 1015.0,
+   "mem_peak_mb": 1015.0
+  },
+  "client": {
+   "cpu_s": 7.62,
+   "cpu_avg_pct": 303.7,
+   "cpu_peak_pct": 619.8,
+   "mem_avg_mb": 347.7,
+   "mem_peak_mb": 535.2
+  },
+  "postgres": {
+   "cpu_s": 0.89,
+   "cpu_avg_pct": 35.5,
+   "cpu_peak_pct": 91.0,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-protobuf-16-r2",
+  "stack": "java",
+  "protocol": "protobuf",
+  "nb": 16,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.48,
+  "server": {
+   "cpu_s": 0.81,
+   "cpu_avg_pct": 32.6,
+   "cpu_peak_pct": 82.5,
+   "mem_avg_mb": 1015.0,
+   "mem_peak_mb": 1015.0
+  },
+  "client": {
+   "cpu_s": 7.36,
+   "cpu_avg_pct": 296.6,
+   "cpu_peak_pct": 616.3,
+   "mem_avg_mb": 343.9,
+   "mem_peak_mb": 527.8
+  },
+  "postgres": {
+   "cpu_s": 0.93,
+   "cpu_avg_pct": 37.5,
+   "cpu_peak_pct": 94.7,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-protobuf-24-r2",
+  "stack": "java",
+  "protocol": "protobuf",
+  "nb": 24,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.47,
+  "server": {
+   "cpu_s": 0.8,
+   "cpu_avg_pct": 32.3,
+   "cpu_peak_pct": 82.0,
+   "mem_avg_mb": 1015.0,
+   "mem_peak_mb": 1015.0
+  },
+  "client": {
+   "cpu_s": 7.51,
+   "cpu_avg_pct": 303.5,
+   "cpu_peak_pct": 623.1,
+   "mem_avg_mb": 348.9,
+   "mem_peak_mb": 529.0
+  },
+  "postgres": {
+   "cpu_s": 0.86,
+   "cpu_avg_pct": 34.7,
+   "cpu_peak_pct": 88.1,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-protobuf-32-r2",
+  "stack": "java",
+  "protocol": "protobuf",
+  "nb": 32,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.51,
+  "server": {
+   "cpu_s": 0.84,
+   "cpu_avg_pct": 33.4,
+   "cpu_peak_pct": 85.4,
+   "mem_avg_mb": 1069.8,
+   "mem_peak_mb": 1127.5
+  },
+  "client": {
+   "cpu_s": 7.78,
+   "cpu_avg_pct": 309.6,
+   "cpu_peak_pct": 642.5,
+   "mem_avg_mb": 353.5,
+   "mem_peak_mb": 551.7
+  },
+  "postgres": {
+   "cpu_s": 0.9,
+   "cpu_avg_pct": 35.8,
+   "cpu_peak_pct": 91.5,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-protobuf-48-r2",
+  "stack": "java",
+  "protocol": "protobuf",
+  "nb": 48,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.49,
+  "server": {
+   "cpu_s": 0.8,
+   "cpu_avg_pct": 32.1,
+   "cpu_peak_pct": 82.1,
+   "mem_avg_mb": 1127.5,
+   "mem_peak_mb": 1127.5
+  },
+  "client": {
+   "cpu_s": 7.57,
+   "cpu_avg_pct": 303.6,
+   "cpu_peak_pct": 624.3,
+   "mem_avg_mb": 350.1,
+   "mem_peak_mb": 539.0
+  },
+  "postgres": {
+   "cpu_s": 0.85,
+   "cpu_avg_pct": 34.1,
+   "cpu_peak_pct": 87.2,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-protobuf-64-r2",
+  "stack": "java",
+  "protocol": "protobuf",
+  "nb": 64,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 4.3,
+  "server": {
+   "cpu_s": 0.71,
+   "cpu_avg_pct": 16.5,
+   "cpu_peak_pct": 52.1,
+   "mem_avg_mb": 1127.5,
+   "mem_peak_mb": 1127.5
+  },
+  "client": {
+   "cpu_s": 6.19,
+   "cpu_avg_pct": 144.1,
+   "cpu_peak_pct": 441.3,
+   "mem_avg_mb": 296.1,
+   "mem_peak_mb": 376.1
+  },
+  "postgres": {
+   "cpu_s": 0.65,
+   "cpu_avg_pct": 15.1,
+   "cpu_peak_pct": 40.6,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-rest-1-r2",
+  "stack": "java",
+  "protocol": "rest",
+  "nb": 1,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.82,
+  "server": {
+   "cpu_s": 0.78,
+   "cpu_avg_pct": 27.6,
+   "cpu_peak_pct": 79.3,
+   "mem_avg_mb": 1127.4,
+   "mem_peak_mb": 1127.4
+  },
+  "client": {
+   "cpu_s": 7.14,
+   "cpu_avg_pct": 253.0,
+   "cpu_peak_pct": 450.1,
+   "mem_avg_mb": 282.9,
+   "mem_peak_mb": 392.0
+  },
+  "postgres": {
+   "cpu_s": 0.74,
+   "cpu_avg_pct": 26.2,
+   "cpu_peak_pct": 74.2,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-rest-4-r2",
+  "stack": "java",
+  "protocol": "rest",
+  "nb": 4,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.59,
+  "server": {
+   "cpu_s": 0.87,
+   "cpu_avg_pct": 33.6,
+   "cpu_peak_pct": 87.9,
+   "mem_avg_mb": 1127.4,
+   "mem_peak_mb": 1127.4
+  },
+  "client": {
+   "cpu_s": 7.89,
+   "cpu_avg_pct": 304.4,
+   "cpu_peak_pct": 600.9,
+   "mem_avg_mb": 282.7,
+   "mem_peak_mb": 411.6
+  },
+  "postgres": {
+   "cpu_s": 0.75,
+   "cpu_avg_pct": 28.9,
+   "cpu_peak_pct": 75.6,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-rest-8-r2",
+  "stack": "java",
+  "protocol": "rest",
+  "nb": 8,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.54,
+  "server": {
+   "cpu_s": 0.89,
+   "cpu_avg_pct": 35.0,
+   "cpu_peak_pct": 91.4,
+   "mem_avg_mb": 1127.5,
+   "mem_peak_mb": 1127.5
+  },
+  "client": {
+   "cpu_s": 8.07,
+   "cpu_avg_pct": 317.4,
+   "cpu_peak_pct": 668.8,
+   "mem_avg_mb": 282.0,
+   "mem_peak_mb": 393.0
+  },
+  "postgres": {
+   "cpu_s": 0.86,
+   "cpu_avg_pct": 33.8,
+   "cpu_peak_pct": 88.3,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-rest-12-r2",
+  "stack": "java",
+  "protocol": "rest",
+  "nb": 12,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.47,
+  "server": {
+   "cpu_s": 0.88,
+   "cpu_avg_pct": 35.6,
+   "cpu_peak_pct": 89.9,
+   "mem_avg_mb": 1124.1,
+   "mem_peak_mb": 1127.5
+  },
+  "client": {
+   "cpu_s": 7.65,
+   "cpu_avg_pct": 309.3,
+   "cpu_peak_pct": 642.2,
+   "mem_avg_mb": 290.0,
+   "mem_peak_mb": 411.0
+  },
+  "postgres": {
+   "cpu_s": 0.97,
+   "cpu_avg_pct": 39.2,
+   "cpu_peak_pct": 99.1,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-rest-16-r2",
+  "stack": "java",
+  "protocol": "rest",
+  "nb": 16,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.49,
+  "server": {
+   "cpu_s": 0.9,
+   "cpu_avg_pct": 36.1,
+   "cpu_peak_pct": 91.6,
+   "mem_avg_mb": 1119.5,
+   "mem_peak_mb": 1119.5
+  },
+  "client": {
+   "cpu_s": 8.27,
+   "cpu_avg_pct": 331.7,
+   "cpu_peak_pct": 696.1,
+   "mem_avg_mb": 297.6,
+   "mem_peak_mb": 429.4
+  },
+  "postgres": {
+   "cpu_s": 0.87,
+   "cpu_avg_pct": 34.9,
+   "cpu_peak_pct": 88.5,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-rest-24-r2",
+  "stack": "java",
+  "protocol": "rest",
+  "nb": 24,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.51,
+  "server": {
+   "cpu_s": 0.9,
+   "cpu_avg_pct": 35.8,
+   "cpu_peak_pct": 91.2,
+   "mem_avg_mb": 1119.5,
+   "mem_peak_mb": 1119.5
+  },
+  "client": {
+   "cpu_s": 8.41,
+   "cpu_avg_pct": 334.4,
+   "cpu_peak_pct": 700.6,
+   "mem_avg_mb": 294.0,
+   "mem_peak_mb": 425.6
+  },
+  "postgres": {
+   "cpu_s": 0.94,
+   "cpu_avg_pct": 37.4,
+   "cpu_peak_pct": 90.2,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-rest-32-r2",
+  "stack": "java",
+  "protocol": "rest",
+  "nb": 32,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.51,
+  "server": {
+   "cpu_s": 0.9,
+   "cpu_avg_pct": 35.9,
+   "cpu_peak_pct": 91.6,
+   "mem_avg_mb": 1119.5,
+   "mem_peak_mb": 1119.5
+  },
+  "client": {
+   "cpu_s": 8.38,
+   "cpu_avg_pct": 333.9,
+   "cpu_peak_pct": 702.1,
+   "mem_avg_mb": 319.0,
+   "mem_peak_mb": 470.6
+  },
+  "postgres": {
+   "cpu_s": 0.86,
+   "cpu_avg_pct": 34.3,
+   "cpu_peak_pct": 87.6,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-rest-48-r2",
+  "stack": "java",
+  "protocol": "rest",
+  "nb": 48,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.52,
+  "server": {
+   "cpu_s": 0.9,
+   "cpu_avg_pct": 35.7,
+   "cpu_peak_pct": 91.3,
+   "mem_avg_mb": 1119.5,
+   "mem_peak_mb": 1119.5
+  },
+  "client": {
+   "cpu_s": 8.58,
+   "cpu_avg_pct": 340.0,
+   "cpu_peak_pct": 713.7,
+   "mem_avg_mb": 296.8,
+   "mem_peak_mb": 429.3
+  },
+  "postgres": {
+   "cpu_s": 0.91,
+   "cpu_avg_pct": 36.1,
+   "cpu_peak_pct": 92.3,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-rest-64-r2",
+  "stack": "java",
+  "protocol": "rest",
+  "nb": 64,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 4.11,
+  "server": {
+   "cpu_s": 0.76,
+   "cpu_avg_pct": 18.5,
+   "cpu_peak_pct": 56.7,
+   "mem_avg_mb": 1119.6,
+   "mem_peak_mb": 1119.6
+  },
+  "client": {
+   "cpu_s": 5.33,
+   "cpu_avg_pct": 129.6,
+   "cpu_peak_pct": 428.6,
+   "mem_avg_mb": 319.6,
+   "mem_peak_mb": 417.2
+  },
+  "postgres": {
+   "cpu_s": 0.61,
+   "cpu_avg_pct": 14.8,
+   "cpu_peak_pct": 39.5,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-thrift-1-r2",
+  "stack": "java",
+  "protocol": "thrift",
+  "nb": 1,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.76,
+  "server": {
+   "cpu_s": 0.8,
+   "cpu_avg_pct": 29.0,
+   "cpu_peak_pct": 78.6,
+   "mem_avg_mb": 1113.5,
+   "mem_peak_mb": 1119.5
+  },
+  "client": {
+   "cpu_s": 5.58,
+   "cpu_avg_pct": 202.0,
+   "cpu_peak_pct": 430.4,
+   "mem_avg_mb": 278.5,
+   "mem_peak_mb": 385.1
+  },
+  "postgres": {
+   "cpu_s": 0.83,
+   "cpu_avg_pct": 30.0,
+   "cpu_peak_pct": 84.7,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-thrift-4-r2",
+  "stack": "java",
+  "protocol": "thrift",
+  "nb": 4,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.56,
+  "server": {
+   "cpu_s": 0.89,
+   "cpu_avg_pct": 34.8,
+   "cpu_peak_pct": 88.5,
+   "mem_avg_mb": 1103.5,
+   "mem_peak_mb": 1103.5
+  },
+  "client": {
+   "cpu_s": 5.99,
+   "cpu_avg_pct": 234.3,
+   "cpu_peak_pct": 455.5,
+   "mem_avg_mb": 303.8,
+   "mem_peak_mb": 437.2
+  },
+  "postgres": {
+   "cpu_s": 0.7,
+   "cpu_avg_pct": 27.4,
+   "cpu_peak_pct": 71.1,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-thrift-8-r2",
+  "stack": "java",
+  "protocol": "thrift",
+  "nb": 8,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.49,
+  "server": {
+   "cpu_s": 0.91,
+   "cpu_avg_pct": 36.6,
+   "cpu_peak_pct": 91.4,
+   "mem_avg_mb": 1103.5,
+   "mem_peak_mb": 1103.5
+  },
+  "client": {
+   "cpu_s": 6.1,
+   "cpu_avg_pct": 245.3,
+   "cpu_peak_pct": 491.5,
+   "mem_avg_mb": 293.7,
+   "mem_peak_mb": 424.6
+  },
+  "postgres": {
+   "cpu_s": 0.81,
+   "cpu_avg_pct": 32.6,
+   "cpu_peak_pct": 82.3,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-thrift-12-r2",
+  "stack": "java",
+  "protocol": "thrift",
+  "nb": 12,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.49,
+  "server": {
+   "cpu_s": 0.95,
+   "cpu_avg_pct": 38.2,
+   "cpu_peak_pct": 94.5,
+   "mem_avg_mb": 1103.6,
+   "mem_peak_mb": 1103.6
+  },
+  "client": {
+   "cpu_s": 6.38,
+   "cpu_avg_pct": 256.4,
+   "cpu_peak_pct": 520.9,
+   "mem_avg_mb": 377.2,
+   "mem_peak_mb": 592.3
+  },
+  "postgres": {
+   "cpu_s": 0.84,
+   "cpu_avg_pct": 33.8,
+   "cpu_peak_pct": 84.8,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-thrift-16-r2",
+  "stack": "java",
+  "protocol": "thrift",
+  "nb": 16,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.43,
+  "server": {
+   "cpu_s": 0.92,
+   "cpu_avg_pct": 37.8,
+   "cpu_peak_pct": 90.4,
+   "mem_avg_mb": 1103.6,
+   "mem_peak_mb": 1103.6
+  },
+  "client": {
+   "cpu_s": 6.4,
+   "cpu_avg_pct": 262.9,
+   "cpu_peak_pct": 542.1,
+   "mem_avg_mb": 341.5,
+   "mem_peak_mb": 526.4
+  },
+  "postgres": {
+   "cpu_s": 0.81,
+   "cpu_avg_pct": 33.3,
+   "cpu_peak_pct": 83.2,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-thrift-24-r2",
+  "stack": "java",
+  "protocol": "thrift",
+  "nb": 24,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.43,
+  "server": {
+   "cpu_s": 0.9,
+   "cpu_avg_pct": 37.0,
+   "cpu_peak_pct": 88.8,
+   "mem_avg_mb": 1103.6,
+   "mem_peak_mb": 1103.6
+  },
+  "client": {
+   "cpu_s": 6.56,
+   "cpu_avg_pct": 269.9,
+   "cpu_peak_pct": 555.9,
+   "mem_avg_mb": 357.2,
+   "mem_peak_mb": 555.2
+  },
+  "postgres": {
+   "cpu_s": 0.8,
+   "cpu_avg_pct": 32.9,
+   "cpu_peak_pct": 81.6,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-thrift-32-r2",
+  "stack": "java",
+  "protocol": "thrift",
+  "nb": 32,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.43,
+  "server": {
+   "cpu_s": 0.96,
+   "cpu_avg_pct": 39.5,
+   "cpu_peak_pct": 95.5,
+   "mem_avg_mb": 1103.6,
+   "mem_peak_mb": 1103.7
+  },
+  "client": {
+   "cpu_s": 6.49,
+   "cpu_avg_pct": 267.0,
+   "cpu_peak_pct": 548.4,
+   "mem_avg_mb": 377.1,
+   "mem_peak_mb": 604.3
+  },
+  "postgres": {
+   "cpu_s": 0.92,
+   "cpu_avg_pct": 37.8,
+   "cpu_peak_pct": 92.4,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-thrift-48-r2",
+  "stack": "java",
+  "protocol": "thrift",
+  "nb": 48,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.42,
+  "server": {
+   "cpu_s": 0.91,
+   "cpu_avg_pct": 37.6,
+   "cpu_peak_pct": 89.4,
+   "mem_avg_mb": 1103.7,
+   "mem_peak_mb": 1103.7
+  },
+  "client": {
+   "cpu_s": 6.79,
+   "cpu_avg_pct": 280.2,
+   "cpu_peak_pct": 586.4,
+   "mem_avg_mb": 368.7,
+   "mem_peak_mb": 573.4
+  },
+  "postgres": {
+   "cpu_s": 0.84,
+   "cpu_avg_pct": 34.7,
+   "cpu_peak_pct": 85.3,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-thrift-64-r2",
+  "stack": "java",
+  "protocol": "thrift",
+  "nb": 64,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 4.2,
+  "server": {
+   "cpu_s": 0.64,
+   "cpu_avg_pct": 15.2,
+   "cpu_peak_pct": 47.9,
+   "mem_avg_mb": 1103.7,
+   "mem_peak_mb": 1103.7
+  },
+  "client": {
+   "cpu_s": 6.26,
+   "cpu_avg_pct": 149.0,
+   "cpu_peak_pct": 429.4,
+   "mem_avg_mb": 328.7,
+   "mem_peak_mb": 457.4
+  },
+  "postgres": {
+   "cpu_s": 0.72,
+   "cpu_avg_pct": 17.1,
+   "cpu_peak_pct": 39.7,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-protobuf-1-r2",
+  "stack": "java",
+  "protocol": "protobuf",
+  "nb": 1,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.78,
+  "server": {
+   "cpu_s": 0.71,
+   "cpu_avg_pct": 25.5,
+   "cpu_peak_pct": 72.3,
+   "mem_avg_mb": 1103.7,
+   "mem_peak_mb": 1103.7
+  },
+  "client": {
+   "cpu_s": 6.66,
+   "cpu_avg_pct": 239.3,
+   "cpu_peak_pct": 429.2,
+   "mem_avg_mb": 309.1,
+   "mem_peak_mb": 440.2
+  },
+  "postgres": {
+   "cpu_s": 0.69,
+   "cpu_avg_pct": 24.8,
+   "cpu_peak_pct": 70.3,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-protobuf-4-r2",
+  "stack": "java",
+  "protocol": "protobuf",
+  "nb": 4,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.56,
+  "server": {
+   "cpu_s": 0.79,
+   "cpu_avg_pct": 30.9,
+   "cpu_peak_pct": 79.8,
+   "mem_avg_mb": 1103.7,
+   "mem_peak_mb": 1103.7
+  },
+  "client": {
+   "cpu_s": 7.15,
+   "cpu_avg_pct": 279.7,
+   "cpu_peak_pct": 555.0,
+   "mem_avg_mb": 371.3,
+   "mem_peak_mb": 598.6
+  },
+  "postgres": {
+   "cpu_s": 0.87,
+   "cpu_avg_pct": 34.0,
+   "cpu_peak_pct": 86.9,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-protobuf-8-r2",
+  "stack": "java",
+  "protocol": "protobuf",
+  "nb": 8,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.49,
+  "server": {
+   "cpu_s": 0.79,
+   "cpu_avg_pct": 31.7,
+   "cpu_peak_pct": 80.1,
+   "mem_avg_mb": 1100.4,
+   "mem_peak_mb": 1103.7
+  },
+  "client": {
+   "cpu_s": 7.18,
+   "cpu_avg_pct": 288.4,
+   "cpu_peak_pct": 582.4,
+   "mem_avg_mb": 285.2,
+   "mem_peak_mb": 406.4
+  },
+  "postgres": {
+   "cpu_s": 0.85,
+   "cpu_avg_pct": 34.1,
+   "cpu_peak_pct": 86.8,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-protobuf-12-r2",
+  "stack": "java",
+  "protocol": "protobuf",
+  "nb": 12,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.49,
+  "server": {
+   "cpu_s": 0.83,
+   "cpu_avg_pct": 33.3,
+   "cpu_peak_pct": 84.0,
+   "mem_avg_mb": 1095.7,
+   "mem_peak_mb": 1095.7
+  },
+  "client": {
+   "cpu_s": 7.29,
+   "cpu_avg_pct": 292.3,
+   "cpu_peak_pct": 600.3,
+   "mem_avg_mb": 278.4,
+   "mem_peak_mb": 402.1
+  },
+  "postgres": {
+   "cpu_s": 0.8,
+   "cpu_avg_pct": 32.1,
+   "cpu_peak_pct": 81.9,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-protobuf-16-r2",
+  "stack": "java",
+  "protocol": "protobuf",
+  "nb": 16,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.49,
+  "server": {
+   "cpu_s": 0.81,
+   "cpu_avg_pct": 32.6,
+   "cpu_peak_pct": 82.6,
+   "mem_avg_mb": 1095.8,
+   "mem_peak_mb": 1095.8
+  },
+  "client": {
+   "cpu_s": 7.5,
+   "cpu_avg_pct": 301.6,
+   "cpu_peak_pct": 617.0,
+   "mem_avg_mb": 346.0,
+   "mem_peak_mb": 529.6
+  },
+  "postgres": {
+   "cpu_s": 0.94,
+   "cpu_avg_pct": 37.8,
+   "cpu_peak_pct": 95.9,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-protobuf-24-r2",
+  "stack": "java",
+  "protocol": "protobuf",
+  "nb": 24,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.5,
+  "server": {
+   "cpu_s": 0.82,
+   "cpu_avg_pct": 32.7,
+   "cpu_peak_pct": 83.7,
+   "mem_avg_mb": 1095.8,
+   "mem_peak_mb": 1095.8
+  },
+  "client": {
+   "cpu_s": 7.9,
+   "cpu_avg_pct": 315.5,
+   "cpu_peak_pct": 659.4,
+   "mem_avg_mb": 350.4,
+   "mem_peak_mb": 538.6
+  },
+  "postgres": {
+   "cpu_s": 0.86,
+   "cpu_avg_pct": 34.3,
+   "cpu_peak_pct": 87.8,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-protobuf-32-r2",
+  "stack": "java",
+  "protocol": "protobuf",
+  "nb": 32,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.5,
+  "server": {
+   "cpu_s": 0.83,
+   "cpu_avg_pct": 33.2,
+   "cpu_peak_pct": 85.4,
+   "mem_avg_mb": 1095.8,
+   "mem_peak_mb": 1095.9
+  },
+  "client": {
+   "cpu_s": 7.76,
+   "cpu_avg_pct": 310.8,
+   "cpu_peak_pct": 647.6,
+   "mem_avg_mb": 352.1,
+   "mem_peak_mb": 555.1
+  },
+  "postgres": {
+   "cpu_s": 0.88,
+   "cpu_avg_pct": 35.2,
+   "cpu_peak_pct": 89.5,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-protobuf-48-r2",
+  "stack": "java",
+  "protocol": "protobuf",
+  "nb": 48,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.48,
+  "server": {
+   "cpu_s": 0.8,
+   "cpu_avg_pct": 32.3,
+   "cpu_peak_pct": 81.7,
+   "mem_avg_mb": 1095.9,
+   "mem_peak_mb": 1095.9
+  },
+  "client": {
+   "cpu_s": 7.62,
+   "cpu_avg_pct": 307.4,
+   "cpu_peak_pct": 632.4,
+   "mem_avg_mb": 347.8,
+   "mem_peak_mb": 534.1
+  },
+  "postgres": {
+   "cpu_s": 0.9,
+   "cpu_avg_pct": 36.3,
+   "cpu_peak_pct": 91.9,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-protobuf-64-r2",
+  "stack": "java",
+  "protocol": "protobuf",
+  "nb": 64,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 4.34,
+  "server": {
+   "cpu_s": 0.71,
+   "cpu_avg_pct": 16.4,
+   "cpu_peak_pct": 52.1,
+   "mem_avg_mb": 1095.9,
+   "mem_peak_mb": 1095.9
+  },
+  "client": {
+   "cpu_s": 6.26,
+   "cpu_avg_pct": 144.2,
+   "cpu_peak_pct": 432.5,
+   "mem_avg_mb": 321.0,
+   "mem_peak_mb": 423.3
+  },
+  "postgres": {
+   "cpu_s": 0.7,
+   "cpu_avg_pct": 16.1,
+   "cpu_peak_pct": 39.6,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-rest-1-r3",
+  "stack": "java",
+  "protocol": "rest",
+  "nb": 1,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.78,
+  "server": {
+   "cpu_s": 0.78,
+   "cpu_avg_pct": 28.1,
+   "cpu_peak_pct": 79.3,
+   "mem_avg_mb": 1095.8,
+   "mem_peak_mb": 1095.8
+  },
+  "client": {
+   "cpu_s": 6.99,
+   "cpu_avg_pct": 251.4,
+   "cpu_peak_pct": 435.3,
+   "mem_avg_mb": 297.8,
+   "mem_peak_mb": 420.8
+  },
+  "postgres": {
+   "cpu_s": 0.83,
+   "cpu_avg_pct": 29.9,
+   "cpu_peak_pct": 80.8,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-rest-4-r3",
+  "stack": "java",
+  "protocol": "rest",
+  "nb": 4,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.59,
+  "server": {
+   "cpu_s": 0.88,
+   "cpu_avg_pct": 34.0,
+   "cpu_peak_pct": 89.1,
+   "mem_avg_mb": 1095.8,
+   "mem_peak_mb": 1095.9
+  },
+  "client": {
+   "cpu_s": 7.75,
+   "cpu_avg_pct": 299.6,
+   "cpu_peak_pct": 592.4,
+   "mem_avg_mb": 282.8,
+   "mem_peak_mb": 393.9
+  },
+  "postgres": {
+   "cpu_s": 0.85,
+   "cpu_avg_pct": 32.9,
+   "cpu_peak_pct": 86.1,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-rest-8-r3",
+  "stack": "java",
+  "protocol": "rest",
+  "nb": 8,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.49,
+  "server": {
+   "cpu_s": 0.88,
+   "cpu_avg_pct": 35.3,
+   "cpu_peak_pct": 88.8,
+   "mem_avg_mb": 1095.9,
+   "mem_peak_mb": 1095.9
+  },
+  "client": {
+   "cpu_s": 7.46,
+   "cpu_avg_pct": 299.2,
+   "cpu_peak_pct": 615.8,
+   "mem_avg_mb": 270.5,
+   "mem_peak_mb": 380.4
+  },
+  "postgres": {
+   "cpu_s": 0.91,
+   "cpu_avg_pct": 36.5,
+   "cpu_peak_pct": 91.0,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-rest-12-r3",
+  "stack": "java",
+  "protocol": "rest",
+  "nb": 12,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.55,
+  "server": {
+   "cpu_s": 0.91,
+   "cpu_avg_pct": 35.7,
+   "cpu_peak_pct": 92.8,
+   "mem_avg_mb": 1096.0,
+   "mem_peak_mb": 1096.0
+  },
+  "client": {
+   "cpu_s": 8.14,
+   "cpu_avg_pct": 319.4,
+   "cpu_peak_pct": 669.3,
+   "mem_avg_mb": 278.3,
+   "mem_peak_mb": 400.2
+  },
+  "postgres": {
+   "cpu_s": 0.83,
+   "cpu_avg_pct": 32.6,
+   "cpu_peak_pct": 84.7,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-rest-16-r3",
+  "stack": "java",
+  "protocol": "rest",
+  "nb": 16,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.49,
+  "server": {
+   "cpu_s": 0.91,
+   "cpu_avg_pct": 36.5,
+   "cpu_peak_pct": 92.2,
+   "mem_avg_mb": 1096.0,
+   "mem_peak_mb": 1096.0
+  },
+  "client": {
+   "cpu_s": 8.22,
+   "cpu_avg_pct": 329.6,
+   "cpu_peak_pct": 696.4,
+   "mem_avg_mb": 315.1,
+   "mem_peak_mb": 456.3
+  },
+  "postgres": {
+   "cpu_s": 0.88,
+   "cpu_avg_pct": 35.3,
+   "cpu_peak_pct": 90.2,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-rest-24-r3",
+  "stack": "java",
+  "protocol": "rest",
+  "nb": 24,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.54,
+  "server": {
+   "cpu_s": 0.9,
+   "cpu_avg_pct": 35.5,
+   "cpu_peak_pct": 92.3,
+   "mem_avg_mb": 1096.0,
+   "mem_peak_mb": 1096.0
+  },
+  "client": {
+   "cpu_s": 8.53,
+   "cpu_avg_pct": 336.4,
+   "cpu_peak_pct": 712.3,
+   "mem_avg_mb": 318.4,
+   "mem_peak_mb": 473.1
+  },
+  "postgres": {
+   "cpu_s": 0.92,
+   "cpu_avg_pct": 36.3,
+   "cpu_peak_pct": 94.3,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-rest-32-r3",
+  "stack": "java",
+  "protocol": "rest",
+  "nb": 32,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.51,
+  "server": {
+   "cpu_s": 0.9,
+   "cpu_avg_pct": 35.9,
+   "cpu_peak_pct": 91.0,
+   "mem_avg_mb": 1096.0,
+   "mem_peak_mb": 1096.0
+  },
+  "client": {
+   "cpu_s": 8.21,
+   "cpu_avg_pct": 327.6,
+   "cpu_peak_pct": 685.5,
+   "mem_avg_mb": 287.0,
+   "mem_peak_mb": 410.7
+  },
+  "postgres": {
+   "cpu_s": 0.87,
+   "cpu_avg_pct": 34.7,
+   "cpu_peak_pct": 87.9,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-rest-48-r3",
+  "stack": "java",
+  "protocol": "rest",
+  "nb": 48,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.51,
+  "server": {
+   "cpu_s": 0.9,
+   "cpu_avg_pct": 35.8,
+   "cpu_peak_pct": 91.7,
+   "mem_avg_mb": 1096.0,
+   "mem_peak_mb": 1096.0
+  },
+  "client": {
+   "cpu_s": 8.47,
+   "cpu_avg_pct": 336.9,
+   "cpu_peak_pct": 711.9,
+   "mem_avg_mb": 289.4,
+   "mem_peak_mb": 403.8
+  },
+  "postgres": {
+   "cpu_s": 0.88,
+   "cpu_avg_pct": 35.0,
+   "cpu_peak_pct": 88.6,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-rest-64-r3",
+  "stack": "java",
+  "protocol": "rest",
+  "nb": 64,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 4.15,
+  "server": {
+   "cpu_s": 0.74,
+   "cpu_avg_pct": 17.8,
+   "cpu_peak_pct": 58.0,
+   "mem_avg_mb": 1096.0,
+   "mem_peak_mb": 1096.0
+  },
+  "client": {
+   "cpu_s": 5.4,
+   "cpu_avg_pct": 130.2,
+   "cpu_peak_pct": 437.8,
+   "mem_avg_mb": 302.2,
+   "mem_peak_mb": 395.0
+  },
+  "postgres": {
+   "cpu_s": 0.65,
+   "cpu_avg_pct": 15.7,
+   "cpu_peak_pct": 42.9,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-thrift-1-r3",
+  "stack": "java",
+  "protocol": "thrift",
+  "nb": 1,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.77,
+  "server": {
+   "cpu_s": 0.79,
+   "cpu_avg_pct": 28.5,
+   "cpu_peak_pct": 78.4,
+   "mem_avg_mb": 1092.9,
+   "mem_peak_mb": 1096.0
+  },
+  "client": {
+   "cpu_s": 5.76,
+   "cpu_avg_pct": 207.9,
+   "cpu_peak_pct": 438.9,
+   "mem_avg_mb": 320.6,
+   "mem_peak_mb": 485.3
+  },
+  "postgres": {
+   "cpu_s": 0.67,
+   "cpu_avg_pct": 24.2,
+   "cpu_peak_pct": 67.2,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-thrift-4-r3",
+  "stack": "java",
+  "protocol": "thrift",
+  "nb": 4,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.54,
+  "server": {
+   "cpu_s": 0.89,
+   "cpu_avg_pct": 35.1,
+   "cpu_peak_pct": 87.0,
+   "mem_avg_mb": 1088.0,
+   "mem_peak_mb": 1088.0
+  },
+  "client": {
+   "cpu_s": 6.18,
+   "cpu_avg_pct": 243.6,
+   "cpu_peak_pct": 485.3,
+   "mem_avg_mb": 365.6,
+   "mem_peak_mb": 592.4
+  },
+  "postgres": {
+   "cpu_s": 0.76,
+   "cpu_avg_pct": 30.0,
+   "cpu_peak_pct": 76.9,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-thrift-8-r3",
+  "stack": "java",
+  "protocol": "thrift",
+  "nb": 8,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.5,
+  "server": {
+   "cpu_s": 0.91,
+   "cpu_avg_pct": 36.4,
+   "cpu_peak_pct": 89.1,
+   "mem_avg_mb": 1088.0,
+   "mem_peak_mb": 1088.0
+  },
+  "client": {
+   "cpu_s": 6.4,
+   "cpu_avg_pct": 256.1,
+   "cpu_peak_pct": 512.8,
+   "mem_avg_mb": 313.7,
+   "mem_peak_mb": 479.9
+  },
+  "postgres": {
+   "cpu_s": 0.93,
+   "cpu_avg_pct": 37.2,
+   "cpu_peak_pct": 94.2,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-thrift-12-r3",
+  "stack": "java",
+  "protocol": "thrift",
+  "nb": 12,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.47,
+  "server": {
+   "cpu_s": 0.9,
+   "cpu_avg_pct": 36.4,
+   "cpu_peak_pct": 90.5,
+   "mem_avg_mb": 1088.1,
+   "mem_peak_mb": 1088.1
+  },
+  "client": {
+   "cpu_s": 6.38,
+   "cpu_avg_pct": 258.1,
+   "cpu_peak_pct": 527.1,
+   "mem_avg_mb": 355.7,
+   "mem_peak_mb": 565.8
+  },
+  "postgres": {
+   "cpu_s": 0.77,
+   "cpu_avg_pct": 31.1,
+   "cpu_peak_pct": 78.2,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-thrift-16-r3",
+  "stack": "java",
+  "protocol": "thrift",
+  "nb": 16,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.45,
+  "server": {
+   "cpu_s": 0.9,
+   "cpu_avg_pct": 36.7,
+   "cpu_peak_pct": 88.9,
+   "mem_avg_mb": 1088.1,
+   "mem_peak_mb": 1088.1
+  },
+  "client": {
+   "cpu_s": 6.58,
+   "cpu_avg_pct": 268.1,
+   "cpu_peak_pct": 554.7,
+   "mem_avg_mb": 352.0,
+   "mem_peak_mb": 544.4
+  },
+  "postgres": {
+   "cpu_s": 0.84,
+   "cpu_avg_pct": 34.2,
+   "cpu_peak_pct": 85.8,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-thrift-24-r3",
+  "stack": "java",
+  "protocol": "thrift",
+  "nb": 24,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.46,
+  "server": {
+   "cpu_s": 0.91,
+   "cpu_avg_pct": 37.0,
+   "cpu_peak_pct": 89.8,
+   "mem_avg_mb": 1088.1,
+   "mem_peak_mb": 1088.1
+  },
+  "client": {
+   "cpu_s": 6.64,
+   "cpu_avg_pct": 270.2,
+   "cpu_peak_pct": 564.9,
+   "mem_avg_mb": 364.9,
+   "mem_peak_mb": 581.0
+  },
+  "postgres": {
+   "cpu_s": 0.85,
+   "cpu_avg_pct": 34.6,
+   "cpu_peak_pct": 86.7,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-thrift-32-r3",
+  "stack": "java",
+  "protocol": "thrift",
+  "nb": 32,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.45,
+  "server": {
+   "cpu_s": 0.88,
+   "cpu_avg_pct": 36.0,
+   "cpu_peak_pct": 87.3,
+   "mem_avg_mb": 1088.1,
+   "mem_peak_mb": 1088.2
+  },
+  "client": {
+   "cpu_s": 6.79,
+   "cpu_avg_pct": 277.7,
+   "cpu_peak_pct": 582.3,
+   "mem_avg_mb": 330.7,
+   "mem_peak_mb": 499.4
+  },
+  "postgres": {
+   "cpu_s": 0.88,
+   "cpu_avg_pct": 36.0,
+   "cpu_peak_pct": 88.3,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-thrift-48-r3",
+  "stack": "java",
+  "protocol": "thrift",
+  "nb": 48,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.45,
+  "server": {
+   "cpu_s": 0.89,
+   "cpu_avg_pct": 36.3,
+   "cpu_peak_pct": 87.1,
+   "mem_avg_mb": 1088.2,
+   "mem_peak_mb": 1088.2
+  },
+  "client": {
+   "cpu_s": 6.54,
+   "cpu_avg_pct": 266.9,
+   "cpu_peak_pct": 554.9,
+   "mem_avg_mb": 369.2,
+   "mem_peak_mb": 589.6
+  },
+  "postgres": {
+   "cpu_s": 0.83,
+   "cpu_avg_pct": 33.9,
+   "cpu_peak_pct": 85.0,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-thrift-64-r3",
+  "stack": "java",
+  "protocol": "thrift",
+  "nb": 64,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 4.21,
+  "server": {
+   "cpu_s": 0.63,
+   "cpu_avg_pct": 15.0,
+   "cpu_peak_pct": 47.0,
+   "mem_avg_mb": 1088.2,
+   "mem_peak_mb": 1088.2
+  },
+  "client": {
+   "cpu_s": 6.13,
+   "cpu_avg_pct": 145.8,
+   "cpu_peak_pct": 428.8,
+   "mem_avg_mb": 299.7,
+   "mem_peak_mb": 379.0
+  },
+  "postgres": {
+   "cpu_s": 0.69,
+   "cpu_avg_pct": 16.4,
+   "cpu_peak_pct": 35.7,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-protobuf-1-r3",
+  "stack": "java",
+  "protocol": "protobuf",
+  "nb": 1,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.79,
+  "server": {
+   "cpu_s": 0.71,
+   "cpu_avg_pct": 25.5,
+   "cpu_peak_pct": 72.1,
+   "mem_avg_mb": 1088.2,
+   "mem_peak_mb": 1088.2
+  },
+  "client": {
+   "cpu_s": 6.67,
+   "cpu_avg_pct": 239.4,
+   "cpu_peak_pct": 431.8,
+   "mem_avg_mb": 372.7,
+   "mem_peak_mb": 581.2
+  },
+  "postgres": {
+   "cpu_s": 0.74,
+   "cpu_avg_pct": 26.6,
+   "cpu_peak_pct": 74.1,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-protobuf-4-r3",
+  "stack": "java",
+  "protocol": "protobuf",
+  "nb": 4,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.56,
+  "server": {
+   "cpu_s": 0.79,
+   "cpu_avg_pct": 30.8,
+   "cpu_peak_pct": 80.2,
+   "mem_avg_mb": 1088.2,
+   "mem_peak_mb": 1088.2
+  },
+  "client": {
+   "cpu_s": 7.22,
+   "cpu_avg_pct": 281.6,
+   "cpu_peak_pct": 555.7,
+   "mem_avg_mb": 293.1,
+   "mem_peak_mb": 431.3
+  },
+  "postgres": {
+   "cpu_s": 0.78,
+   "cpu_avg_pct": 30.4,
+   "cpu_peak_pct": 78.2,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-protobuf-8-r3",
+  "stack": "java",
+  "protocol": "protobuf",
+  "nb": 8,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.5,
+  "server": {
+   "cpu_s": 0.78,
+   "cpu_avg_pct": 31.2,
+   "cpu_peak_pct": 80.2,
+   "mem_avg_mb": 1088.2,
+   "mem_peak_mb": 1088.3
+  },
+  "client": {
+   "cpu_s": 7.14,
+   "cpu_avg_pct": 285.6,
+   "cpu_peak_pct": 580.5,
+   "mem_avg_mb": 294.3,
+   "mem_peak_mb": 419.0
+  },
+  "postgres": {
+   "cpu_s": 0.82,
+   "cpu_avg_pct": 32.8,
+   "cpu_peak_pct": 82.6,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-protobuf-12-r3",
+  "stack": "java",
+  "protocol": "protobuf",
+  "nb": 12,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.49,
+  "server": {
+   "cpu_s": 0.81,
+   "cpu_avg_pct": 32.5,
+   "cpu_peak_pct": 82.0,
+   "mem_avg_mb": 1088.3,
+   "mem_peak_mb": 1088.3
+  },
+  "client": {
+   "cpu_s": 7.68,
+   "cpu_avg_pct": 308.1,
+   "cpu_peak_pct": 640.1,
+   "mem_avg_mb": 331.8,
+   "mem_peak_mb": 508.4
+  },
+  "postgres": {
+   "cpu_s": 0.88,
+   "cpu_avg_pct": 35.3,
+   "cpu_peak_pct": 90.2,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-protobuf-16-r3",
+  "stack": "java",
+  "protocol": "protobuf",
+  "nb": 16,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.49,
+  "server": {
+   "cpu_s": 0.81,
+   "cpu_avg_pct": 32.6,
+   "cpu_peak_pct": 83.0,
+   "mem_avg_mb": 1088.3,
+   "mem_peak_mb": 1088.3
+  },
+  "client": {
+   "cpu_s": 7.45,
+   "cpu_avg_pct": 299.6,
+   "cpu_peak_pct": 616.1,
+   "mem_avg_mb": 339.5,
+   "mem_peak_mb": 518.0
+  },
+  "postgres": {
+   "cpu_s": 0.86,
+   "cpu_avg_pct": 34.6,
+   "cpu_peak_pct": 88.1,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-protobuf-24-r3",
+  "stack": "java",
+  "protocol": "protobuf",
+  "nb": 24,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.48,
+  "server": {
+   "cpu_s": 0.81,
+   "cpu_avg_pct": 32.7,
+   "cpu_peak_pct": 83.0,
+   "mem_avg_mb": 1088.3,
+   "mem_peak_mb": 1088.3
+  },
+  "client": {
+   "cpu_s": 7.51,
+   "cpu_avg_pct": 302.8,
+   "cpu_peak_pct": 623.6,
+   "mem_avg_mb": 341.5,
+   "mem_peak_mb": 528.2
+  },
+  "postgres": {
+   "cpu_s": 0.87,
+   "cpu_avg_pct": 35.1,
+   "cpu_peak_pct": 88.1,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-protobuf-32-r3",
+  "stack": "java",
+  "protocol": "protobuf",
+  "nb": 32,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.52,
+  "server": {
+   "cpu_s": 0.8,
+   "cpu_avg_pct": 31.8,
+   "cpu_peak_pct": 81.7,
+   "mem_avg_mb": 1088.3,
+   "mem_peak_mb": 1088.3
+  },
+  "client": {
+   "cpu_s": 7.72,
+   "cpu_avg_pct": 306.5,
+   "cpu_peak_pct": 637.1,
+   "mem_avg_mb": 343.3,
+   "mem_peak_mb": 528.6
+  },
+  "postgres": {
+   "cpu_s": 0.92,
+   "cpu_avg_pct": 36.5,
+   "cpu_peak_pct": 92.9,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-protobuf-48-r3",
+  "stack": "java",
+  "protocol": "protobuf",
+  "nb": 48,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.49,
+  "server": {
+   "cpu_s": 0.79,
+   "cpu_avg_pct": 31.7,
+   "cpu_peak_pct": 80.5,
+   "mem_avg_mb": 1088.3,
+   "mem_peak_mb": 1088.3
+  },
+  "client": {
+   "cpu_s": 7.68,
+   "cpu_avg_pct": 308.2,
+   "cpu_peak_pct": 638.2,
+   "mem_avg_mb": 322.0,
+   "mem_peak_mb": 473.2
+  },
+  "postgres": {
+   "cpu_s": 0.8,
+   "cpu_avg_pct": 32.1,
+   "cpu_peak_pct": 81.5,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-manual-protobuf-64-r3",
+  "stack": "java",
+  "protocol": "protobuf",
+  "nb": 64,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 4.35,
+  "server": {
+   "cpu_s": 0.7,
+   "cpu_avg_pct": 16.1,
+   "cpu_peak_pct": 51.0,
+   "mem_avg_mb": 1088.3,
+   "mem_peak_mb": 1088.3
+  },
+  "client": {
+   "cpu_s": 6.29,
+   "cpu_avg_pct": 144.4,
+   "cpu_peak_pct": 432.5,
+   "mem_avg_mb": 307.0,
+   "mem_peak_mb": 402.2
+  },
+  "postgres": {
+   "cpu_s": 0.75,
+   "cpu_avg_pct": 17.2,
+   "cpu_peak_pct": 48.7,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-rest-1-r3",
+  "stack": "java",
+  "protocol": "rest",
+  "nb": 1,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.82,
+  "server": {
+   "cpu_s": 0.8,
+   "cpu_avg_pct": 28.3,
+   "cpu_peak_pct": 81.3,
+   "mem_avg_mb": 1088.2,
+   "mem_peak_mb": 1088.3
+  },
+  "client": {
+   "cpu_s": 7.51,
+   "cpu_avg_pct": 266.1,
+   "cpu_peak_pct": 466.4,
+   "mem_avg_mb": 288.1,
+   "mem_peak_mb": 405.4
+  },
+  "postgres": {
+   "cpu_s": 0.73,
+   "cpu_avg_pct": 25.9,
+   "cpu_peak_pct": 74.2,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-rest-4-r3",
+  "stack": "java",
+  "protocol": "rest",
+  "nb": 4,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.6,
+  "server": {
+   "cpu_s": 0.88,
+   "cpu_avg_pct": 33.9,
+   "cpu_peak_pct": 88.7,
+   "mem_avg_mb": 1088.3,
+   "mem_peak_mb": 1088.3
+  },
+  "client": {
+   "cpu_s": 7.96,
+   "cpu_avg_pct": 306.4,
+   "cpu_peak_pct": 607.1,
+   "mem_avg_mb": 284.4,
+   "mem_peak_mb": 406.4
+  },
+  "postgres": {
+   "cpu_s": 0.83,
+   "cpu_avg_pct": 31.9,
+   "cpu_peak_pct": 83.6,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-rest-8-r3",
+  "stack": "java",
+  "protocol": "rest",
+  "nb": 8,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.54,
+  "server": {
+   "cpu_s": 0.89,
+   "cpu_avg_pct": 35.1,
+   "cpu_peak_pct": 91.3,
+   "mem_avg_mb": 1088.3,
+   "mem_peak_mb": 1088.3
+  },
+  "client": {
+   "cpu_s": 8.06,
+   "cpu_avg_pct": 317.5,
+   "cpu_peak_pct": 665.1,
+   "mem_avg_mb": 282.2,
+   "mem_peak_mb": 400.7
+  },
+  "postgres": {
+   "cpu_s": 0.89,
+   "cpu_avg_pct": 35.1,
+   "cpu_peak_pct": 91.3,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-rest-12-r3",
+  "stack": "java",
+  "protocol": "rest",
+  "nb": 12,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.53,
+  "server": {
+   "cpu_s": 0.9,
+   "cpu_avg_pct": 35.5,
+   "cpu_peak_pct": 90.5,
+   "mem_avg_mb": 1088.3,
+   "mem_peak_mb": 1088.3
+  },
+  "client": {
+   "cpu_s": 8.22,
+   "cpu_avg_pct": 324.5,
+   "cpu_peak_pct": 685.4,
+   "mem_avg_mb": 281.7,
+   "mem_peak_mb": 403.8
+  },
+  "postgres": {
+   "cpu_s": 0.83,
+   "cpu_avg_pct": 32.8,
+   "cpu_peak_pct": 83.3,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-rest-16-r3",
+  "stack": "java",
+  "protocol": "rest",
+  "nb": 16,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.54,
+  "server": {
+   "cpu_s": 0.9,
+   "cpu_avg_pct": 35.5,
+   "cpu_peak_pct": 91.6,
+   "mem_avg_mb": 1088.4,
+   "mem_peak_mb": 1088.4
+  },
+  "client": {
+   "cpu_s": 8.29,
+   "cpu_avg_pct": 326.7,
+   "cpu_peak_pct": 685.2,
+   "mem_avg_mb": 288.4,
+   "mem_peak_mb": 411.7
+  },
+  "postgres": {
+   "cpu_s": 0.86,
+   "cpu_avg_pct": 33.9,
+   "cpu_peak_pct": 87.6,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-rest-24-r3",
+  "stack": "java",
+  "protocol": "rest",
+  "nb": 24,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.49,
+  "server": {
+   "cpu_s": 0.9,
+   "cpu_avg_pct": 36.1,
+   "cpu_peak_pct": 91.9,
+   "mem_avg_mb": 1088.4,
+   "mem_peak_mb": 1088.4
+  },
+  "client": {
+   "cpu_s": 8.06,
+   "cpu_avg_pct": 323.4,
+   "cpu_peak_pct": 675.4,
+   "mem_avg_mb": 296.6,
+   "mem_peak_mb": 423.2
+  },
+  "postgres": {
+   "cpu_s": 0.92,
+   "cpu_avg_pct": 36.9,
+   "cpu_peak_pct": 93.8,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-rest-32-r3",
+  "stack": "java",
+  "protocol": "rest",
+  "nb": 32,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.53,
+  "server": {
+   "cpu_s": 0.88,
+   "cpu_avg_pct": 34.8,
+   "cpu_peak_pct": 89.4,
+   "mem_avg_mb": 1088.4,
+   "mem_peak_mb": 1088.4
+  },
+  "client": {
+   "cpu_s": 8.33,
+   "cpu_avg_pct": 329.1,
+   "cpu_peak_pct": 690.7,
+   "mem_avg_mb": 291.5,
+   "mem_peak_mb": 419.0
+  },
+  "postgres": {
+   "cpu_s": 0.92,
+   "cpu_avg_pct": 36.4,
+   "cpu_peak_pct": 92.5,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-rest-48-r3",
+  "stack": "java",
+  "protocol": "rest",
+  "nb": 48,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.52,
+  "server": {
+   "cpu_s": 0.91,
+   "cpu_avg_pct": 36.2,
+   "cpu_peak_pct": 92.8,
+   "mem_avg_mb": 1088.4,
+   "mem_peak_mb": 1088.4
+  },
+  "client": {
+   "cpu_s": 8.46,
+   "cpu_avg_pct": 336.2,
+   "cpu_peak_pct": 711.5,
+   "mem_avg_mb": 307.4,
+   "mem_peak_mb": 444.7
+  },
+  "postgres": {
+   "cpu_s": 0.83,
+   "cpu_avg_pct": 33.0,
+   "cpu_peak_pct": 84.6,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-rest-64-r3",
+  "stack": "java",
+  "protocol": "rest",
+  "nb": 64,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 4.11,
+  "server": {
+   "cpu_s": 0.73,
+   "cpu_avg_pct": 17.8,
+   "cpu_peak_pct": 56.2,
+   "mem_avg_mb": 1088.4,
+   "mem_peak_mb": 1088.4
+  },
+  "client": {
+   "cpu_s": 5.42,
+   "cpu_avg_pct": 131.9,
+   "cpu_peak_pct": 447.2,
+   "mem_avg_mb": 268.0,
+   "mem_peak_mb": 315.2
+  },
+  "postgres": {
+   "cpu_s": 0.73,
+   "cpu_avg_pct": 17.8,
+   "cpu_peak_pct": 45.6,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-thrift-1-r3",
+  "stack": "java",
+  "protocol": "thrift",
+  "nb": 1,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.76,
+  "server": {
+   "cpu_s": 0.8,
+   "cpu_avg_pct": 29.0,
+   "cpu_peak_pct": 78.5,
+   "mem_avg_mb": 1084.7,
+   "mem_peak_mb": 1088.4
+  },
+  "client": {
+   "cpu_s": 5.65,
+   "cpu_avg_pct": 204.7,
+   "cpu_peak_pct": 419.6,
+   "mem_avg_mb": 294.4,
+   "mem_peak_mb": 425.6
+  },
+  "postgres": {
+   "cpu_s": 0.56,
+   "cpu_avg_pct": 20.3,
+   "cpu_peak_pct": 57.1,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-thrift-4-r3",
+  "stack": "java",
+  "protocol": "thrift",
+  "nb": 4,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.6,
+  "server": {
+   "cpu_s": 0.9,
+   "cpu_avg_pct": 34.7,
+   "cpu_peak_pct": 88.4,
+   "mem_avg_mb": 1080.3,
+   "mem_peak_mb": 1080.3
+  },
+  "client": {
+   "cpu_s": 6.3,
+   "cpu_avg_pct": 242.7,
+   "cpu_peak_pct": 474.8,
+   "mem_avg_mb": 349.3,
+   "mem_peak_mb": 555.7
+  },
+  "postgres": {
+   "cpu_s": 0.81,
+   "cpu_avg_pct": 31.2,
+   "cpu_peak_pct": 82.3,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-thrift-8-r3",
+  "stack": "java",
+  "protocol": "thrift",
+  "nb": 8,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.46,
+  "server": {
+   "cpu_s": 0.89,
+   "cpu_avg_pct": 36.1,
+   "cpu_peak_pct": 89.2,
+   "mem_avg_mb": 1080.4,
+   "mem_peak_mb": 1080.4
+  },
+  "client": {
+   "cpu_s": 5.99,
+   "cpu_avg_pct": 243.3,
+   "cpu_peak_pct": 487.3,
+   "mem_avg_mb": 291.7,
+   "mem_peak_mb": 427.3
+  },
+  "postgres": {
+   "cpu_s": 0.8,
+   "cpu_avg_pct": 32.5,
+   "cpu_peak_pct": 81.1,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-thrift-12-r3",
+  "stack": "java",
+  "protocol": "thrift",
+  "nb": 12,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.47,
+  "server": {
+   "cpu_s": 0.9,
+   "cpu_avg_pct": 36.4,
+   "cpu_peak_pct": 89.0,
+   "mem_avg_mb": 1080.4,
+   "mem_peak_mb": 1080.4
+  },
+  "client": {
+   "cpu_s": 6.21,
+   "cpu_avg_pct": 251.2,
+   "cpu_peak_pct": 511.0,
+   "mem_avg_mb": 289.4,
+   "mem_peak_mb": 422.0
+  },
+  "postgres": {
+   "cpu_s": 0.76,
+   "cpu_avg_pct": 30.7,
+   "cpu_peak_pct": 76.8,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-thrift-16-r3",
+  "stack": "java",
+  "protocol": "thrift",
+  "nb": 16,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.45,
+  "server": {
+   "cpu_s": 0.9,
+   "cpu_avg_pct": 36.7,
+   "cpu_peak_pct": 89.4,
+   "mem_avg_mb": 1080.4,
+   "mem_peak_mb": 1080.4
+  },
+  "client": {
+   "cpu_s": 6.51,
+   "cpu_avg_pct": 265.3,
+   "cpu_peak_pct": 548.8,
+   "mem_avg_mb": 360.1,
+   "mem_peak_mb": 570.9
+  },
+  "postgres": {
+   "cpu_s": 0.85,
+   "cpu_avg_pct": 34.6,
+   "cpu_peak_pct": 87.3,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-thrift-24-r3",
+  "stack": "java",
+  "protocol": "thrift",
+  "nb": 24,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.44,
+  "server": {
+   "cpu_s": 0.9,
+   "cpu_avg_pct": 36.8,
+   "cpu_peak_pct": 90.4,
+   "mem_avg_mb": 1080.5,
+   "mem_peak_mb": 1080.5
+  },
+  "client": {
+   "cpu_s": 6.67,
+   "cpu_avg_pct": 272.8,
+   "cpu_peak_pct": 565.2,
+   "mem_avg_mb": 369.6,
+   "mem_peak_mb": 584.0
+  },
+  "postgres": {
+   "cpu_s": 0.98,
+   "cpu_avg_pct": 40.1,
+   "cpu_peak_pct": 100.6,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-thrift-32-r3",
+  "stack": "java",
+  "protocol": "thrift",
+  "nb": 32,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.45,
+  "server": {
+   "cpu_s": 0.89,
+   "cpu_avg_pct": 36.4,
+   "cpu_peak_pct": 88.6,
+   "mem_avg_mb": 1080.5,
+   "mem_peak_mb": 1080.5
+  },
+  "client": {
+   "cpu_s": 6.86,
+   "cpu_avg_pct": 280.5,
+   "cpu_peak_pct": 584.5,
+   "mem_avg_mb": 374.8,
+   "mem_peak_mb": 598.8
+  },
+  "postgres": {
+   "cpu_s": 0.74,
+   "cpu_avg_pct": 30.3,
+   "cpu_peak_pct": 75.4,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-thrift-48-r3",
+  "stack": "java",
+  "protocol": "thrift",
+  "nb": 48,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.45,
+  "server": {
+   "cpu_s": 0.89,
+   "cpu_avg_pct": 36.4,
+   "cpu_peak_pct": 87.9,
+   "mem_avg_mb": 1080.5,
+   "mem_peak_mb": 1080.5
+  },
+  "client": {
+   "cpu_s": 6.91,
+   "cpu_avg_pct": 282.3,
+   "cpu_peak_pct": 589.6,
+   "mem_avg_mb": 359.8,
+   "mem_peak_mb": 547.1
+  },
+  "postgres": {
+   "cpu_s": 0.91,
+   "cpu_avg_pct": 37.2,
+   "cpu_peak_pct": 93.0,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-thrift-64-r3",
+  "stack": "java",
+  "protocol": "thrift",
+  "nb": 64,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 4.21,
+  "server": {
+   "cpu_s": 0.63,
+   "cpu_avg_pct": 15.0,
+   "cpu_peak_pct": 47.9,
+   "mem_avg_mb": 1080.5,
+   "mem_peak_mb": 1080.5
+  },
+  "client": {
+   "cpu_s": 6.28,
+   "cpu_avg_pct": 149.1,
+   "cpu_peak_pct": 445.3,
+   "mem_avg_mb": 315.6,
+   "mem_peak_mb": 406.8
+  },
+  "postgres": {
+   "cpu_s": 0.66,
+   "cpu_avg_pct": 15.7,
+   "cpu_peak_pct": 41.9,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-protobuf-1-r3",
+  "stack": "java",
+  "protocol": "protobuf",
+  "nb": 1,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.77,
+  "server": {
+   "cpu_s": 0.7,
+   "cpu_avg_pct": 25.2,
+   "cpu_peak_pct": 71.1,
+   "mem_avg_mb": 1080.4,
+   "mem_peak_mb": 1080.4
+  },
+  "client": {
+   "cpu_s": 6.71,
+   "cpu_avg_pct": 241.8,
+   "cpu_peak_pct": 432.7,
+   "mem_avg_mb": 305.4,
+   "mem_peak_mb": 449.8
+  },
+  "postgres": {
+   "cpu_s": 0.75,
+   "cpu_avg_pct": 27.0,
+   "cpu_peak_pct": 76.2,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-protobuf-4-r3",
+  "stack": "java",
+  "protocol": "protobuf",
+  "nb": 4,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.56,
+  "server": {
+   "cpu_s": 0.78,
+   "cpu_avg_pct": 30.5,
+   "cpu_peak_pct": 79.0,
+   "mem_avg_mb": 1080.4,
+   "mem_peak_mb": 1080.5
+  },
+  "client": {
+   "cpu_s": 7.15,
+   "cpu_avg_pct": 279.2,
+   "cpu_peak_pct": 549.4,
+   "mem_avg_mb": 375.1,
+   "mem_peak_mb": 605.6
+  },
+  "postgres": {
+   "cpu_s": 0.78,
+   "cpu_avg_pct": 30.5,
+   "cpu_peak_pct": 79.0,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-protobuf-8-r3",
+  "stack": "java",
+  "protocol": "protobuf",
+  "nb": 8,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.51,
+  "server": {
+   "cpu_s": 0.78,
+   "cpu_avg_pct": 31.0,
+   "cpu_peak_pct": 78.7,
+   "mem_avg_mb": 1080.5,
+   "mem_peak_mb": 1080.5
+  },
+  "client": {
+   "cpu_s": 7.16,
+   "cpu_avg_pct": 284.8,
+   "cpu_peak_pct": 580.1,
+   "mem_avg_mb": 295.0,
+   "mem_peak_mb": 436.6
+  },
+  "postgres": {
+   "cpu_s": 0.84,
+   "cpu_avg_pct": 33.4,
+   "cpu_peak_pct": 84.7,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-protobuf-12-r3",
+  "stack": "java",
+  "protocol": "protobuf",
+  "nb": 12,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.56,
+  "server": {
+   "cpu_s": 0.78,
+   "cpu_avg_pct": 30.5,
+   "cpu_peak_pct": 80.0,
+   "mem_avg_mb": 1080.5,
+   "mem_peak_mb": 1080.5
+  },
+  "client": {
+   "cpu_s": 7.49,
+   "cpu_avg_pct": 292.6,
+   "cpu_peak_pct": 596.9,
+   "mem_avg_mb": 307.6,
+   "mem_peak_mb": 453.1
+  },
+  "postgres": {
+   "cpu_s": 0.85,
+   "cpu_avg_pct": 33.2,
+   "cpu_peak_pct": 86.1,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-protobuf-16-r3",
+  "stack": "java",
+  "protocol": "protobuf",
+  "nb": 16,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.52,
+  "server": {
+   "cpu_s": 0.8,
+   "cpu_avg_pct": 31.8,
+   "cpu_peak_pct": 81.9,
+   "mem_avg_mb": 1080.5,
+   "mem_peak_mb": 1080.5
+  },
+  "client": {
+   "cpu_s": 7.77,
+   "cpu_avg_pct": 308.9,
+   "cpu_peak_pct": 638.4,
+   "mem_avg_mb": 369.0,
+   "mem_peak_mb": 569.3
+  },
+  "postgres": {
+   "cpu_s": 0.96,
+   "cpu_avg_pct": 38.2,
+   "cpu_peak_pct": 96.9,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-protobuf-24-r3",
+  "stack": "java",
+  "protocol": "protobuf",
+  "nb": 24,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.53,
+  "server": {
+   "cpu_s": 0.82,
+   "cpu_avg_pct": 32.4,
+   "cpu_peak_pct": 83.9,
+   "mem_avg_mb": 1080.5,
+   "mem_peak_mb": 1080.5
+  },
+  "client": {
+   "cpu_s": 7.85,
+   "cpu_avg_pct": 310.4,
+   "cpu_peak_pct": 645.9,
+   "mem_avg_mb": 378.1,
+   "mem_peak_mb": 603.1
+  },
+  "postgres": {
+   "cpu_s": 0.89,
+   "cpu_avg_pct": 35.2,
+   "cpu_peak_pct": 91.0,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-protobuf-32-r3",
+  "stack": "java",
+  "protocol": "protobuf",
+  "nb": 32,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.48,
+  "server": {
+   "cpu_s": 0.81,
+   "cpu_avg_pct": 32.6,
+   "cpu_peak_pct": 82.3,
+   "mem_avg_mb": 1080.5,
+   "mem_peak_mb": 1080.6
+  },
+  "client": {
+   "cpu_s": 7.7,
+   "cpu_avg_pct": 310.4,
+   "cpu_peak_pct": 643.9,
+   "mem_avg_mb": 357.7,
+   "mem_peak_mb": 545.7
+  },
+  "postgres": {
+   "cpu_s": 0.95,
+   "cpu_avg_pct": 38.3,
+   "cpu_peak_pct": 96.5,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-protobuf-48-r3",
+  "stack": "java",
+  "protocol": "protobuf",
+  "nb": 48,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.49,
+  "server": {
+   "cpu_s": 0.8,
+   "cpu_avg_pct": 32.2,
+   "cpu_peak_pct": 81.4,
+   "mem_avg_mb": 1080.6,
+   "mem_peak_mb": 1080.6
+  },
+  "client": {
+   "cpu_s": 7.75,
+   "cpu_avg_pct": 311.6,
+   "cpu_peak_pct": 644.8,
+   "mem_avg_mb": 304.4,
+   "mem_peak_mb": 450.8
+  },
+  "postgres": {
+   "cpu_s": 0.83,
+   "cpu_avg_pct": 33.4,
+   "cpu_peak_pct": 84.5,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-java-mapstruct-protobuf-64-r3",
+  "stack": "java",
+  "protocol": "protobuf",
+  "nb": 64,
+  "mapper": "mapstruct",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.02,
+  "server": {
+   "cpu_s": 0.53,
+   "cpu_avg_pct": 26.2,
+   "cpu_peak_pct": 40.8,
+   "mem_avg_mb": 42.8,
+   "mem_peak_mb": 43.4
+  },
+  "client": {
+   "cpu_s": 0.49,
+   "cpu_avg_pct": 24.2,
+   "cpu_peak_pct": 43.8,
+   "mem_avg_mb": 20.6,
+   "mem_peak_mb": 24.7
+  },
+  "postgres": {
+   "cpu_s": 0.6,
+   "cpu_avg_pct": 29.7,
+   "cpu_peak_pct": 37.7,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-rest-1-r1",
+  "stack": "cpp",
+  "protocol": "rest",
+  "nb": 1,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.69,
+  "server": {
+   "cpu_s": 0.54,
+   "cpu_avg_pct": 78.4,
+   "cpu_peak_pct": 97.5,
+   "mem_avg_mb": 42.5,
+   "mem_peak_mb": 42.9
+  },
+  "client": {
+   "cpu_s": 0.46,
+   "cpu_avg_pct": 66.8,
+   "cpu_peak_pct": 89.5,
+   "mem_avg_mb": 17.2,
+   "mem_peak_mb": 26.4
+  },
+  "postgres": {
+   "cpu_s": 0.63,
+   "cpu_avg_pct": 91.5,
+   "cpu_peak_pct": 97.5,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-rest-4-r1",
+  "stack": "cpp",
+  "protocol": "rest",
+  "nb": 4,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.44,
+  "server": {
+   "cpu_s": 0.63,
+   "cpu_avg_pct": 142.2,
+   "cpu_peak_pct": 0,
+   "mem_avg_mb": 42.9,
+   "mem_peak_mb": 44.0
+  },
+  "client": {
+   "cpu_s": 0.48,
+   "cpu_avg_pct": 108.3,
+   "cpu_peak_pct": 0,
+   "mem_avg_mb": 15.2,
+   "mem_peak_mb": 29.2
+  },
+  "postgres": {
+   "cpu_s": 0.78,
+   "cpu_avg_pct": 176.1,
+   "cpu_peak_pct": 0,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-rest-8-r1",
+  "stack": "cpp",
+  "protocol": "rest",
+  "nb": 8,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.41,
+  "server": {
+   "cpu_s": 0.69,
+   "cpu_avg_pct": 166.6,
+   "cpu_peak_pct": 0,
+   "mem_avg_mb": 43.5,
+   "mem_peak_mb": 44.2
+  },
+  "client": {
+   "cpu_s": 0.64,
+   "cpu_avg_pct": 154.5,
+   "cpu_peak_pct": 0,
+   "mem_avg_mb": 14.0,
+   "mem_peak_mb": 27.9
+  },
+  "postgres": {
+   "cpu_s": 0.8,
+   "cpu_avg_pct": 193.1,
+   "cpu_peak_pct": 0,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-rest-12-r1",
+  "stack": "cpp",
+  "protocol": "rest",
+  "nb": 12,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.39,
+  "server": {
+   "cpu_s": 0.68,
+   "cpu_avg_pct": 175.4,
+   "cpu_peak_pct": 0,
+   "mem_avg_mb": 44.0,
+   "mem_peak_mb": 44.2
+  },
+  "client": {
+   "cpu_s": 0.64,
+   "cpu_avg_pct": 165.1,
+   "cpu_peak_pct": 0,
+   "mem_avg_mb": 14.0,
+   "mem_peak_mb": 29.2
+  },
+  "postgres": {
+   "cpu_s": 0.79,
+   "cpu_avg_pct": 203.8,
+   "cpu_peak_pct": 0,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-rest-16-r1",
+  "stack": "cpp",
+  "protocol": "rest",
+  "nb": 16,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.39,
+  "server": {
+   "cpu_s": 0.71,
+   "cpu_avg_pct": 183.6,
+   "cpu_peak_pct": 0,
+   "mem_avg_mb": 43.2,
+   "mem_peak_mb": 44.1
+  },
+  "client": {
+   "cpu_s": 0.67,
+   "cpu_avg_pct": 173.2,
+   "cpu_peak_pct": 0,
+   "mem_avg_mb": 15.4,
+   "mem_peak_mb": 32.3
+  },
+  "postgres": {
+   "cpu_s": 0.85,
+   "cpu_avg_pct": 219.8,
+   "cpu_peak_pct": 0,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-rest-24-r1",
+  "stack": "cpp",
+  "protocol": "rest",
+  "nb": 24,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.42,
+  "server": {
+   "cpu_s": 0.73,
+   "cpu_avg_pct": 172.7,
+   "cpu_peak_pct": 0,
+   "mem_avg_mb": 43.1,
+   "mem_peak_mb": 43.5
+  },
+  "client": {
+   "cpu_s": 0.6,
+   "cpu_avg_pct": 141.9,
+   "cpu_peak_pct": 0,
+   "mem_avg_mb": 18.2,
+   "mem_peak_mb": 36.7
+  },
+  "postgres": {
+   "cpu_s": 0.92,
+   "cpu_avg_pct": 217.6,
+   "cpu_peak_pct": 0,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-rest-32-r1",
+  "stack": "cpp",
+  "protocol": "rest",
+  "nb": 32,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.41,
+  "server": {
+   "cpu_s": 0.75,
+   "cpu_avg_pct": 183.1,
+   "cpu_peak_pct": 0,
+   "mem_avg_mb": 43.4,
+   "mem_peak_mb": 45.9
+  },
+  "client": {
+   "cpu_s": 0.62,
+   "cpu_avg_pct": 151.4,
+   "cpu_peak_pct": 0,
+   "mem_avg_mb": 17.3,
+   "mem_peak_mb": 36.9
+  },
+  "postgres": {
+   "cpu_s": 0.98,
+   "cpu_avg_pct": 239.2,
+   "cpu_peak_pct": 0,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-rest-48-r1",
+  "stack": "cpp",
+  "protocol": "rest",
+  "nb": 48,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.43,
+  "server": {
+   "cpu_s": 0.74,
+   "cpu_avg_pct": 171.0,
+   "cpu_peak_pct": 0,
+   "mem_avg_mb": 47.9,
+   "mem_peak_mb": 49.5
+  },
+  "client": {
+   "cpu_s": 0.62,
+   "cpu_avg_pct": 143.3,
+   "cpu_peak_pct": 0,
+   "mem_avg_mb": 24.0,
+   "mem_peak_mb": 45.1
+  },
+  "postgres": {
+   "cpu_s": 0.97,
+   "cpu_avg_pct": 224.1,
+   "cpu_peak_pct": 0,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-rest-64-r1",
+  "stack": "cpp",
+  "protocol": "rest",
+  "nb": 64,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.39,
+  "server": {
+   "cpu_s": 0.62,
+   "cpu_avg_pct": 26.0,
+   "cpu_peak_pct": 44.4,
+   "mem_avg_mb": 50.4,
+   "mem_peak_mb": 51.4
+  },
+  "client": {
+   "cpu_s": 0.46,
+   "cpu_avg_pct": 19.3,
+   "cpu_peak_pct": 39.4,
+   "mem_avg_mb": 21.0,
+   "mem_peak_mb": 24.6
+  },
+  "postgres": {
+   "cpu_s": 0.9,
+   "cpu_avg_pct": 37.7,
+   "cpu_peak_pct": 67.0,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-thrift-1-r1",
+  "stack": "cpp",
+  "protocol": "thrift",
+  "nb": 1,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.88,
+  "server": {
+   "cpu_s": 0.66,
+   "cpu_avg_pct": 74.6,
+   "cpu_peak_pct": 105.5,
+   "mem_avg_mb": 51.3,
+   "mem_peak_mb": 51.4
+  },
+  "client": {
+   "cpu_s": 0.54,
+   "cpu_avg_pct": 61.0,
+   "cpu_peak_pct": 92.2,
+   "mem_avg_mb": 18.7,
+   "mem_peak_mb": 26.6
+  },
+  "postgres": {
+   "cpu_s": 0.8,
+   "cpu_avg_pct": 90.4,
+   "cpu_peak_pct": 91.4,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-thrift-4-r1",
+  "stack": "cpp",
+  "protocol": "thrift",
+  "nb": 4,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.63,
+  "server": {
+   "cpu_s": 0.78,
+   "cpu_avg_pct": 124.5,
+   "cpu_peak_pct": 155.6,
+   "mem_avg_mb": 52.1,
+   "mem_peak_mb": 53.2
+  },
+  "client": {
+   "cpu_s": 0.62,
+   "cpu_avg_pct": 98.9,
+   "cpu_peak_pct": 123.7,
+   "mem_avg_mb": 18.0,
+   "mem_peak_mb": 28.2
+  },
+  "postgres": {
+   "cpu_s": 0.97,
+   "cpu_avg_pct": 154.8,
+   "cpu_peak_pct": 167.5,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-thrift-8-r1",
+  "stack": "cpp",
+  "protocol": "thrift",
+  "nb": 8,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.56,
+  "server": {
+   "cpu_s": 0.94,
+   "cpu_avg_pct": 169.2,
+   "cpu_peak_pct": 185.8,
+   "mem_avg_mb": 52.2,
+   "mem_peak_mb": 53.2
+  },
+  "client": {
+   "cpu_s": 0.7,
+   "cpu_avg_pct": 126.0,
+   "cpu_peak_pct": 138.4,
+   "mem_avg_mb": 18.5,
+   "mem_peak_mb": 30.9
+  },
+  "postgres": {
+   "cpu_s": 1.07,
+   "cpu_avg_pct": 192.6,
+   "cpu_peak_pct": 205.6,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-thrift-12-r1",
+  "stack": "cpp",
+  "protocol": "thrift",
+  "nb": 12,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.53,
+  "server": {
+   "cpu_s": 0.96,
+   "cpu_avg_pct": 181.8,
+   "cpu_peak_pct": 189.9,
+   "mem_avg_mb": 52.1,
+   "mem_peak_mb": 52.9
+  },
+  "client": {
+   "cpu_s": 0.73,
+   "cpu_avg_pct": 138.3,
+   "cpu_peak_pct": 144.4,
+   "mem_avg_mb": 17.7,
+   "mem_peak_mb": 29.8
+  },
+  "postgres": {
+   "cpu_s": 1.11,
+   "cpu_avg_pct": 210.2,
+   "cpu_peak_pct": 217.5,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-thrift-16-r1",
+  "stack": "cpp",
+  "protocol": "thrift",
+  "nb": 16,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.52,
+  "server": {
+   "cpu_s": 0.93,
+   "cpu_avg_pct": 180.3,
+   "cpu_peak_pct": 182.3,
+   "mem_avg_mb": 51.9,
+   "mem_peak_mb": 52.9
+  },
+  "client": {
+   "cpu_s": 0.77,
+   "cpu_avg_pct": 149.3,
+   "cpu_peak_pct": 150.9,
+   "mem_avg_mb": 21.3,
+   "mem_peak_mb": 37.2
+  },
+  "postgres": {
+   "cpu_s": 1.16,
+   "cpu_avg_pct": 224.9,
+   "cpu_peak_pct": 227.4,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-thrift-24-r1",
+  "stack": "cpp",
+  "protocol": "thrift",
+  "nb": 24,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.51,
+  "server": {
+   "cpu_s": 0.93,
+   "cpu_avg_pct": 184.1,
+   "cpu_peak_pct": 184.1,
+   "mem_avg_mb": 53.3,
+   "mem_peak_mb": 55.2
+  },
+  "client": {
+   "cpu_s": 0.79,
+   "cpu_avg_pct": 156.4,
+   "cpu_peak_pct": 156.4,
+   "mem_avg_mb": 20.7,
+   "mem_peak_mb": 38.2
+  },
+  "postgres": {
+   "cpu_s": 1.29,
+   "cpu_avg_pct": 255.3,
+   "cpu_peak_pct": 255.3,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-thrift-32-r1",
+  "stack": "cpp",
+  "protocol": "thrift",
+  "nb": 32,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.52,
+  "server": {
+   "cpu_s": 0.93,
+   "cpu_avg_pct": 180.3,
+   "cpu_peak_pct": 180.3,
+   "mem_avg_mb": 52.0,
+   "mem_peak_mb": 52.9
+  },
+  "client": {
+   "cpu_s": 0.82,
+   "cpu_avg_pct": 159.0,
+   "cpu_peak_pct": 159.0,
+   "mem_avg_mb": 21.7,
+   "mem_peak_mb": 39.5
+  },
+  "postgres": {
+   "cpu_s": 1.2,
+   "cpu_avg_pct": 232.7,
+   "cpu_peak_pct": 232.7,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-thrift-48-r1",
+  "stack": "cpp",
+  "protocol": "thrift",
+  "nb": 48,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.54,
+  "server": {
+   "cpu_s": 0.94,
+   "cpu_avg_pct": 174.7,
+   "cpu_peak_pct": 186.0,
+   "mem_avg_mb": 51.6,
+   "mem_peak_mb": 53.8
+  },
+  "client": {
+   "cpu_s": 0.86,
+   "cpu_avg_pct": 159.8,
+   "cpu_peak_pct": 170.2,
+   "mem_avg_mb": 27.5,
+   "mem_peak_mb": 46.6
+  },
+  "postgres": {
+   "cpu_s": 1.3,
+   "cpu_avg_pct": 241.6,
+   "cpu_peak_pct": 251.4,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-thrift-64-r1",
+  "stack": "cpp",
+  "protocol": "thrift",
+  "nb": 64,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.47,
+  "server": {
+   "cpu_s": 0.6,
+   "cpu_avg_pct": 24.3,
+   "cpu_peak_pct": 44.4,
+   "mem_avg_mb": 49.7,
+   "mem_peak_mb": 50.1
+  },
+  "client": {
+   "cpu_s": 0.43,
+   "cpu_avg_pct": 17.4,
+   "cpu_peak_pct": 36.4,
+   "mem_avg_mb": 21.2,
+   "mem_peak_mb": 24.3
+  },
+  "postgres": {
+   "cpu_s": 1.01,
+   "cpu_avg_pct": 40.9,
+   "cpu_peak_pct": 70.1,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-protobuf-1-r1",
+  "stack": "cpp",
+  "protocol": "protobuf",
+  "nb": 1,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.96,
+  "server": {
+   "cpu_s": 0.72,
+   "cpu_avg_pct": 75.4,
+   "cpu_peak_pct": 120.8,
+   "mem_avg_mb": 51.0,
+   "mem_peak_mb": 52.3
+  },
+  "client": {
+   "cpu_s": 0.51,
+   "cpu_avg_pct": 53.4,
+   "cpu_peak_pct": 88.2,
+   "mem_avg_mb": 18.8,
+   "mem_peak_mb": 25.2
+  },
+  "postgres": {
+   "cpu_s": 0.98,
+   "cpu_avg_pct": 102.6,
+   "cpu_peak_pct": 109.6,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-protobuf-4-r1",
+  "stack": "cpp",
+  "protocol": "protobuf",
+  "nb": 4,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.7,
+  "server": {
+   "cpu_s": 0.94,
+   "cpu_avg_pct": 134.0,
+   "cpu_peak_pct": 187.2,
+   "mem_avg_mb": 53.7,
+   "mem_peak_mb": 54.7
+  },
+  "client": {
+   "cpu_s": 0.54,
+   "cpu_avg_pct": 77.0,
+   "cpu_peak_pct": 107.5,
+   "mem_avg_mb": 18.1,
+   "mem_peak_mb": 26.5
+  },
+  "postgres": {
+   "cpu_s": 1.1,
+   "cpu_avg_pct": 156.8,
+   "cpu_peak_pct": 181.2,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-protobuf-8-r1",
+  "stack": "cpp",
+  "protocol": "protobuf",
+  "nb": 8,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.62,
+  "server": {
+   "cpu_s": 1.16,
+   "cpu_avg_pct": 188.6,
+   "cpu_peak_pct": 229.6,
+   "mem_avg_mb": 54.9,
+   "mem_peak_mb": 57.2
+  },
+  "client": {
+   "cpu_s": 0.55,
+   "cpu_avg_pct": 89.4,
+   "cpu_peak_pct": 108.9,
+   "mem_avg_mb": 18.8,
+   "mem_peak_mb": 29.3
+  },
+  "postgres": {
+   "cpu_s": 1.24,
+   "cpu_avg_pct": 201.6,
+   "cpu_peak_pct": 225.7,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-protobuf-12-r1",
+  "stack": "cpp",
+  "protocol": "protobuf",
+  "nb": 12,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.6,
+  "server": {
+   "cpu_s": 1.11,
+   "cpu_avg_pct": 185.2,
+   "cpu_peak_pct": 219.7,
+   "mem_avg_mb": 55.2,
+   "mem_peak_mb": 57.5
+  },
+  "client": {
+   "cpu_s": 0.63,
+   "cpu_avg_pct": 105.1,
+   "cpu_peak_pct": 124.7,
+   "mem_avg_mb": 18.7,
+   "mem_peak_mb": 29.7
+  },
+  "postgres": {
+   "cpu_s": 1.22,
+   "cpu_avg_pct": 203.5,
+   "cpu_peak_pct": 223.6,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-protobuf-16-r1",
+  "stack": "cpp",
+  "protocol": "protobuf",
+  "nb": 16,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.59,
+  "server": {
+   "cpu_s": 1.03,
+   "cpu_avg_pct": 175.8,
+   "cpu_peak_pct": 202.1,
+   "mem_avg_mb": 56.3,
+   "mem_peak_mb": 58.1
+  },
+  "client": {
+   "cpu_s": 0.64,
+   "cpu_avg_pct": 109.2,
+   "cpu_peak_pct": 125.6,
+   "mem_avg_mb": 21.2,
+   "mem_peak_mb": 34.3
+  },
+  "postgres": {
+   "cpu_s": 1.39,
+   "cpu_avg_pct": 237.3,
+   "cpu_peak_pct": 259.0,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-protobuf-24-r1",
+  "stack": "cpp",
+  "protocol": "protobuf",
+  "nb": 24,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.59,
+  "server": {
+   "cpu_s": 1.0,
+   "cpu_avg_pct": 170.3,
+   "cpu_peak_pct": 192.7,
+   "mem_avg_mb": 57.5,
+   "mem_peak_mb": 59.5
+  },
+  "client": {
+   "cpu_s": 0.63,
+   "cpu_avg_pct": 107.3,
+   "cpu_peak_pct": 121.4,
+   "mem_avg_mb": 23.9,
+   "mem_peak_mb": 38.6
+  },
+  "postgres": {
+   "cpu_s": 1.4,
+   "cpu_avg_pct": 238.4,
+   "cpu_peak_pct": 258.2,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-protobuf-32-r1",
+  "stack": "cpp",
+  "protocol": "protobuf",
+  "nb": 32,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.58,
+  "server": {
+   "cpu_s": 0.99,
+   "cpu_avg_pct": 171.4,
+   "cpu_peak_pct": 191.4,
+   "mem_avg_mb": 59.0,
+   "mem_peak_mb": 62.7
+  },
+  "client": {
+   "cpu_s": 0.63,
+   "cpu_avg_pct": 109.1,
+   "cpu_peak_pct": 121.8,
+   "mem_avg_mb": 25.7,
+   "mem_peak_mb": 41.0
+  },
+  "postgres": {
+   "cpu_s": 1.41,
+   "cpu_avg_pct": 244.2,
+   "cpu_peak_pct": 261.0,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-protobuf-48-r1",
+  "stack": "cpp",
+  "protocol": "protobuf",
+  "nb": 48,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.59,
+  "server": {
+   "cpu_s": 0.97,
+   "cpu_avg_pct": 164.2,
+   "cpu_peak_pct": 189.7,
+   "mem_avg_mb": 59.7,
+   "mem_peak_mb": 64.4
+  },
+  "client": {
+   "cpu_s": 0.72,
+   "cpu_avg_pct": 121.9,
+   "cpu_peak_pct": 140.8,
+   "mem_avg_mb": 29.5,
+   "mem_peak_mb": 47.2
+  },
+  "postgres": {
+   "cpu_s": 1.5,
+   "cpu_avg_pct": 253.9,
+   "cpu_peak_pct": 279.6,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-protobuf-64-r1",
+  "stack": "cpp",
+  "protocol": "protobuf",
+  "nb": 64,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.4,
+  "server": {
+   "cpu_s": 0.54,
+   "cpu_avg_pct": 22.5,
+   "cpu_peak_pct": 42.2,
+   "mem_avg_mb": 52.0,
+   "mem_peak_mb": 56.5
+  },
+  "client": {
+   "cpu_s": 0.33,
+   "cpu_avg_pct": 13.8,
+   "cpu_peak_pct": 27.3,
+   "mem_avg_mb": 20.8,
+   "mem_peak_mb": 23.5
+  },
+  "postgres": {
+   "cpu_s": 1.13,
+   "cpu_avg_pct": 47.1,
+   "cpu_peak_pct": 76.1,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-rest-1-r2",
+  "stack": "cpp",
+  "protocol": "rest",
+  "nb": 1,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.98,
+  "server": {
+   "cpu_s": 0.55,
+   "cpu_avg_pct": 56.2,
+   "cpu_peak_pct": 96.2,
+   "mem_avg_mb": 53.2,
+   "mem_peak_mb": 54.9
+  },
+  "client": {
+   "cpu_s": 0.38,
+   "cpu_avg_pct": 38.8,
+   "cpu_peak_pct": 67.4,
+   "mem_avg_mb": 19.3,
+   "mem_peak_mb": 26.4
+  },
+  "postgres": {
+   "cpu_s": 1.14,
+   "cpu_avg_pct": 116.5,
+   "cpu_peak_pct": 130.9,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-rest-4-r2",
+  "stack": "cpp",
+  "protocol": "rest",
+  "nb": 4,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.72,
+  "server": {
+   "cpu_s": 0.64,
+   "cpu_avg_pct": 88.8,
+   "cpu_peak_pct": 127.1,
+   "mem_avg_mb": 54.7,
+   "mem_peak_mb": 55.5
+  },
+  "client": {
+   "cpu_s": 0.55,
+   "cpu_avg_pct": 76.3,
+   "cpu_peak_pct": 109.2,
+   "mem_avg_mb": 18.7,
+   "mem_peak_mb": 28.5
+  },
+  "postgres": {
+   "cpu_s": 1.23,
+   "cpu_avg_pct": 170.6,
+   "cpu_peak_pct": 200.6,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-rest-8-r2",
+  "stack": "cpp",
+  "protocol": "rest",
+  "nb": 8,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.66,
+  "server": {
+   "cpu_s": 0.7,
+   "cpu_avg_pct": 105.8,
+   "cpu_peak_pct": 138.4,
+   "mem_avg_mb": 55.0,
+   "mem_peak_mb": 56.3
+  },
+  "client": {
+   "cpu_s": 0.59,
+   "cpu_avg_pct": 89.2,
+   "cpu_peak_pct": 116.7,
+   "mem_avg_mb": 19.0,
+   "mem_peak_mb": 29.2
+  },
+  "postgres": {
+   "cpu_s": 1.34,
+   "cpu_avg_pct": 202.6,
+   "cpu_peak_pct": 237.3,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-rest-12-r2",
+  "stack": "cpp",
+  "protocol": "rest",
+  "nb": 12,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.64,
+  "server": {
+   "cpu_s": 0.69,
+   "cpu_avg_pct": 108.6,
+   "cpu_peak_pct": 136.3,
+   "mem_avg_mb": 56.1,
+   "mem_peak_mb": 57.4
+  },
+  "client": {
+   "cpu_s": 0.53,
+   "cpu_avg_pct": 83.4,
+   "cpu_peak_pct": 104.7,
+   "mem_avg_mb": 18.4,
+   "mem_peak_mb": 28.4
+  },
+  "postgres": {
+   "cpu_s": 1.57,
+   "cpu_avg_pct": 247.1,
+   "cpu_peak_pct": 284.4,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-rest-16-r2",
+  "stack": "cpp",
+  "protocol": "rest",
+  "nb": 16,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.64,
+  "server": {
+   "cpu_s": 0.72,
+   "cpu_avg_pct": 111.7,
+   "cpu_peak_pct": 140.8,
+   "mem_avg_mb": 55.1,
+   "mem_peak_mb": 56.5
+  },
+  "client": {
+   "cpu_s": 0.67,
+   "cpu_avg_pct": 104.0,
+   "cpu_peak_pct": 131.0,
+   "mem_avg_mb": 20.0,
+   "mem_peak_mb": 33.1
+  },
+  "postgres": {
+   "cpu_s": 1.47,
+   "cpu_avg_pct": 228.1,
+   "cpu_peak_pct": 264.0,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-rest-24-r2",
+  "stack": "cpp",
+  "protocol": "rest",
+  "nb": 24,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.64,
+  "server": {
+   "cpu_s": 0.71,
+   "cpu_avg_pct": 110.4,
+   "cpu_peak_pct": 139.0,
+   "mem_avg_mb": 56.1,
+   "mem_peak_mb": 56.9
+  },
+  "client": {
+   "cpu_s": 0.6,
+   "cpu_avg_pct": 93.3,
+   "cpu_peak_pct": 117.5,
+   "mem_avg_mb": 22.7,
+   "mem_peak_mb": 35.7
+  },
+  "postgres": {
+   "cpu_s": 1.67,
+   "cpu_avg_pct": 259.6,
+   "cpu_peak_pct": 301.6,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-rest-32-r2",
+  "stack": "cpp",
+  "protocol": "rest",
+  "nb": 32,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.63,
+  "server": {
+   "cpu_s": 0.72,
+   "cpu_avg_pct": 115.1,
+   "cpu_peak_pct": 140.1,
+   "mem_avg_mb": 54.5,
+   "mem_peak_mb": 56.9
+  },
+  "client": {
+   "cpu_s": 0.63,
+   "cpu_avg_pct": 100.7,
+   "cpu_peak_pct": 122.6,
+   "mem_avg_mb": 26.1,
+   "mem_peak_mb": 40.2
+  },
+  "postgres": {
+   "cpu_s": 1.62,
+   "cpu_avg_pct": 258.9,
+   "cpu_peak_pct": 293.8,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-rest-48-r2",
+  "stack": "cpp",
+  "protocol": "rest",
+  "nb": 48,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.62,
+  "server": {
+   "cpu_s": 0.74,
+   "cpu_avg_pct": 118.6,
+   "cpu_peak_pct": 144.1,
+   "mem_avg_mb": 52.1,
+   "mem_peak_mb": 53.2
+  },
+  "client": {
+   "cpu_s": 0.62,
+   "cpu_avg_pct": 99.3,
+   "cpu_peak_pct": 120.7,
+   "mem_avg_mb": 29.5,
+   "mem_peak_mb": 45.7
+  },
+  "postgres": {
+   "cpu_s": 1.52,
+   "cpu_avg_pct": 243.5,
+   "cpu_peak_pct": 276.5,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-rest-64-r2",
+  "stack": "cpp",
+  "protocol": "rest",
+  "nb": 64,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.82,
+  "server": {
+   "cpu_s": 0.65,
+   "cpu_avg_pct": 23.1,
+   "cpu_peak_pct": 44.4,
+   "mem_avg_mb": 53.1,
+   "mem_peak_mb": 54.3
+  },
+  "client": {
+   "cpu_s": 0.47,
+   "cpu_avg_pct": 16.7,
+   "cpu_peak_pct": 39.4,
+   "mem_avg_mb": 21.4,
+   "mem_peak_mb": 23.9
+  },
+  "postgres": {
+   "cpu_s": 1.33,
+   "cpu_avg_pct": 47.2,
+   "cpu_peak_pct": 84.2,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-thrift-1-r2",
+  "stack": "cpp",
+  "protocol": "thrift",
+  "nb": 1,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 1.13,
+  "server": {
+   "cpu_s": 0.67,
+   "cpu_avg_pct": 59.1,
+   "cpu_peak_pct": 111.3,
+   "mem_avg_mb": 54.3,
+   "mem_peak_mb": 54.5
+  },
+  "client": {
+   "cpu_s": 0.54,
+   "cpu_avg_pct": 47.6,
+   "cpu_peak_pct": 96.0,
+   "mem_avg_mb": 20.0,
+   "mem_peak_mb": 25.4
+  },
+  "postgres": {
+   "cpu_s": 1.35,
+   "cpu_avg_pct": 119.1,
+   "cpu_peak_pct": 141.0,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-thrift-4-r2",
+  "stack": "cpp",
+  "protocol": "thrift",
+  "nb": 4,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.84,
+  "server": {
+   "cpu_s": 0.8,
+   "cpu_avg_pct": 95.3,
+   "cpu_peak_pct": 157.9,
+   "mem_avg_mb": 53.9,
+   "mem_peak_mb": 54.7
+  },
+  "client": {
+   "cpu_s": 0.61,
+   "cpu_avg_pct": 72.7,
+   "cpu_peak_pct": 120.4,
+   "mem_avg_mb": 20.4,
+   "mem_peak_mb": 28.2
+  },
+  "postgres": {
+   "cpu_s": 1.29,
+   "cpu_avg_pct": 153.7,
+   "cpu_peak_pct": 191.5,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-thrift-8-r2",
+  "stack": "cpp",
+  "protocol": "thrift",
+  "nb": 8,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.75,
+  "server": {
+   "cpu_s": 0.92,
+   "cpu_avg_pct": 122.3,
+   "cpu_peak_pct": 182.1,
+   "mem_avg_mb": 54.1,
+   "mem_peak_mb": 55.0
+  },
+  "client": {
+   "cpu_s": 0.7,
+   "cpu_avg_pct": 93.1,
+   "cpu_peak_pct": 138.6,
+   "mem_avg_mb": 20.9,
+   "mem_peak_mb": 31.1
+  },
+  "postgres": {
+   "cpu_s": 1.52,
+   "cpu_avg_pct": 202.1,
+   "cpu_peak_pct": 251.4,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-thrift-12-r2",
+  "stack": "cpp",
+  "protocol": "thrift",
+  "nb": 12,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.75,
+  "server": {
+   "cpu_s": 0.93,
+   "cpu_avg_pct": 123.5,
+   "cpu_peak_pct": 183.8,
+   "mem_avg_mb": 54.1,
+   "mem_peak_mb": 54.2
+  },
+  "client": {
+   "cpu_s": 0.73,
+   "cpu_avg_pct": 97.0,
+   "cpu_peak_pct": 144.3,
+   "mem_avg_mb": 22.7,
+   "mem_peak_mb": 34.0
+  },
+  "postgres": {
+   "cpu_s": 1.64,
+   "cpu_avg_pct": 217.9,
+   "cpu_peak_pct": 278.7,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-thrift-16-r2",
+  "stack": "cpp",
+  "protocol": "thrift",
+  "nb": 16,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.73,
+  "server": {
+   "cpu_s": 0.94,
+   "cpu_avg_pct": 128.8,
+   "cpu_peak_pct": 184.5,
+   "mem_avg_mb": 54.8,
+   "mem_peak_mb": 55.8
+  },
+  "client": {
+   "cpu_s": 0.78,
+   "cpu_avg_pct": 106.8,
+   "cpu_peak_pct": 153.1,
+   "mem_avg_mb": 25.4,
+   "mem_peak_mb": 37.9
+  },
+  "postgres": {
+   "cpu_s": 1.77,
+   "cpu_avg_pct": 242.5,
+   "cpu_peak_pct": 306.2,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-thrift-24-r2",
+  "stack": "cpp",
+  "protocol": "thrift",
+  "nb": 24,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.72,
+  "server": {
+   "cpu_s": 0.93,
+   "cpu_avg_pct": 129.2,
+   "cpu_peak_pct": 182.0,
+   "mem_avg_mb": 54.1,
+   "mem_peak_mb": 54.6
+  },
+  "client": {
+   "cpu_s": 0.8,
+   "cpu_avg_pct": 111.2,
+   "cpu_peak_pct": 156.5,
+   "mem_avg_mb": 24.6,
+   "mem_peak_mb": 37.8
+  },
+  "postgres": {
+   "cpu_s": 1.66,
+   "cpu_avg_pct": 230.7,
+   "cpu_peak_pct": 285.7,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-thrift-32-r2",
+  "stack": "cpp",
+  "protocol": "thrift",
+  "nb": 32,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.74,
+  "server": {
+   "cpu_s": 0.94,
+   "cpu_avg_pct": 126.4,
+   "cpu_peak_pct": 182.3,
+   "mem_avg_mb": 53.7,
+   "mem_peak_mb": 53.9
+  },
+  "client": {
+   "cpu_s": 0.82,
+   "cpu_avg_pct": 110.3,
+   "cpu_peak_pct": 159.0,
+   "mem_avg_mb": 28.2,
+   "mem_peak_mb": 41.4
+  },
+  "postgres": {
+   "cpu_s": 1.72,
+   "cpu_avg_pct": 231.3,
+   "cpu_peak_pct": 294.8,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-thrift-48-r2",
+  "stack": "cpp",
+  "protocol": "thrift",
+  "nb": 48,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.74,
+  "server": {
+   "cpu_s": 0.93,
+   "cpu_avg_pct": 126.4,
+   "cpu_peak_pct": 180.7,
+   "mem_avg_mb": 53.5,
+   "mem_peak_mb": 53.9
+  },
+  "client": {
+   "cpu_s": 0.83,
+   "cpu_avg_pct": 112.8,
+   "cpu_peak_pct": 161.2,
+   "mem_avg_mb": 31.9,
+   "mem_peak_mb": 45.3
+  },
+  "postgres": {
+   "cpu_s": 1.78,
+   "cpu_avg_pct": 242.0,
+   "cpu_peak_pct": 305.0,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-thrift-64-r2",
+  "stack": "cpp",
+  "protocol": "thrift",
+  "nb": 64,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.85,
+  "server": {
+   "cpu_s": 0.61,
+   "cpu_avg_pct": 21.4,
+   "cpu_peak_pct": 44.5,
+   "mem_avg_mb": 53.5,
+   "mem_peak_mb": 53.6
+  },
+  "client": {
+   "cpu_s": 0.44,
+   "cpu_avg_pct": 15.4,
+   "cpu_peak_pct": 35.4,
+   "mem_avg_mb": 21.6,
+   "mem_peak_mb": 24.2
+  },
+  "postgres": {
+   "cpu_s": 1.41,
+   "cpu_avg_pct": 49.5,
+   "cpu_peak_pct": 90.2,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-protobuf-1-r2",
+  "stack": "cpp",
+  "protocol": "protobuf",
+  "nb": 1,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 1.17,
+  "server": {
+   "cpu_s": 0.71,
+   "cpu_avg_pct": 60.6,
+   "cpu_peak_pct": 121.0,
+   "mem_avg_mb": 54.3,
+   "mem_peak_mb": 54.8
+  },
+  "client": {
+   "cpu_s": 0.43,
+   "cpu_avg_pct": 36.7,
+   "cpu_peak_pct": 76.9,
+   "mem_avg_mb": 20.0,
+   "mem_peak_mb": 25.2
+  },
+  "postgres": {
+   "cpu_s": 1.41,
+   "cpu_avg_pct": 120.4,
+   "cpu_peak_pct": 139.5,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-protobuf-4-r2",
+  "stack": "cpp",
+  "protocol": "protobuf",
+  "nb": 4,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.9,
+  "server": {
+   "cpu_s": 0.97,
+   "cpu_avg_pct": 107.4,
+   "cpu_peak_pct": 192.6,
+   "mem_avg_mb": 55.5,
+   "mem_peak_mb": 55.7
+  },
+  "client": {
+   "cpu_s": 0.48,
+   "cpu_avg_pct": 53.2,
+   "cpu_peak_pct": 95.3,
+   "mem_avg_mb": 20.2,
+   "mem_peak_mb": 26.9
+  },
+  "postgres": {
+   "cpu_s": 1.49,
+   "cpu_avg_pct": 165.0,
+   "cpu_peak_pct": 216.4,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-protobuf-8-r2",
+  "stack": "cpp",
+  "protocol": "protobuf",
+  "nb": 8,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.84,
+  "server": {
+   "cpu_s": 1.17,
+   "cpu_avg_pct": 139.4,
+   "cpu_peak_pct": 231.9,
+   "mem_avg_mb": 55.8,
+   "mem_peak_mb": 56.7
+  },
+  "client": {
+   "cpu_s": 0.61,
+   "cpu_avg_pct": 72.7,
+   "cpu_peak_pct": 120.9,
+   "mem_avg_mb": 20.4,
+   "mem_peak_mb": 27.7
+  },
+  "postgres": {
+   "cpu_s": 1.67,
+   "cpu_avg_pct": 198.9,
+   "cpu_peak_pct": 265.6,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-protobuf-12-r2",
+  "stack": "cpp",
+  "protocol": "protobuf",
+  "nb": 12,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.82,
+  "server": {
+   "cpu_s": 1.13,
+   "cpu_avg_pct": 137.4,
+   "cpu_peak_pct": 223.6,
+   "mem_avg_mb": 57.0,
+   "mem_peak_mb": 57.5
+  },
+  "client": {
+   "cpu_s": 0.61,
+   "cpu_avg_pct": 74.2,
+   "cpu_peak_pct": 120.7,
+   "mem_avg_mb": 21.5,
+   "mem_peak_mb": 29.4
+  },
+  "postgres": {
+   "cpu_s": 1.78,
+   "cpu_avg_pct": 216.5,
+   "cpu_peak_pct": 290.8,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-protobuf-16-r2",
+  "stack": "cpp",
+  "protocol": "protobuf",
+  "nb": 16,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.82,
+  "server": {
+   "cpu_s": 1.03,
+   "cpu_avg_pct": 125.9,
+   "cpu_peak_pct": 201.7,
+   "mem_avg_mb": 58.4,
+   "mem_peak_mb": 59.4
+  },
+  "client": {
+   "cpu_s": 0.68,
+   "cpu_avg_pct": 83.1,
+   "cpu_peak_pct": 133.2,
+   "mem_avg_mb": 24.6,
+   "mem_peak_mb": 33.8
+  },
+  "postgres": {
+   "cpu_s": 1.9,
+   "cpu_avg_pct": 232.3,
+   "cpu_peak_pct": 301.6,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-protobuf-24-r2",
+  "stack": "cpp",
+  "protocol": "protobuf",
+  "nb": 24,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.8,
+  "server": {
+   "cpu_s": 1.01,
+   "cpu_avg_pct": 125.9,
+   "cpu_peak_pct": 194.6,
+   "mem_avg_mb": 57.2,
+   "mem_peak_mb": 60.6
+  },
+  "client": {
+   "cpu_s": 0.64,
+   "cpu_avg_pct": 79.8,
+   "cpu_peak_pct": 123.3,
+   "mem_avg_mb": 27.7,
+   "mem_peak_mb": 38.6
+  },
+  "postgres": {
+   "cpu_s": 2.07,
+   "cpu_avg_pct": 258.1,
+   "cpu_peak_pct": 339.1,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-protobuf-32-r2",
+  "stack": "cpp",
+  "protocol": "protobuf",
+  "nb": 32,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.5,
+  "server": {
+   "cpu_s": 0.98,
+   "cpu_avg_pct": 196.6,
+   "cpu_peak_pct": 0,
+   "mem_avg_mb": 58.7,
+   "mem_peak_mb": 63.4
+  },
+  "client": {
+   "cpu_s": 0.68,
+   "cpu_avg_pct": 136.4,
+   "cpu_peak_pct": 0,
+   "mem_avg_mb": 23.1,
+   "mem_peak_mb": 41.8
+  },
+  "postgres": {
+   "cpu_s": 1.24,
+   "cpu_avg_pct": 248.8,
+   "cpu_peak_pct": 0,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-protobuf-48-r2",
+  "stack": "cpp",
+  "protocol": "protobuf",
+  "nb": 48,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.53,
+  "server": {
+   "cpu_s": 0.97,
+   "cpu_avg_pct": 184.1,
+   "cpu_peak_pct": 192.5,
+   "mem_avg_mb": 59.7,
+   "mem_peak_mb": 64.8
+  },
+  "client": {
+   "cpu_s": 0.71,
+   "cpu_avg_pct": 134.7,
+   "cpu_peak_pct": 140.9,
+   "mem_avg_mb": 27.2,
+   "mem_peak_mb": 45.2
+  },
+  "postgres": {
+   "cpu_s": 1.37,
+   "cpu_avg_pct": 260.0,
+   "cpu_peak_pct": 267.8,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-protobuf-64-r2",
+  "stack": "cpp",
+  "protocol": "protobuf",
+  "nb": 64,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.33,
+  "server": {
+   "cpu_s": 0.55,
+   "cpu_avg_pct": 23.6,
+   "cpu_peak_pct": 41.4,
+   "mem_avg_mb": 54.9,
+   "mem_peak_mb": 57.2
+  },
+  "client": {
+   "cpu_s": 0.33,
+   "cpu_avg_pct": 14.2,
+   "cpu_peak_pct": 27.3,
+   "mem_avg_mb": 20.8,
+   "mem_peak_mb": 23.6
+  },
+  "postgres": {
+   "cpu_s": 1.05,
+   "cpu_avg_pct": 45.1,
+   "cpu_peak_pct": 75.0,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-rest-1-r3",
+  "stack": "cpp",
+  "protocol": "rest",
+  "nb": 1,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.91,
+  "server": {
+   "cpu_s": 0.55,
+   "cpu_avg_pct": 60.7,
+   "cpu_peak_pct": 96.0,
+   "mem_avg_mb": 55.0,
+   "mem_peak_mb": 56.5
+  },
+  "client": {
+   "cpu_s": 0.46,
+   "cpu_avg_pct": 50.8,
+   "cpu_peak_pct": 84.5,
+   "mem_avg_mb": 18.8,
+   "mem_peak_mb": 26.0
+  },
+  "postgres": {
+   "cpu_s": 1.0,
+   "cpu_avg_pct": 110.4,
+   "cpu_peak_pct": 120.7,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-rest-4-r3",
+  "stack": "cpp",
+  "protocol": "rest",
+  "nb": 4,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.67,
+  "server": {
+   "cpu_s": 0.64,
+   "cpu_avg_pct": 95.2,
+   "cpu_peak_pct": 127.0,
+   "mem_avg_mb": 56.2,
+   "mem_peak_mb": 57.0
+  },
+  "client": {
+   "cpu_s": 0.56,
+   "cpu_avg_pct": 83.3,
+   "cpu_peak_pct": 111.2,
+   "mem_avg_mb": 18.6,
+   "mem_peak_mb": 28.3
+  },
+  "postgres": {
+   "cpu_s": 1.14,
+   "cpu_avg_pct": 169.6,
+   "cpu_peak_pct": 190.5,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-rest-8-r3",
+  "stack": "cpp",
+  "protocol": "rest",
+  "nb": 8,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.59,
+  "server": {
+   "cpu_s": 0.69,
+   "cpu_avg_pct": 117.0,
+   "cpu_peak_pct": 136.5,
+   "mem_avg_mb": 57.7,
+   "mem_peak_mb": 58.5
+  },
+  "client": {
+   "cpu_s": 0.65,
+   "cpu_avg_pct": 110.2,
+   "cpu_peak_pct": 128.6,
+   "mem_avg_mb": 17.9,
+   "mem_peak_mb": 29.1
+  },
+  "postgres": {
+   "cpu_s": 1.26,
+   "cpu_avg_pct": 213.7,
+   "cpu_peak_pct": 233.5,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-rest-12-r3",
+  "stack": "cpp",
+  "protocol": "rest",
+  "nb": 12,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.59,
+  "server": {
+   "cpu_s": 0.72,
+   "cpu_avg_pct": 121.7,
+   "cpu_peak_pct": 142.2,
+   "mem_avg_mb": 58.5,
+   "mem_peak_mb": 59.4
+  },
+  "client": {
+   "cpu_s": 0.71,
+   "cpu_avg_pct": 120.0,
+   "cpu_peak_pct": 140.2,
+   "mem_avg_mb": 19.6,
+   "mem_peak_mb": 30.6
+  },
+  "postgres": {
+   "cpu_s": 1.35,
+   "cpu_avg_pct": 228.2,
+   "cpu_peak_pct": 250.9,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-rest-16-r3",
+  "stack": "cpp",
+  "protocol": "rest",
+  "nb": 16,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.54,
+  "server": {
+   "cpu_s": 0.71,
+   "cpu_avg_pct": 130.9,
+   "cpu_peak_pct": 140.7,
+   "mem_avg_mb": 58.5,
+   "mem_peak_mb": 58.9
+  },
+  "client": {
+   "cpu_s": 0.63,
+   "cpu_avg_pct": 116.2,
+   "cpu_peak_pct": 124.8,
+   "mem_avg_mb": 18.7,
+   "mem_peak_mb": 31.8
+  },
+  "postgres": {
+   "cpu_s": 1.35,
+   "cpu_avg_pct": 248.9,
+   "cpu_peak_pct": 261.5,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-rest-24-r3",
+  "stack": "cpp",
+  "protocol": "rest",
+  "nb": 24,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.57,
+  "server": {
+   "cpu_s": 0.73,
+   "cpu_avg_pct": 129.0,
+   "cpu_peak_pct": 144.7,
+   "mem_avg_mb": 58.9,
+   "mem_peak_mb": 59.6
+  },
+  "client": {
+   "cpu_s": 0.62,
+   "cpu_avg_pct": 109.5,
+   "cpu_peak_pct": 122.9,
+   "mem_avg_mb": 21.1,
+   "mem_peak_mb": 35.1
+  },
+  "postgres": {
+   "cpu_s": 1.37,
+   "cpu_avg_pct": 242.0,
+   "cpu_peak_pct": 261.6,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-rest-32-r3",
+  "stack": "cpp",
+  "protocol": "rest",
+  "nb": 32,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.55,
+  "server": {
+   "cpu_s": 0.73,
+   "cpu_avg_pct": 131.6,
+   "cpu_peak_pct": 143.2,
+   "mem_avg_mb": 58.2,
+   "mem_peak_mb": 59.6
+  },
+  "client": {
+   "cpu_s": 0.62,
+   "cpu_avg_pct": 111.8,
+   "cpu_peak_pct": 121.7,
+   "mem_avg_mb": 25.5,
+   "mem_peak_mb": 40.6
+  },
+  "postgres": {
+   "cpu_s": 1.4,
+   "cpu_avg_pct": 252.5,
+   "cpu_peak_pct": 268.8,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-rest-48-r3",
+  "stack": "cpp",
+  "protocol": "rest",
+  "nb": 48,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.56,
+  "server": {
+   "cpu_s": 0.73,
+   "cpu_avg_pct": 130.9,
+   "cpu_peak_pct": 142.3,
+   "mem_avg_mb": 58.0,
+   "mem_peak_mb": 58.2
+  },
+  "client": {
+   "cpu_s": 0.64,
+   "cpu_avg_pct": 114.7,
+   "cpu_peak_pct": 124.7,
+   "mem_avg_mb": 26.1,
+   "mem_peak_mb": 41.1
+  },
+  "postgres": {
+   "cpu_s": 1.44,
+   "cpu_avg_pct": 258.1,
+   "cpu_peak_pct": 272.9,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-rest-64-r3",
+  "stack": "cpp",
+  "protocol": "rest",
+  "nb": 64,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.67,
+  "server": {
+   "cpu_s": 0.63,
+   "cpu_avg_pct": 23.6,
+   "cpu_peak_pct": 44.4,
+   "mem_avg_mb": 56.7,
+   "mem_peak_mb": 58.2
+  },
+  "client": {
+   "cpu_s": 0.46,
+   "cpu_avg_pct": 17.2,
+   "cpu_peak_pct": 39.4,
+   "mem_avg_mb": 21.4,
+   "mem_peak_mb": 24.7
+  },
+  "postgres": {
+   "cpu_s": 1.09,
+   "cpu_avg_pct": 40.8,
+   "cpu_peak_pct": 75.7,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-thrift-1-r3",
+  "stack": "cpp",
+  "protocol": "thrift",
+  "nb": 1,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 1.03,
+  "server": {
+   "cpu_s": 0.67,
+   "cpu_avg_pct": 65.0,
+   "cpu_peak_pct": 111.3,
+   "mem_avg_mb": 56.8,
+   "mem_peak_mb": 57.0
+  },
+  "client": {
+   "cpu_s": 0.54,
+   "cpu_avg_pct": 52.4,
+   "cpu_peak_pct": 96.0,
+   "mem_avg_mb": 19.4,
+   "mem_peak_mb": 25.6
+  },
+  "postgres": {
+   "cpu_s": 1.07,
+   "cpu_avg_pct": 103.8,
+   "cpu_peak_pct": 112.8,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-thrift-4-r3",
+  "stack": "cpp",
+  "protocol": "thrift",
+  "nb": 4,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.73,
+  "server": {
+   "cpu_s": 0.78,
+   "cpu_avg_pct": 107.0,
+   "cpu_peak_pct": 155.3,
+   "mem_avg_mb": 56.7,
+   "mem_peak_mb": 57.0
+  },
+  "client": {
+   "cpu_s": 0.61,
+   "cpu_avg_pct": 83.7,
+   "cpu_peak_pct": 121.5,
+   "mem_avg_mb": 19.5,
+   "mem_peak_mb": 28.5
+  },
+  "postgres": {
+   "cpu_s": 1.2,
+   "cpu_avg_pct": 164.6,
+   "cpu_peak_pct": 195.1,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-thrift-8-r3",
+  "stack": "cpp",
+  "protocol": "thrift",
+  "nb": 8,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.66,
+  "server": {
+   "cpu_s": 0.92,
+   "cpu_avg_pct": 139.4,
+   "cpu_peak_pct": 182.1,
+   "mem_avg_mb": 55.6,
+   "mem_peak_mb": 57.0
+  },
+  "client": {
+   "cpu_s": 0.69,
+   "cpu_avg_pct": 104.6,
+   "cpu_peak_pct": 136.6,
+   "mem_avg_mb": 19.3,
+   "mem_peak_mb": 30.9
+  },
+  "postgres": {
+   "cpu_s": 1.37,
+   "cpu_avg_pct": 207.6,
+   "cpu_peak_pct": 241.4,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-thrift-12-r3",
+  "stack": "cpp",
+  "protocol": "thrift",
+  "nb": 12,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.65,
+  "server": {
+   "cpu_s": 0.94,
+   "cpu_avg_pct": 145.2,
+   "cpu_peak_pct": 185.9,
+   "mem_avg_mb": 55.3,
+   "mem_peak_mb": 55.4
+  },
+  "client": {
+   "cpu_s": 0.73,
+   "cpu_avg_pct": 112.8,
+   "cpu_peak_pct": 144.4,
+   "mem_avg_mb": 19.3,
+   "mem_peak_mb": 29.3
+  },
+  "postgres": {
+   "cpu_s": 1.39,
+   "cpu_avg_pct": 214.7,
+   "cpu_peak_pct": 247.2,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-thrift-16-r3",
+  "stack": "cpp",
+  "protocol": "thrift",
+  "nb": 16,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.62,
+  "server": {
+   "cpu_s": 0.92,
+   "cpu_avg_pct": 147.6,
+   "cpu_peak_pct": 180.0,
+   "mem_avg_mb": 56.1,
+   "mem_peak_mb": 57.0
+  },
+  "client": {
+   "cpu_s": 0.77,
+   "cpu_avg_pct": 123.5,
+   "cpu_peak_pct": 150.7,
+   "mem_avg_mb": 22.5,
+   "mem_peak_mb": 35.4
+  },
+  "postgres": {
+   "cpu_s": 1.51,
+   "cpu_avg_pct": 242.3,
+   "cpu_peak_pct": 275.9,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-thrift-24-r3",
+  "stack": "cpp",
+  "protocol": "thrift",
+  "nb": 24,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.62,
+  "server": {
+   "cpu_s": 0.92,
+   "cpu_avg_pct": 149.6,
+   "cpu_peak_pct": 177.9,
+   "mem_avg_mb": 56.1,
+   "mem_peak_mb": 56.2
+  },
+  "client": {
+   "cpu_s": 0.78,
+   "cpu_avg_pct": 126.8,
+   "cpu_peak_pct": 150.8,
+   "mem_avg_mb": 24.4,
+   "mem_peak_mb": 37.4
+  },
+  "postgres": {
+   "cpu_s": 1.47,
+   "cpu_avg_pct": 239.0,
+   "cpu_peak_pct": 266.9,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-thrift-32-r3",
+  "stack": "cpp",
+  "protocol": "thrift",
+  "nb": 32,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.63,
+  "server": {
+   "cpu_s": 0.94,
+   "cpu_avg_pct": 149.9,
+   "cpu_peak_pct": 181.2,
+   "mem_avg_mb": 55.8,
+   "mem_peak_mb": 56.2
+  },
+  "client": {
+   "cpu_s": 0.81,
+   "cpu_avg_pct": 129.2,
+   "cpu_peak_pct": 156.1,
+   "mem_avg_mb": 25.2,
+   "mem_peak_mb": 39.9
+  },
+  "postgres": {
+   "cpu_s": 1.52,
+   "cpu_avg_pct": 242.4,
+   "cpu_peak_pct": 271.8,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-thrift-48-r3",
+  "stack": "cpp",
+  "protocol": "thrift",
+  "nb": 48,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.63,
+  "server": {
+   "cpu_s": 0.93,
+   "cpu_avg_pct": 147.4,
+   "cpu_peak_pct": 180.6,
+   "mem_avg_mb": 55.0,
+   "mem_peak_mb": 55.3
+  },
+  "client": {
+   "cpu_s": 0.84,
+   "cpu_avg_pct": 133.2,
+   "cpu_peak_pct": 163.1,
+   "mem_avg_mb": 28.8,
+   "mem_peak_mb": 44.5
+  },
+  "postgres": {
+   "cpu_s": 1.46,
+   "cpu_avg_pct": 231.5,
+   "cpu_peak_pct": 262.1,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-thrift-64-r3",
+  "stack": "cpp",
+  "protocol": "thrift",
+  "nb": 64,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 2.69,
+  "server": {
+   "cpu_s": 0.62,
+   "cpu_avg_pct": 23.0,
+   "cpu_peak_pct": 45.2,
+   "mem_avg_mb": 55.4,
+   "mem_peak_mb": 55.4
+  },
+  "client": {
+   "cpu_s": 0.44,
+   "cpu_avg_pct": 16.4,
+   "cpu_peak_pct": 36.4,
+   "mem_avg_mb": 21.5,
+   "mem_peak_mb": 24.3
+  },
+  "postgres": {
+   "cpu_s": 1.19,
+   "cpu_avg_pct": 44.2,
+   "cpu_peak_pct": 82.3,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-protobuf-1-r3",
+  "stack": "cpp",
+  "protocol": "protobuf",
+  "nb": 1,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 1.07,
+  "server": {
+   "cpu_s": 0.74,
+   "cpu_avg_pct": 68.9,
+   "cpu_peak_pct": 121.1,
+   "mem_avg_mb": 55.9,
+   "mem_peak_mb": 56.3
+  },
+  "client": {
+   "cpu_s": 0.5,
+   "cpu_avg_pct": 46.6,
+   "cpu_peak_pct": 84.6,
+   "mem_avg_mb": 19.3,
+   "mem_peak_mb": 25.1
+  },
+  "postgres": {
+   "cpu_s": 1.14,
+   "cpu_avg_pct": 106.1,
+   "cpu_peak_pct": 115.8,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-protobuf-4-r3",
+  "stack": "cpp",
+  "protocol": "protobuf",
+  "nb": 4,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.79,
+  "server": {
+   "cpu_s": 0.92,
+   "cpu_avg_pct": 116.3,
+   "cpu_peak_pct": 182.1,
+   "mem_avg_mb": 56.7,
+   "mem_peak_mb": 56.9
+  },
+  "client": {
+   "cpu_s": 0.51,
+   "cpu_avg_pct": 64.5,
+   "cpu_peak_pct": 100.9,
+   "mem_avg_mb": 19.4,
+   "mem_peak_mb": 27.1
+  },
+  "postgres": {
+   "cpu_s": 1.33,
+   "cpu_avg_pct": 168.1,
+   "cpu_peak_pct": 207.8,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-protobuf-8-r3",
+  "stack": "cpp",
+  "protocol": "protobuf",
+  "nb": 8,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.7,
+  "server": {
+   "cpu_s": 1.1,
+   "cpu_avg_pct": 158.0,
+   "cpu_peak_pct": 218.1,
+   "mem_avg_mb": 56.9,
+   "mem_peak_mb": 58.0
+  },
+  "client": {
+   "cpu_s": 0.61,
+   "cpu_avg_pct": 87.6,
+   "cpu_peak_pct": 120.9,
+   "mem_avg_mb": 19.0,
+   "mem_peak_mb": 27.7
+  },
+  "postgres": {
+   "cpu_s": 1.35,
+   "cpu_avg_pct": 193.9,
+   "cpu_peak_pct": 231.9,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-protobuf-12-r3",
+  "stack": "cpp",
+  "protocol": "protobuf",
+  "nb": 12,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.7,
+  "server": {
+   "cpu_s": 1.17,
+   "cpu_avg_pct": 167.9,
+   "cpu_peak_pct": 230.6,
+   "mem_avg_mb": 57.1,
+   "mem_peak_mb": 58.7
+  },
+  "client": {
+   "cpu_s": 0.64,
+   "cpu_avg_pct": 91.9,
+   "cpu_peak_pct": 126.2,
+   "mem_avg_mb": 20.2,
+   "mem_peak_mb": 29.5
+  },
+  "postgres": {
+   "cpu_s": 1.58,
+   "cpu_avg_pct": 226.8,
+   "cpu_peak_pct": 276.0,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-protobuf-16-r3",
+  "stack": "cpp",
+  "protocol": "protobuf",
+  "nb": 16,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.66,
+  "server": {
+   "cpu_s": 1.01,
+   "cpu_avg_pct": 152.9,
+   "cpu_peak_pct": 196.7,
+   "mem_avg_mb": 57.2,
+   "mem_peak_mb": 59.4
+  },
+  "client": {
+   "cpu_s": 0.63,
+   "cpu_avg_pct": 95.4,
+   "cpu_peak_pct": 122.7,
+   "mem_avg_mb": 22.8,
+   "mem_peak_mb": 34.6
+  },
+  "postgres": {
+   "cpu_s": 1.49,
+   "cpu_avg_pct": 225.6,
+   "cpu_peak_pct": 263.0,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-protobuf-24-r3",
+  "stack": "cpp",
+  "protocol": "protobuf",
+  "nb": 24,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.65,
+  "server": {
+   "cpu_s": 1.02,
+   "cpu_avg_pct": 156.3,
+   "cpu_peak_pct": 196.4,
+   "mem_avg_mb": 56.9,
+   "mem_peak_mb": 60.5
+  },
+  "client": {
+   "cpu_s": 0.62,
+   "cpu_avg_pct": 95.0,
+   "cpu_peak_pct": 119.4,
+   "mem_avg_mb": 23.2,
+   "mem_peak_mb": 37.4
+  },
+  "postgres": {
+   "cpu_s": 1.52,
+   "cpu_avg_pct": 232.9,
+   "cpu_peak_pct": 269.6,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-protobuf-32-r3",
+  "stack": "cpp",
+  "protocol": "protobuf",
+  "nb": 32,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.65,
+  "server": {
+   "cpu_s": 1.0,
+   "cpu_avg_pct": 154.1,
+   "cpu_peak_pct": 192.4,
+   "mem_avg_mb": 59.4,
+   "mem_peak_mb": 62.6
+  },
+  "client": {
+   "cpu_s": 0.68,
+   "cpu_avg_pct": 104.8,
+   "cpu_peak_pct": 130.8,
+   "mem_avg_mb": 28.1,
+   "mem_peak_mb": 42.1
+  },
+  "postgres": {
+   "cpu_s": 1.54,
+   "cpu_avg_pct": 237.3,
+   "cpu_peak_pct": 273.2,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-protobuf-48-r3",
+  "stack": "cpp",
+  "protocol": "protobuf",
+  "nb": 48,
+  "mapper": "manual",
+  "exit": 0
+ },
+ {
+  "wall_s": 0.65,
+  "server": {
+   "cpu_s": 0.95,
+   "cpu_avg_pct": 146.5,
+   "cpu_peak_pct": 186.6,
+   "mem_avg_mb": 61.5,
+   "mem_peak_mb": 64.7
+  },
+  "client": {
+   "cpu_s": 0.72,
+   "cpu_avg_pct": 111.0,
+   "cpu_peak_pct": 141.4,
+   "mem_avg_mb": 29.9,
+   "mem_peak_mb": 45.3
+  },
+  "postgres": {
+   "cpu_s": 1.63,
+   "cpu_avg_pct": 251.4,
+   "cpu_peak_pct": 292.7,
+   "mem_avg_mb": 0.0,
+   "mem_peak_mb": 0.0
+  },
+  "comment": "cmp-20261212-desktop-pool80-cpp-manual-protobuf-64-r3",
+  "stack": "cpp",
+  "protocol": "protobuf",
+  "nb": 64,
+  "mapper": "manual",
+  "exit": 0
+ }
+]
