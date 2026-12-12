@@ -26,20 +26,20 @@ public class Address {
 
   // Attributes +
   /** Address lines */
-  @Schema(description="Address lines",required=true,example="[1 rue des Nuages]")
+  @Schema(description="Address lines",requiredMode=Schema.RequiredMode.REQUIRED,example="[1 rue des Nuages]")
   private List<String> lines;
 
   /** Address ZIP code */
-  @Schema(description="ZIP code",required=true,example="33500")
+  @Schema(description="ZIP code",requiredMode=Schema.RequiredMode.REQUIRED,example="33500")
   @JsonProperty(value="zip_code")
   private String zipCode;
 
   /** City */
-  @Schema(description="City",required=true,example="Libourne")
+  @Schema(description="City",requiredMode=Schema.RequiredMode.REQUIRED,example="Libourne")
   private String city;
 
   /** Country */
-  @Schema(description="Country",required=true,example="France")
+  @Schema(description="Country",requiredMode=Schema.RequiredMode.REQUIRED,example="France")
   private String country;
 
   /** Customer's identifier: used for HATEOAS only */

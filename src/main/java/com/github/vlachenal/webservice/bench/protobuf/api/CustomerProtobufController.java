@@ -9,7 +9,7 @@ package com.github.vlachenal.webservice.bench.protobuf.api;
 import java.util.Date;
 import java.util.List;
 
-import javax.validation.constraints.Email;
+import jakarta.validation.constraints.Email;
 
 import org.springframework.format.annotation.DateTimeFormat;
 import org.springframework.http.HttpStatus;

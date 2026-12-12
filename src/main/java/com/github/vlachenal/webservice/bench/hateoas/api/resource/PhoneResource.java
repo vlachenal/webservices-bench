@@ -6,6 +6,8 @@
  */
 package com.github.vlachenal.webservice.bench.hateoas.api.resource;
 
+import java.util.List;
+
 import org.springframework.hateoas.EntityModel;
 import org.springframework.hateoas.Link;
 
@@ -36,7 +38,7 @@ public class PhoneResource extends EntityModel<Phone> {
    * @param links the links
    */
   public PhoneResource(final Phone content, final Link... links) {
-    super(content, links);
+    super(content, List.of(links));
   }
 
 }

@@ -7,6 +7,8 @@
 package com.github.vlachenal.webservice.bench.hateoas.api.resource;
 
 import org.springframework.hateoas.Link;
+import java.util.List;
+
 import org.springframework.hateoas.EntityModel;
 
 import com.github.vlachenal.webservice.bench.rest.api.model.Customer;
@@ -36,7 +38,7 @@ public class CustomerResource extends EntityModel<Customer> {
    * @param links the links
    */
   public CustomerResource(final Customer content, final Link... links) {
-    super(content, links);
+    super(content, List.of(links));
   }
 
 }

@@ -67,7 +67,7 @@ public class AddressResourceAssembler implements SimpleRepresentationModelAssemb
 
   @Override
   public void addLinks(final CollectionModel<EntityModel<Address>> resources) {
-    resources.forEach(this::addLinks);
+    // Item links are already added by toModel() which is called by toCollectionModel()
   }
   // Methods -
 

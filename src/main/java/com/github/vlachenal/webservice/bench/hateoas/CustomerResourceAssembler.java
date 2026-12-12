@@ -94,7 +94,7 @@ public class CustomerResourceAssembler implements SimpleRepresentationModelAssem
 
   @Override
   public void addLinks(final CollectionModel<EntityModel<Customer>> resources) {
-    resources.forEach(this::addLinks);
+    // Item links are already added by toModel() which is called by toCollectionModel()
   }
   // Methods -
 

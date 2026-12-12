@@ -9,8 +9,8 @@ package com.github.vlachenal.webservice.bench.rest.api.model;
 import java.util.Date;
 import java.util.List;
 
-import javax.validation.constraints.Email;
-import javax.validation.constraints.NotEmpty;
+import jakarta.validation.constraints.Email;
+import jakarta.validation.constraints.NotEmpty;
 
 import com.fasterxml.jackson.annotation.JsonFormat;
 import com.fasterxml.jackson.annotation.JsonInclude;
@@ -34,17 +34,17 @@ public class Customer {
   private String id;
 
   /** Customer first name */
-  @Schema(description="Customer's first name",required=true,example="Chuck")
+  @Schema(description="Customer's first name",requiredMode=Schema.RequiredMode.REQUIRED,example="Chuck")
   @JsonProperty(value="first_name")
   private String firstName;
 
   /* Customer last name */
-  @Schema(description="Customer's last name",required=true,example="Norris")
+  @Schema(description="Customer's last name",requiredMode=Schema.RequiredMode.REQUIRED,example="Norris")
   @JsonProperty(value="last_name")
   private String lastName;
 
   /** Customer brith date */
-  @Schema(description="Customer's birth date",required=true,example="1940-03-10")
+  @Schema(description="Customer's birth date",requiredMode=Schema.RequiredMode.REQUIRED,example="1940-03-10")
   @JsonFormat(shape = JsonFormat.Shape.STRING, pattern = "yyyy-MM-dd")
   @JsonProperty(value="birth_date")
   private Date birthDate;

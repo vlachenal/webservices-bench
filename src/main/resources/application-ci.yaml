@@ -1,7 +1,8 @@
 spring:
-  datasource:
-    platform: hsqldb
-    initialization-mode: always
+  sql:
+    init:
+      platform: hsqldb
+      mode: always
 
 db:
   engine: hsqldb

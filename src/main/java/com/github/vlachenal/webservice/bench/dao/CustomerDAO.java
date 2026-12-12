@@ -8,6 +8,8 @@ package com.github.vlachenal.webservice.bench.dao;
 
 import java.sql.Array;
 import java.sql.Connection;
+import java.sql.PreparedStatement;
+import java.sql.SQLException;
 import java.util.List;
 import java.util.UUID;
 
@@ -16,6 +18,7 @@ import javax.sql.DataSource;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.beans.factory.annotation.Value;
+import org.springframework.jdbc.core.BatchPreparedStatementSetter;
 import org.springframework.jdbc.core.JdbcTemplate;
 import org.springframework.stereotype.Repository;
 import org.springframework.transaction.annotation.Transactional;
@@ -24,6 +27,7 @@ import com.github.vlachenal.sql.Clauses;
 import com.github.vlachenal.sql.SQL;
 import com.github.vlachenal.sql.SQLQuery;
 import com.github.vlachenal.webservice.bench.dto.CustomerDTO;
+import com.github.vlachenal.webservice.bench.dto.PhoneDTO;
 import com.github.vlachenal.webservice.bench.dto.SearchRequestDTO;
 
 
@@ -177,7 +181,17 @@ public class CustomerDAO {
       jdbc.update(AddressDAO.REQ_ADD_ADDRESS, stmt -> addressDAO.setAddressValues(stmt, customerId, UUID.randomUUID(), customer.getAddress()));
     }
     if(customer.getPhones() != null && !customer.getPhones().isEmpty()) {
-      jdbc.batchUpdate(PhoneDAO.REQ_ADD_PHONE, customer.getPhones(), customer.getPhones().size(), (stmt, phone) -> phoneDAO.setPhoneValues(stmt, customerId, phone));
+      final List<PhoneDTO> phones = customer.getPhones();
+      jdbc.batchUpdate(PhoneDAO.REQ_ADD_PHONE, new BatchPreparedStatementSetter() {
+        @Override
+        public void setValues(final PreparedStatement stmt, final int i) throws SQLException {
+          phoneDAO.setPhoneValues(stmt, customerId, phones.get(i));
+        }
+        @Override
+        public int getBatchSize() {
+          return phones.size();
+        }
+      });
     }
     return customerId.toString();
   }

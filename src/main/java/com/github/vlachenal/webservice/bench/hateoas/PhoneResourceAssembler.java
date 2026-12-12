@@ -67,7 +67,7 @@ public class PhoneResourceAssembler implements SimpleRepresentationModelAssemble
 
   @Override
   public void addLinks(final CollectionModel<EntityModel<Phone>> resources) {
-    resources.forEach(this::addLinks);
+    // Item links are already added by toModel() which is called by toCollectionModel()
   }
   // Methods -
 

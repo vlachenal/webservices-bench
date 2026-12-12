@@ -29,7 +29,10 @@ public class HATEOASConfig {
    */
   @Bean
   public ForwardedHeaderFilter forwardedHeaderFilter() {
-    return new ForwardedHeaderFilter();
+    // Use X-Forwarded-* headers (including X-Forwarded-Prefix) as most reverse proxies do
+    final ForwardedHeaderFilter filter = new ForwardedHeaderFilter(false);
+    filter.setUseForwardedPrefix(true);
+    return filter;
   }
 
 }

@@ -6,6 +6,8 @@
  */
 package com.github.vlachenal.webservice.bench.hateoas.api.resource;
 
+import java.util.List;
+
 import org.springframework.hateoas.EntityModel;
 import org.springframework.hateoas.Link;
 
@@ -36,7 +38,7 @@ public class AddressResource extends EntityModel<Address> {
    * @param links the links
    */
   public AddressResource(final Address content, final Link... links) {
-    super(content, links);
+    super(content, List.of(links));
   }
 
 }

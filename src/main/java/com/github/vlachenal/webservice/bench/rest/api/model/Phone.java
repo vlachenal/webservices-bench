@@ -37,11 +37,11 @@ public class Phone {
   private String id;
 
   /** Phone type */
-  @Schema(description="Phone type (LANDLINE or MOBILE)",required=true,example="LANDLINE")
+  @Schema(description="Phone type (LANDLINE or MOBILE)",requiredMode=Schema.RequiredMode.REQUIRED,example="LANDLINE")
   private Type type;
 
   /** Phone number */
-  @Schema(description="Phone number",required=true,example="+33636656565")
+  @Schema(description="Phone number",requiredMode=Schema.RequiredMode.REQUIRED,example="+33636656565")
   private String number;
 
   /** Customer's identifier: used for HATEOAS only */

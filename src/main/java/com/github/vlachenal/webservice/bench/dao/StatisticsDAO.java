@@ -6,6 +6,8 @@
  */
 package com.github.vlachenal.webservice.bench.dao;
 
+import java.sql.PreparedStatement;
+import java.sql.SQLException;
 import java.util.List;
 import java.util.Optional;
 import java.util.UUID;
@@ -14,6 +16,7 @@ import javax.sql.DataSource;
 
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.beans.factory.annotation.Qualifier;
+import org.springframework.jdbc.core.BatchPreparedStatementSetter;
 import org.springframework.jdbc.core.JdbcTemplate;
 import org.springframework.stereotype.Repository;
 import org.springframework.transaction.annotation.Transactional;
@@ -101,16 +104,24 @@ public class StatisticsDAO {
    * @param calls the calls to register
    */
   public void registerCalls(final UUID uuid, final List<CallDTO> calls) {
-    jdbc.batchUpdate(INS_TEST_CALL, calls, 250, (ps, call) -> {
-      ps.setInt(1, call.getSeq());
-      ps.setObject(2, uuid);
-      ps.setString(3, call.getMethod());
-      ps.setLong(4, call.getClientStart());
-      ps.setLong(5, call.getServerStart());
-      ps.setLong(6, call.getServerEnd());
-      ps.setLong(7, call.getClientEnd());
-      ps.setBoolean(8, call.isOk());
-      ps.setString(9, call.getErrMsg());
+    jdbc.batchUpdate(INS_TEST_CALL, new BatchPreparedStatementSetter() {
+      @Override
+      public void setValues(final PreparedStatement ps, final int i) throws SQLException {
+        final CallDTO call = calls.get(i);
+        ps.setInt(1, call.getSeq());
+        ps.setObject(2, uuid);
+        ps.setString(3, call.getMethod());
+        ps.setLong(4, call.getClientStart());
+        ps.setLong(5, call.getServerStart());
+        ps.setLong(6, call.getServerEnd());
+        ps.setLong(7, call.getClientEnd());
+        ps.setBoolean(8, call.isOk());
+        ps.setString(9, call.getErrMsg());
+      }
+      @Override
+      public int getBatchSize() {
+        return calls.size();
+      }
     });
   }
   // Methods -
