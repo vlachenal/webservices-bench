@@ -1,28 +1,28 @@
-suite,stack,protocol,nb,window_s,throughput,server_cpu_s,server_cpu_ms_per_1k,server_cpu_pct,client_cpu_s,client_cpu_ms_per_1k,client_cpu_pct,postgres_cpu_s,postgres_cpu_ms_per_1k,postgres_cpu_pct,server_mem_peak_mb,client_mem_peak_mb,run_wall_s,client_cpu_total_s
-cpp-manual-protobuf-1,C++,protobuf,1,2.353,1276,0.83,276,33,0.59,196,24,0.82,273,33,34.9,22.9,2.67,0.59
-cpp-manual-protobuf-4,C++,protobuf,4,0.701,4282,0.99,330,120,0.67,223,81,0.9,300,109,35.2,24.0,1.02,0.67
-cpp-manual-protobuf-8,C++,protobuf,8,0.442,6790,1.32,440,212,0.74,246,119,1.08,360,173,35.6,25.6,0.75,0.74
-cpp-manual-rest-1,C++,rest,1,2.263,1327,0.81,270,33,0.68,226,27,0.84,280,34,34.2,22.9,2.51,0.68
-cpp-manual-rest-4,C++,rest,4,0.672,4472,0.85,283,103,0.8,266,97,0.85,283,103,34.0,24.1,0.93,0.8
-cpp-manual-rest-8,C++,rest,8,0.404,7435,1.07,356,171,0.85,283,136,1.08,360,173,34.0,27.9,0.66,0.85
-cpp-manual-thrift-1,C++,thrift,1,2.5,1201,1.0,333,37,0.58,193,22,0.88,293,33,34.9,22.9,2.77,0.58
-cpp-manual-thrift-4,C++,thrift,4,0.737,4075,1.12,373,135,0.67,223,81,0.85,283,103,35.4,25.0,1.02,0.67
-cpp-manual-thrift-8,C++,thrift,8,0.493,6092,1.53,509,245,0.87,290,139,1.1,366,176,34.7,28.3,0.78,0.87
-java-manual-protobuf-1,Java (manual),protobuf,1,2.641,1137,1.56,519,54,3.26,1086,112,0.84,280,29,1184.9,436.7,5.35,8.03
-java-manual-protobuf-4,Java (manual),protobuf,4,0.979,3066,1.61,536,154,4.13,1375,394,0.92,306,88,1185.1,424.5,3.65,8.99
-java-manual-protobuf-8,Java (manual),protobuf,8,0.764,3929,1.45,483,136,4.58,1525,430,1.15,383,108,1185.2,439.8,3.49,9.33
-java-manual-rest-1,Java (manual),rest,1,3.195,940,3.47,1156,104,3.61,1202,109,0.78,260,23,1163.5,266.9,5.88,8.24
-java-manual-rest-4,Java (manual),rest,4,1.174,2559,3.54,1179,241,5.01,1668,342,1.08,360,74,1167.9,269.1,3.89,9.84
-java-manual-rest-8,Java (manual),rest,8,0.952,3153,3.05,1016,288,5.47,1822,517,1.11,370,105,1183.6,266.9,3.68,10.21
-java-manual-thrift-1,Java (manual),thrift,1,2.359,1273,1.81,603,73,2.02,673,81,0.67,223,27,1186.0,263.1,5.1,6.71
-java-manual-thrift-4,Java (manual),thrift,4,0.834,3599,1.76,586,168,2.48,826,237,0.92,306,88,1188.0,423.6,3.57,7.29
-java-manual-thrift-8,Java (manual),thrift,8,0.659,4554,1.5,500,177,3.16,1052,373,0.96,320,113,1189.4,426.7,3.49,7.85
-java-mapstruct-protobuf-1,Java (MapStruct),protobuf,1,2.54,1182,1.08,360,40,3.31,1102,123,0.75,250,28,1159.0,439.2,5.25,8.1
-java-mapstruct-protobuf-4,Java (MapStruct),protobuf,4,0.991,3030,1.87,623,149,4.12,1372,328,1.05,350,84,1159.2,434.4,3.68,8.86
-java-mapstruct-protobuf-8,Java (MapStruct),protobuf,8,0.712,4216,1.44,480,170,4.28,1425,506,1.01,336,119,1159.3,434.9,3.39,8.98
-java-mapstruct-rest-1,Java (MapStruct),rest,1,2.775,1082,1.09,363,37,3.16,1052,109,0.77,256,26,1187.5,279.9,5.44,7.99
-java-mapstruct-rest-4,Java (MapStruct),rest,4,0.979,3069,1.85,616,176,4.18,1392,398,0.86,286,82,1189.6,264.8,3.67,9.08
-java-mapstruct-rest-8,Java (MapStruct),rest,8,0.779,3855,1.6,533,151,5.12,1705,484,1.13,376,107,1189.7,364.4,3.48,10.02
-java-mapstruct-thrift-1,Java (MapStruct),thrift,1,2.331,1288,1.07,356,43,1.9,633,76,0.71,236,29,1189.8,277.8,5.04,6.65
-java-mapstruct-thrift-4,Java (MapStruct),thrift,4,0.831,3614,1.62,539,155,2.88,959,275,0.9,300,86,1157.7,427.7,3.57,7.71
-java-mapstruct-thrift-8,Java (MapStruct),thrift,8,0.644,4664,1.56,519,185,3.27,1089,388,1.03,343,122,1158.9,431.4,3.36,8.21
+suite,stack,protocol,nb,window_s,throughput,throughput_min,throughput_max,server_cpu_s,server_cpu_ms_per_1k,server_cpu_pct,client_cpu_s,client_cpu_ms_per_1k,client_cpu_pct,postgres_cpu_s,postgres_cpu_ms_per_1k,postgres_cpu_pct,server_mem_peak_mb,client_mem_peak_mb,run_wall_s,client_cpu_total_s,runs
+cpp-manual-protobuf-1,C++,protobuf,1,2.462,1220,1177,1251,0.85,282,34,0.57,190,23,0.87,289,34,35.0,23.4,2.8,0.58,3
+cpp-manual-protobuf-4,C++,protobuf,4,0.742,4049,3991,4150,1.05,349,143,0.67,223,89,0.91,304,123,35.8,24.3,1.1,0.68,3
+cpp-manual-protobuf-8,C++,protobuf,8,0.468,6417,6218,6496,1.34,447,290,0.76,254,163,1.07,355,222,35.9,26.0,0.8,0.78,3
+cpp-manual-rest-1,C++,rest,1,2.417,1242,1179,1294,0.8,266,33,0.66,220,27,0.8,266,33,35.6,23.0,2.77,0.67,3
+cpp-manual-rest-4,C++,rest,4,0.677,4439,4344,4575,0.87,288,128,0.67,223,102,0.85,282,123,35.4,25.0,1.03,0.68,3
+cpp-manual-rest-8,C++,rest,8,0.43,6985,6697,7098,1.1,367,256,0.78,258,176,1.05,350,248,35.4,29.0,0.76,0.8,3
+cpp-manual-thrift-1,C++,thrift,1,2.523,1190,1132,1221,0.86,287,34,0.61,203,24,0.84,280,33,35.3,23.2,2.86,0.62,3
+cpp-manual-thrift-4,C++,thrift,4,0.771,3893,3812,4145,1.0,333,134,0.73,243,95,0.91,305,119,35.8,25.2,1.15,0.74,3
+cpp-manual-thrift-8,C++,thrift,8,0.482,6233,5998,6236,1.27,424,264,0.92,307,191,1.1,367,229,35.0,27.8,0.85,0.94,3
+java-manual-protobuf-1,Java (manual),protobuf,1,2.625,1144,1111,1150,1.0,334,38,3.06,1020,115,0.72,239,27,735.4,421.7,5.34,8.04,3
+java-manual-protobuf-4,Java (manual),protobuf,4,0.95,3160,3123,3162,1.29,431,136,3.98,1326,414,0.88,292,91,735.4,443.8,3.72,9.2,3
+java-manual-protobuf-8,Java (manual),protobuf,8,0.767,3913,3878,3922,1.37,457,179,4.17,1388,538,1.01,337,132,735.4,422.4,3.52,9.35,3
+java-manual-rest-1,Java (manual),rest,1,2.85,1054,987,1056,1.0,332,35,3.54,1180,121,0.72,240,25,741.4,278.7,5.59,8.64,3
+java-manual-rest-4,Java (manual),rest,4,1.02,2945,2693,2955,1.34,446,131,4.52,1504,444,0.88,294,85,741.3,278.0,3.74,9.61,3
+java-manual-rest-8,Java (manual),rest,8,0.825,3640,3534,3816,1.42,473,177,4.64,1545,576,1.07,357,130,741.4,396.7,3.55,9.87,3
+java-manual-thrift-1,Java (manual),thrift,1,2.376,1264,1246,1284,1.03,343,44,1.73,576,73,0.69,230,29,739.4,265.9,5.15,6.9,3
+java-manual-thrift-4,Java (manual),thrift,4,0.828,3628,3609,3711,1.28,426,158,2.33,775,284,0.79,265,95,739.3,430.8,3.61,7.67,3
+java-manual-thrift-8,Java (manual),thrift,8,0.656,4581,4478,4638,1.43,477,219,2.72,904,414,0.95,318,142,739.4,421.0,3.42,8.0,3
+java-mapstruct-protobuf-1,Java (MapStruct),protobuf,1,2.619,1147,1143,1165,0.89,295,34,3.0,1000,116,0.71,237,28,752.2,433.5,5.38,8.16,3
+java-mapstruct-protobuf-4,Java (MapStruct),protobuf,4,0.951,3157,3148,3205,1.23,410,129,3.93,1310,413,0.88,293,92,752.2,427.6,3.71,9.13,3
+java-mapstruct-protobuf-8,Java (MapStruct),protobuf,8,0.763,3934,3849,3963,1.35,451,177,4.21,1404,552,0.98,327,129,748.2,430.9,3.52,9.3,3
+java-mapstruct-rest-1,Java (MapStruct),rest,1,2.838,1058,1013,1059,1.01,336,36,3.22,1073,114,0.73,242,25,763.5,268.9,5.56,8.25,3
+java-mapstruct-rest-4,Java (MapStruct),rest,4,0.981,3062,3051,3080,1.27,424,131,4.13,1374,421,0.85,282,86,763.4,272.3,3.7,9.25,3
+java-mapstruct-rest-8,Java (MapStruct),rest,8,0.798,3762,3710,3788,1.42,472,178,4.75,1582,595,1.06,354,131,759.5,357.7,3.55,9.98,3
+java-mapstruct-thrift-1,Java (MapStruct),thrift,1,2.357,1274,1270,1293,1.02,340,44,1.73,575,73,0.68,226,29,759.5,263.8,5.12,6.94,3
+java-mapstruct-thrift-4,Java (MapStruct),thrift,4,0.821,3656,3639,3672,1.27,423,155,2.41,804,293,0.8,268,98,759.4,426.4,3.61,7.56,3
+java-mapstruct-thrift-8,Java (MapStruct),thrift,8,0.65,4622,4612,4683,1.44,480,221,2.74,913,421,0.94,315,145,752.1,436.1,3.47,8.32,3
