@@ -1,6 +1,6 @@
 # Java vs C++ on PostgreSQL: desktop
 
-This campaign runs the [Java vs C++ comparison](results-java-vs-cpp.md) again, with the same protocol and the same code, on a desktop machine (AMD Ryzen 7 7800X3D, 8 cores) instead of a laptop (AMD Ryzen 5 5600H, 6 cores). Both results are kept: the laptop report remains the reference for the analysis of the C++ stack, this one shows how the comparison moves with a faster machine.
+This campaign runs the [Java vs C++ comparison](results-java-vs-cpp.md) again, with the same protocol and the same code, on a desktop machine (AMD Ryzen 7 7800X3D, 8 cores) instead of a laptop (AMD Ryzen 5 5600H, 6 cores). Both results are kept: the laptop report remains the reference for the analysis of the C++ stack, this one shows how the comparison moves with a faster machine. The same desktop up to 64 simultaneous calls is in [results-java-vs-cpp-desktop-scale.md](results-java-vs-cpp-desktop-scale.md).
 
 | | Server | Client |
 |---|---|---|

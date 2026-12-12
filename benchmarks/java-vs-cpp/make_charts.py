@@ -2,7 +2,8 @@
 """Draw charts/*.svg from data/*.csv (no dependency: plain SVG).
 
 Usage: python3 make_charts.py
-WSBENCH_REPORT=<name> draws charts-<name>/*.svg from data-<name>/*.csv (results of another machine)."""
+WSBENCH_REPORT=<name> draws charts-<name>/*.svg from data-<name>/*.csv (results of another machine).
+WSBENCH_CHART_NB=<n,...> numbers of simultaneous calls with call duration and CPU charts (1,8 by default)."""
 import csv, os
 from xml.sax.saxutils import escape
 
@@ -10,6 +11,7 @@ DIR = os.path.dirname(os.path.abspath(__file__))
 REPORT = os.environ.get('WSBENCH_REPORT', '')
 DATA = f'{DIR}/data' + ('-' + REPORT if REPORT else '')
 CHARTS = f'{DIR}/charts' + ('-' + REPORT if REPORT else '')
+CHART_NB = [int(n) for n in os.environ.get('WSBENCH_CHART_NB', '1,8').split(',')]
 STACKS = ['C++', 'Java (manual)', 'Java (MapStruct)']
 STACK_COLORS = {'C++': '#2563eb', 'Java (manual)': '#ea580c', 'Java (MapStruct)': '#0d9488'}
 ROLE_COLORS = ['#7c3aed', '#ca8a04', '#64748b']  # server, client, PostgreSQL
@@ -99,7 +101,11 @@ def throughput(suites):
         left, right, y0, y1 = ox + 52, ox + pw - 60, top + ph - 26, top + 26
         svg.text(ox + 52, top + 12, label, 13, TEXT, weight='bold')
         y = lambda v: y0 - (y0 - y1) * v / vmax
-        xs = {1: left + 10, 4: (left + right) / 2, 8: right}
+        levels = sorted({int(r['nb']) for r in suites})
+        if levels == [1, 4, 8]:
+            xs = {1: left + 10, 4: (left + right) / 2, 8: right}
+        else:  # evenly spaced levels
+            xs = {nb: left + 10 + (right - left - 10) * i / (len(levels) - 1) for i, nb in enumerate(levels)}
         for t in tv:
             svg.line(left, y(t), right + 10, y(t))
             svg.text(left - 6, y(t) + 4, fmt(t), 11, MUTED, 'end')
@@ -227,11 +233,10 @@ if __name__ == '__main__':
     os.makedirs(CHARTS, exist_ok=True)
     suites, lat, idle = load('suites'), load('latencies'), load('idle')
     throughput(suites)
-    latency(lat, 1)
-    latency(lat, 8)
-    stacked(suites, 8, [('server_cpu_ms_per_1k', 'Server'), ('client_cpu_ms_per_1k', 'Client'), ('postgres_cpu_ms_per_1k', 'PostgreSQL')],
-            'ms', 'CPU time (ms) per 1000 calls, 8 simultaneous calls', 'cpu-8.svg')
-    stacked(suites, 1, [('server_cpu_ms_per_1k', 'Server'), ('client_cpu_ms_per_1k', 'Client'), ('postgres_cpu_ms_per_1k', 'PostgreSQL')],
-            'ms', 'CPU time (ms) per 1000 calls, 1 call at a time', 'cpu-1.svg')
+    for nb in CHART_NB:
+        latency(lat, nb)
+    for nb in sorted(CHART_NB, reverse=True):
+        stacked(suites, nb, [('server_cpu_ms_per_1k', 'Server'), ('client_cpu_ms_per_1k', 'Client'), ('postgres_cpu_ms_per_1k', 'PostgreSQL')],
+                'ms', f'CPU time (ms) per 1000 calls, {"1 call at a time" if nb == 1 else f"{nb} simultaneous calls"}', f'cpu-{nb}.svg')
     memory(suites, idle)
     print('Charts written in', CHARTS)

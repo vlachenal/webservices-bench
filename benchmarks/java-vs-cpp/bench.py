@@ -47,7 +47,8 @@ CPU = os.environ.get('WSBENCH_CPU', _cpu())
 MEM = os.environ.get('WSBENCH_MEMORY', _memory())
 
 PROTOCOLS = ['rest', 'thrift', 'protobuf']
-NB_CALLS = [1, 4, 8]
+# Numbers of simultaneous calls (comma separated)
+NB_CALLS = [int(n) for n in os.environ.get('WSBENCH_NB_CALLS', '1,4,8').split(',')]
 
 
 def log(*args):
