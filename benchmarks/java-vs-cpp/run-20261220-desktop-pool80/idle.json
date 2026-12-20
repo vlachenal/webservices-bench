@@ -1,0 +1,16 @@
+{
+ "java": {
+  "cpu_s": 0.11,
+  "cpu_avg_pct": 3.7,
+  "cpu_peak_pct": 6.2,
+  "mem_avg_mb": 510.1,
+  "mem_peak_mb": 510.4
+ },
+ "cpp": {
+  "cpu_s": 0.0,
+  "cpu_avg_pct": 0.0,
+  "cpu_peak_pct": 0.0,
+  "mem_avg_mb": 17.8,
+  "mem_peak_mb": 17.8
+ }
+}
