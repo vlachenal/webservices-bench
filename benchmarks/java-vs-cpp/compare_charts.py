@@ -2,7 +2,8 @@
 """Draw charts comparing the C++ results of two report data folders (plain SVG, helpers of make_charts.py).
 
 Usage: python3 compare_charts.py <before report> <after report> <charts name> [<before label> <after label>]
-Reads data-<report>/suites.csv and writes charts-<charts name>/throughput.svg and server-cpu.svg."""
+Reads data-<report>/suites.csv (data/suites.csv for an empty report name: laptop campaign) and writes
+charts-<charts name>/throughput.svg and server-cpu.svg."""
 import csv, os, sys
 
 import make_charts as mc
@@ -14,7 +15,7 @@ CHARTS = f'{mc.DIR}/charts-{NAME}'
 
 
 def load(report):
-    rows = list(csv.DictReader(open(f'{mc.DIR}/data-{report}/suites.csv')))
+    rows = list(csv.DictReader(open(f'{mc.DIR}/data' + (f'-{report}' if report else '') + '/suites.csv')))
     res = []
     for r in rows:
         if r['stack'] != 'C++':

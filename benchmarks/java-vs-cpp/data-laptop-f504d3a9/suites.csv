@@ -1,0 +1,10 @@
+suite,stack,protocol,nb,window_s,throughput,throughput_min,throughput_max,server_cpu_s,server_cpu_ms_per_1k,server_cpu_pct,client_cpu_s,client_cpu_ms_per_1k,client_cpu_pct,postgres_cpu_s,postgres_cpu_ms_per_1k,postgres_cpu_pct,server_mem_peak_mb,client_mem_peak_mb,run_wall_s,client_cpu_total_s,runs
+cpp-manual-protobuf-1,C++,protobuf,1,2.184,1375,1342,1379,0.75,250,34,0.57,190,26,0.66,220,30,34.7,23.6,2.4,0.58,3
+cpp-manual-protobuf-4,C++,protobuf,4,0.654,4593,4560,4689,0.92,305,140,0.6,199,93,0.7,233,108,34.7,24.6,0.86,0.61,3
+cpp-manual-protobuf-8,C++,protobuf,8,0.406,7396,7342,7574,1.2,398,295,0.74,247,181,0.83,276,206,35.2,26.4,0.62,0.76,3
+cpp-manual-rest-1,C++,rest,1,2.163,1388,1378,1400,0.69,230,32,0.65,216,30,0.66,220,31,34.3,23.5,2.38,0.66,3
+cpp-manual-rest-4,C++,rest,4,0.61,4926,4617,5114,0.76,252,126,0.63,209,103,0.69,231,114,34.1,25.6,0.82,0.64,3
+cpp-manual-rest-8,C++,rest,8,0.379,7925,7706,8103,0.98,327,259,0.72,241,191,0.81,269,217,33.9,29.6,0.6,0.74,3
+cpp-manual-thrift-1,C++,thrift,1,2.286,1314,1306,1317,0.79,263,34,0.6,200,26,0.68,226,30,34.1,23.4,2.49,0.61,3
+cpp-manual-thrift-4,C++,thrift,4,0.674,4455,4359,4480,0.9,298,133,0.72,241,107,0.69,228,102,34.6,25.4,0.9,0.74,3
+cpp-manual-thrift-8,C++,thrift,8,0.427,7035,7003,7183,1.16,386,271,0.9,300,211,0.86,286,203,34.6,28.1,0.64,0.92,3
