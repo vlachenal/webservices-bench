@@ -1,0 +1,246 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="294" viewBox="0 0 960 294" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" role="img">
+<title>Throughput (calls/s) by number of simultaneous calls</title>
+<rect width="960" height="294" fill="#ffffff"/>
+<text x="0.0" y="18.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">Throughput (calls per second) by number of simultaneous calls: median, bars from slowest to fastest run</text>
+<rect x="0.0" y="33.0" width="10.0" height="10.0" fill="#2563eb" fill-opacity="1"></rect>
+<text x="15.0" y="42.0" font-size="12" fill="#6b7280" text-anchor="start" font-weight="normal">C++</text>
+<rect x="53.2" y="33.0" width="10.0" height="10.0" fill="#ea580c" fill-opacity="1"></rect>
+<text x="68.2" y="42.0" font-size="12" fill="#6b7280" text-anchor="start" font-weight="normal">Java (manual)</text>
+<rect x="173.5" y="33.0" width="10.0" height="10.0" fill="#0d9488" fill-opacity="1"></rect>
+<text x="188.5" y="42.0" font-size="12" fill="#6b7280" text-anchor="start" font-weight="normal">Java (MapStruct)</text>
+<text x="52.0" y="66.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">REST (JSON)</text>
+<line x1="52.0" y1="258.0" x2="270.0" y2="258.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="46.0" y="262.0" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal">0</text>
+<line x1="52.0" y1="198.7" x2="270.0" y2="198.7" stroke="#e5e7eb" stroke-width="1"/>
+<text x="46.0" y="202.7" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal">10 000</text>
+<line x1="52.0" y1="139.3" x2="270.0" y2="139.3" stroke="#e5e7eb" stroke-width="1"/>
+<text x="46.0" y="143.3" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal">20 000</text>
+<line x1="52.0" y1="80.0" x2="270.0" y2="80.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="46.0" y="84.0" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal">30 000</text>
+<text x="62.0" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">1</text>
+<text x="86.8" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">4</text>
+<text x="111.5" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">8</text>
+<text x="136.2" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">12</text>
+<text x="161.0" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">16</text>
+<text x="185.8" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">24</text>
+<text x="210.5" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">32</text>
+<text x="235.2" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">48</text>
+<text x="260.0" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">64</text>
+<polyline points="62.0,245.7 86.8,217.8 111.5,189.1 136.2,168.1 161.0,156.0 185.8,142.5 210.5,143.4 235.2,140.9 260.0,137.7" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round"/>
+<line x1="57.0" y1="246.0" x2="57.0" y2="245.3" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="62.0" cy="245.7" r="3.5" fill="#2563eb"><title>C++, 1 calls: 2 075 calls/s (runs: 2 015 to 2 135)</title></circle>
+<line x1="81.8" y1="218.8" x2="81.8" y2="217.7" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="86.8" cy="217.8" r="3.5" fill="#2563eb"><title>C++, 4 calls: 6 768 calls/s (runs: 6 608 to 6 798)</title></circle>
+<line x1="106.5" y1="189.9" x2="106.5" y2="188.7" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="111.5" cy="189.1" r="3.5" fill="#2563eb"><title>C++, 8 calls: 11 616 calls/s (runs: 11 473 to 11 686)</title></circle>
+<line x1="131.2" y1="169.1" x2="131.2" y2="164.5" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="136.2" cy="168.1" r="3.5" fill="#2563eb"><title>C++, 12 calls: 15 160 calls/s (runs: 14 981 to 15 757)</title></circle>
+<line x1="156.0" y1="156.9" x2="156.0" y2="153.3" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="161.0" cy="156.0" r="3.5" fill="#2563eb"><title>C++, 16 calls: 17 183 calls/s (runs: 17 040 to 17 649)</title></circle>
+<line x1="180.8" y1="143.2" x2="180.8" y2="140.6" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="185.8" cy="142.5" r="3.5" fill="#2563eb"><title>C++, 24 calls: 19 472 calls/s (runs: 19 345 to 19 792)</title></circle>
+<line x1="205.5" y1="151.6" x2="205.5" y2="141.5" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="210.5" cy="143.4" r="3.5" fill="#2563eb"><title>C++, 32 calls: 19 310 calls/s (runs: 17 939 to 19 633)</title></circle>
+<line x1="230.2" y1="141.7" x2="230.2" y2="134.2" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="235.2" cy="140.9" r="3.5" fill="#2563eb"><title>C++, 48 calls: 19 735 calls/s (runs: 19 604 to 20 866)</title></circle>
+<line x1="255.0" y1="139.0" x2="255.0" y2="132.0" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="260.0" cy="137.7" r="3.5" fill="#2563eb"><title>C++, 64 calls: 20 277 calls/s (runs: 20 060 to 21 229)</title></circle>
+<polyline points="62.0,249.9 86.8,233.0 111.5,222.0 136.2,219.2 161.0,216.7 185.8,216.7 210.5,217.7 235.2,219.1 260.0,217.0" fill="none" stroke="#ea580c" stroke-width="2" stroke-linejoin="round"/>
+<line x1="62.0" y1="249.9" x2="62.0" y2="249.8" stroke="#ea580c" stroke-width="1.5"/>
+<circle cx="62.0" cy="249.9" r="3.5" fill="#ea580c"><title>Java (manual), 1 calls: 1 372 calls/s (runs: 1 370 to 1 386)</title></circle>
+<line x1="86.8" y1="233.3" x2="86.8" y2="232.5" stroke="#ea580c" stroke-width="1.5"/>
+<circle cx="86.8" cy="233.0" r="3.5" fill="#ea580c"><title>Java (manual), 4 calls: 4 219 calls/s (runs: 4 171 to 4 304)</title></circle>
+<line x1="111.5" y1="222.7" x2="111.5" y2="221.3" stroke="#ea580c" stroke-width="1.5"/>
+<circle cx="111.5" cy="222.0" r="3.5" fill="#ea580c"><title>Java (manual), 8 calls: 6 071 calls/s (runs: 5 942 to 6 182)</title></circle>
+<line x1="136.2" y1="219.6" x2="136.2" y2="216.4" stroke="#ea580c" stroke-width="1.5"/>
+<circle cx="136.2" cy="219.2" r="3.5" fill="#ea580c"><title>Java (manual), 12 calls: 6 537 calls/s (runs: 6 476 to 7 011)</title></circle>
+<line x1="161.0" y1="218.3" x2="161.0" y2="216.0" stroke="#ea580c" stroke-width="1.5"/>
+<circle cx="161.0" cy="216.7" r="3.5" fill="#ea580c"><title>Java (manual), 16 calls: 6 960 calls/s (runs: 6 687 to 7 085)</title></circle>
+<line x1="185.8" y1="217.9" x2="185.8" y2="214.8" stroke="#ea580c" stroke-width="1.5"/>
+<circle cx="185.8" cy="216.7" r="3.5" fill="#ea580c"><title>Java (manual), 24 calls: 6 963 calls/s (runs: 6 756 to 7 279)</title></circle>
+<line x1="210.5" y1="218.9" x2="210.5" y2="216.6" stroke="#ea580c" stroke-width="1.5"/>
+<circle cx="210.5" cy="217.7" r="3.5" fill="#ea580c"><title>Java (manual), 32 calls: 6 790 calls/s (runs: 6 591 to 6 973)</title></circle>
+<line x1="235.2" y1="219.5" x2="235.2" y2="215.7" stroke="#ea580c" stroke-width="1.5"/>
+<circle cx="235.2" cy="219.1" r="3.5" fill="#ea580c"><title>Java (manual), 48 calls: 6 559 calls/s (runs: 6 482 to 7 132)</title></circle>
+<line x1="260.0" y1="218.7" x2="260.0" y2="214.9" stroke="#ea580c" stroke-width="1.5"/>
+<circle cx="260.0" cy="217.0" r="3.5" fill="#ea580c"><title>Java (manual), 64 calls: 6 907 calls/s (runs: 6 625 to 7 257)</title></circle>
+<polyline points="62.0,250.0 86.8,232.8 111.5,222.7 136.2,219.4 161.0,217.6 185.8,216.6 210.5,216.3 235.2,217.8 260.0,218.2" fill="none" stroke="#0d9488" stroke-width="2" stroke-linejoin="round"/>
+<line x1="67.0" y1="250.0" x2="67.0" y2="249.9" stroke="#0d9488" stroke-width="1.5"/>
+<circle cx="62.0" cy="250.0" r="3.5" fill="#0d9488"><title>Java (MapStruct), 1 calls: 1 355 calls/s (runs: 1 352 to 1 363)</title></circle>
+<line x1="91.8" y1="233.3" x2="91.8" y2="232.8" stroke="#0d9488" stroke-width="1.5"/>
+<circle cx="86.8" cy="232.8" r="3.5" fill="#0d9488"><title>Java (MapStruct), 4 calls: 4 241 calls/s (runs: 4 156 to 4 247)</title></circle>
+<line x1="116.5" y1="223.1" x2="116.5" y2="222.6" stroke="#0d9488" stroke-width="1.5"/>
+<circle cx="111.5" cy="222.7" r="3.5" fill="#0d9488"><title>Java (MapStruct), 8 calls: 5 947 calls/s (runs: 5 875 to 5 958)</title></circle>
+<line x1="141.2" y1="219.7" x2="141.2" y2="219.1" stroke="#0d9488" stroke-width="1.5"/>
+<circle cx="136.2" cy="219.4" r="3.5" fill="#0d9488"><title>Java (MapStruct), 12 calls: 6 502 calls/s (runs: 6 459 to 6 556)</title></circle>
+<line x1="166.0" y1="217.7" x2="166.0" y2="217.2" stroke="#0d9488" stroke-width="1.5"/>
+<circle cx="161.0" cy="217.6" r="3.5" fill="#0d9488"><title>Java (MapStruct), 16 calls: 6 814 calls/s (runs: 6 792 to 6 880)</title></circle>
+<line x1="190.8" y1="217.5" x2="190.8" y2="214.6" stroke="#0d9488" stroke-width="1.5"/>
+<circle cx="185.8" cy="216.6" r="3.5" fill="#0d9488"><title>Java (MapStruct), 24 calls: 6 984 calls/s (runs: 6 822 to 7 309)</title></circle>
+<line x1="215.5" y1="217.4" x2="215.5" y2="215.6" stroke="#0d9488" stroke-width="1.5"/>
+<circle cx="210.5" cy="216.3" r="3.5" fill="#0d9488"><title>Java (MapStruct), 32 calls: 7 021 calls/s (runs: 6 846 to 7 145)</title></circle>
+<line x1="240.2" y1="217.9" x2="240.2" y2="215.9" stroke="#0d9488" stroke-width="1.5"/>
+<circle cx="235.2" cy="217.8" r="3.5" fill="#0d9488"><title>Java (MapStruct), 48 calls: 6 783 calls/s (runs: 6 761 to 7 089)</title></circle>
+<line x1="265.0" y1="218.8" x2="265.0" y2="217.6" stroke="#0d9488" stroke-width="1.5"/>
+<circle cx="260.0" cy="218.2" r="3.5" fill="#0d9488"><title>Java (MapStruct), 64 calls: 6 715 calls/s (runs: 6 599 to 6 805)</title></circle>
+<text x="268.0" y="141.7" font-size="11" fill="#2563eb" text-anchor="start" font-weight="normal">20 277</text>
+<text x="268.0" y="221.0" font-size="11" fill="#ea580c" text-anchor="start" font-weight="normal">6 907</text>
+<text x="268.0" y="234.0" font-size="11" fill="#0d9488" text-anchor="start" font-weight="normal">6 715</text>
+<text x="372.0" y="66.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">Thrift (HTTP, compact)</text>
+<line x1="372.0" y1="258.0" x2="590.0" y2="258.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="366.0" y="262.0" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal">0</text>
+<line x1="372.0" y1="198.7" x2="590.0" y2="198.7" stroke="#e5e7eb" stroke-width="1"/>
+<text x="366.0" y="202.7" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal">10 000</text>
+<line x1="372.0" y1="139.3" x2="590.0" y2="139.3" stroke="#e5e7eb" stroke-width="1"/>
+<text x="366.0" y="143.3" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal">20 000</text>
+<line x1="372.0" y1="80.0" x2="590.0" y2="80.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="366.0" y="84.0" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal">30 000</text>
+<text x="382.0" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">1</text>
+<text x="406.8" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">4</text>
+<text x="431.5" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">8</text>
+<text x="456.2" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">12</text>
+<text x="481.0" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">16</text>
+<text x="505.8" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">24</text>
+<text x="530.5" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">32</text>
+<text x="555.2" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">48</text>
+<text x="580.0" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">64</text>
+<polyline points="382.0,247.2 406.8,221.9 431.5,195.6 456.2,178.5 481.0,168.1 505.8,156.6 530.5,153.5 555.2,150.5 580.0,150.6" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round"/>
+<line x1="377.0" y1="247.4" x2="377.0" y2="247.2" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="382.0" cy="247.2" r="3.5" fill="#2563eb"><title>C++, 1 calls: 1 823 calls/s (runs: 1 782 to 1 827)</title></circle>
+<line x1="401.8" y1="223.2" x2="401.8" y2="221.1" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="406.8" cy="221.9" r="3.5" fill="#2563eb"><title>C++, 4 calls: 6 076 calls/s (runs: 5 861 to 6 220)</title></circle>
+<line x1="426.5" y1="197.3" x2="426.5" y2="194.3" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="431.5" cy="195.6" r="3.5" fill="#2563eb"><title>C++, 8 calls: 10 520 calls/s (runs: 10 223 to 10 732)</title></circle>
+<line x1="451.2" y1="181.3" x2="451.2" y2="178.1" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="456.2" cy="178.5" r="3.5" fill="#2563eb"><title>C++, 12 calls: 13 396 calls/s (runs: 12 926 to 13 463)</title></circle>
+<line x1="476.0" y1="168.4" x2="476.0" y2="166.3" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="481.0" cy="168.1" r="3.5" fill="#2563eb"><title>C++, 16 calls: 15 153 calls/s (runs: 15 103 to 15 459)</title></circle>
+<line x1="500.8" y1="158.0" x2="500.8" y2="156.3" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="505.8" cy="156.6" r="3.5" fill="#2563eb"><title>C++, 24 calls: 17 088 calls/s (runs: 16 848 to 17 136)</title></circle>
+<line x1="525.5" y1="157.3" x2="525.5" y2="151.9" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="530.5" cy="153.5" r="3.5" fill="#2563eb"><title>C++, 32 calls: 17 619 calls/s (runs: 16 971 to 17 884)</title></circle>
+<line x1="550.2" y1="153.1" x2="550.2" y2="148.0" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="555.2" cy="150.5" r="3.5" fill="#2563eb"><title>C++, 48 calls: 18 113 calls/s (runs: 17 686 to 18 539)</title></circle>
+<line x1="575.0" y1="151.7" x2="575.0" y2="149.2" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="580.0" cy="150.6" r="3.5" fill="#2563eb"><title>C++, 64 calls: 18 099 calls/s (runs: 17 918 to 18 333)</title></circle>
+<polyline points="382.0,248.8 406.8,230.1 431.5,215.1 456.2,210.5 481.0,206.6 505.8,203.8 530.5,203.0 555.2,204.0 580.0,203.9" fill="none" stroke="#ea580c" stroke-width="2" stroke-linejoin="round"/>
+<line x1="382.0" y1="248.9" x2="382.0" y2="248.6" stroke="#ea580c" stroke-width="1.5"/>
+<circle cx="382.0" cy="248.8" r="3.5" fill="#ea580c"><title>Java (manual), 1 calls: 1 551 calls/s (runs: 1 537 to 1 579)</title></circle>
+<line x1="406.8" y1="230.5" x2="406.8" y2="229.4" stroke="#ea580c" stroke-width="1.5"/>
+<circle cx="406.8" cy="230.1" r="3.5" fill="#ea580c"><title>Java (manual), 4 calls: 4 694 calls/s (runs: 4 630 to 4 819)</title></circle>
+<line x1="431.5" y1="216.6" x2="431.5" y2="214.9" stroke="#ea580c" stroke-width="1.5"/>
+<circle cx="431.5" cy="215.1" r="3.5" fill="#ea580c"><title>Java (manual), 8 calls: 7 236 calls/s (runs: 6 974 to 7 269)</title></circle>
+<line x1="456.2" y1="210.8" x2="456.2" y2="209.7" stroke="#ea580c" stroke-width="1.5"/>
+<circle cx="456.2" cy="210.5" r="3.5" fill="#ea580c"><title>Java (manual), 12 calls: 8 007 calls/s (runs: 7 953 to 8 140)</title></circle>
+<line x1="481.0" y1="208.6" x2="481.0" y2="206.0" stroke="#ea580c" stroke-width="1.5"/>
+<circle cx="481.0" cy="206.6" r="3.5" fill="#ea580c"><title>Java (manual), 16 calls: 8 655 calls/s (runs: 8 328 to 8 759)</title></circle>
+<line x1="505.8" y1="204.4" x2="505.8" y2="200.4" stroke="#ea580c" stroke-width="1.5"/>
+<circle cx="505.8" cy="203.8" r="3.5" fill="#ea580c"><title>Java (manual), 24 calls: 9 133 calls/s (runs: 9 036 to 9 707)</title></circle>
+<line x1="530.5" y1="205.4" x2="530.5" y2="201.8" stroke="#ea580c" stroke-width="1.5"/>
+<circle cx="530.5" cy="203.0" r="3.5" fill="#ea580c"><title>Java (manual), 32 calls: 9 271 calls/s (runs: 8 870 to 9 470)</title></circle>
+<line x1="555.2" y1="205.0" x2="555.2" y2="203.5" stroke="#ea580c" stroke-width="1.5"/>
+<circle cx="555.2" cy="204.0" r="3.5" fill="#ea580c"><title>Java (manual), 48 calls: 9 105 calls/s (runs: 8 927 to 9 189)</title></circle>
+<line x1="580.0" y1="206.2" x2="580.0" y2="203.2" stroke="#ea580c" stroke-width="1.5"/>
+<circle cx="580.0" cy="203.9" r="3.5" fill="#ea580c"><title>Java (manual), 64 calls: 9 122 calls/s (runs: 8 724 to 9 244)</title></circle>
+<polyline points="382.0,248.9 406.8,229.5 431.5,217.6 456.2,211.6 481.0,206.4 505.8,203.2 530.5,203.1 555.2,205.2 580.0,205.1" fill="none" stroke="#0d9488" stroke-width="2" stroke-linejoin="round"/>
+<line x1="387.0" y1="249.0" x2="387.0" y2="248.9" stroke="#0d9488" stroke-width="1.5"/>
+<circle cx="382.0" cy="248.9" r="3.5" fill="#0d9488"><title>Java (MapStruct), 1 calls: 1 537 calls/s (runs: 1 518 to 1 540)</title></circle>
+<line x1="411.8" y1="229.5" x2="411.8" y2="229.4" stroke="#0d9488" stroke-width="1.5"/>
+<circle cx="406.8" cy="229.5" r="3.5" fill="#0d9488"><title>Java (MapStruct), 4 calls: 4 804 calls/s (runs: 4 802 to 4 824)</title></circle>
+<line x1="436.5" y1="217.7" x2="436.5" y2="216.1" stroke="#0d9488" stroke-width="1.5"/>
+<circle cx="431.5" cy="217.6" r="3.5" fill="#0d9488"><title>Java (MapStruct), 8 calls: 6 801 calls/s (runs: 6 794 to 7 063)</title></circle>
+<line x1="461.2" y1="212.8" x2="461.2" y2="210.9" stroke="#0d9488" stroke-width="1.5"/>
+<circle cx="456.2" cy="211.6" r="3.5" fill="#0d9488"><title>Java (MapStruct), 12 calls: 7 818 calls/s (runs: 7 621 to 7 934)</title></circle>
+<line x1="486.0" y1="206.8" x2="486.0" y2="206.2" stroke="#0d9488" stroke-width="1.5"/>
+<circle cx="481.0" cy="206.4" r="3.5" fill="#0d9488"><title>Java (MapStruct), 16 calls: 8 700 calls/s (runs: 8 632 to 8 723)</title></circle>
+<line x1="510.8" y1="203.6" x2="510.8" y2="201.2" stroke="#0d9488" stroke-width="1.5"/>
+<circle cx="505.8" cy="203.2" r="3.5" fill="#0d9488"><title>Java (MapStruct), 24 calls: 9 236 calls/s (runs: 9 167 to 9 567)</title></circle>
+<line x1="535.5" y1="205.1" x2="535.5" y2="202.2" stroke="#0d9488" stroke-width="1.5"/>
+<circle cx="530.5" cy="203.1" r="3.5" fill="#0d9488"><title>Java (MapStruct), 32 calls: 9 252 calls/s (runs: 8 915 to 9 409)</title></circle>
+<line x1="560.2" y1="207.2" x2="560.2" y2="202.0" stroke="#0d9488" stroke-width="1.5"/>
+<circle cx="555.2" cy="205.2" r="3.5" fill="#0d9488"><title>Java (MapStruct), 48 calls: 8 895 calls/s (runs: 8 570 to 9 441)</title></circle>
+<line x1="585.0" y1="207.1" x2="585.0" y2="204.8" stroke="#0d9488" stroke-width="1.5"/>
+<circle cx="580.0" cy="205.1" r="3.5" fill="#0d9488"><title>Java (MapStruct), 64 calls: 8 909 calls/s (runs: 8 571 to 8 965)</title></circle>
+<text x="588.0" y="154.6" font-size="11" fill="#2563eb" text-anchor="start" font-weight="normal">18 099</text>
+<text x="588.0" y="207.9" font-size="11" fill="#ea580c" text-anchor="start" font-weight="normal">9 122</text>
+<text x="588.0" y="220.9" font-size="11" fill="#0d9488" text-anchor="start" font-weight="normal">8 909</text>
+<text x="692.0" y="66.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">Protocol Buffers</text>
+<line x1="692.0" y1="258.0" x2="910.0" y2="258.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="686.0" y="262.0" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal">0</text>
+<line x1="692.0" y1="198.7" x2="910.0" y2="198.7" stroke="#e5e7eb" stroke-width="1"/>
+<text x="686.0" y="202.7" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal">10 000</text>
+<line x1="692.0" y1="139.3" x2="910.0" y2="139.3" stroke="#e5e7eb" stroke-width="1"/>
+<text x="686.0" y="143.3" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal">20 000</text>
+<line x1="692.0" y1="80.0" x2="910.0" y2="80.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="686.0" y="84.0" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal">30 000</text>
+<text x="702.0" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">1</text>
+<text x="726.8" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">4</text>
+<text x="751.5" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">8</text>
+<text x="776.2" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">12</text>
+<text x="801.0" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">16</text>
+<text x="825.8" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">24</text>
+<text x="850.5" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">32</text>
+<text x="875.2" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">48</text>
+<text x="900.0" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">64</text>
+<polyline points="702.0,247.3 726.8,223.4 751.5,200.2 776.2,186.1 801.0,176.4 825.8,164.8 850.5,161.8 875.2,159.8 900.0,158.5" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round"/>
+<line x1="697.0" y1="247.4" x2="697.0" y2="247.3" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="702.0" cy="247.3" r="3.5" fill="#2563eb"><title>C++, 1 calls: 1 797 calls/s (runs: 1 785 to 1 811)</title></circle>
+<line x1="721.8" y1="223.8" x2="721.8" y2="223.2" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="726.8" cy="223.4" r="3.5" fill="#2563eb"><title>C++, 4 calls: 5 835 calls/s (runs: 5 766 to 5 862)</title></circle>
+<line x1="746.5" y1="200.2" x2="746.5" y2="198.7" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="751.5" cy="200.2" r="3.5" fill="#2563eb"><title>C++, 8 calls: 9 748 calls/s (runs: 9 735 to 9 995)</title></circle>
+<line x1="771.2" y1="188.1" x2="771.2" y2="185.6" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="776.2" cy="186.1" r="3.5" fill="#2563eb"><title>C++, 12 calls: 12 115 calls/s (runs: 11 786 to 12 202)</title></circle>
+<line x1="796.0" y1="177.4" x2="796.0" y2="175.3" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="801.0" cy="176.4" r="3.5" fill="#2563eb"><title>C++, 16 calls: 13 761 calls/s (runs: 13 591 to 13 943)</title></circle>
+<line x1="820.8" y1="165.6" x2="820.8" y2="164.7" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="825.8" cy="164.8" r="3.5" fill="#2563eb"><title>C++, 24 calls: 15 716 calls/s (runs: 15 573 to 15 722)</title></circle>
+<line x1="845.5" y1="162.2" x2="845.5" y2="159.0" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="850.5" cy="161.8" r="3.5" fill="#2563eb"><title>C++, 32 calls: 16 206 calls/s (runs: 16 154 to 16 679)</title></circle>
+<line x1="870.2" y1="161.2" x2="870.2" y2="159.2" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="875.2" cy="159.8" r="3.5" fill="#2563eb"><title>C++, 48 calls: 16 556 calls/s (runs: 16 311 to 16 657)</title></circle>
+<line x1="895.0" y1="159.3" x2="895.0" y2="155.0" stroke="#2563eb" stroke-width="1.5"/>
+<circle cx="900.0" cy="158.5" r="3.5" fill="#2563eb"><title>C++, 64 calls: 16 768 calls/s (runs: 16 641 to 17 363)</title></circle>
+<polyline points="702.0,249.4 726.8,231.6 751.5,219.9 776.2,215.9 801.0,214.3 825.8,213.5 850.5,213.2 875.2,213.4 900.0,213.9" fill="none" stroke="#ea580c" stroke-width="2" stroke-linejoin="round"/>
+<line x1="702.0" y1="249.5" x2="702.0" y2="249.2" stroke="#ea580c" stroke-width="1.5"/>
+<circle cx="702.0" cy="249.4" r="3.5" fill="#ea580c"><title>Java (manual), 1 calls: 1 445 calls/s (runs: 1 435 to 1 481)</title></circle>
+<line x1="726.8" y1="231.8" x2="726.8" y2="231.5" stroke="#ea580c" stroke-width="1.5"/>
+<circle cx="726.8" cy="231.6" r="3.5" fill="#ea580c"><title>Java (manual), 4 calls: 4 448 calls/s (runs: 4 421 to 4 465)</title></circle>
+<line x1="751.5" y1="220.6" x2="751.5" y2="219.8" stroke="#ea580c" stroke-width="1.5"/>
+<circle cx="751.5" cy="219.9" r="3.5" fill="#ea580c"><title>Java (manual), 8 calls: 6 416 calls/s (runs: 6 306 to 6 440)</title></circle>
+<line x1="776.2" y1="217.8" x2="776.2" y2="214.8" stroke="#ea580c" stroke-width="1.5"/>
+<circle cx="776.2" cy="215.9" r="3.5" fill="#ea580c"><title>Java (manual), 12 calls: 7 094 calls/s (runs: 6 775 to 7 276)</title></circle>
+<line x1="801.0" y1="215.3" x2="801.0" y2="212.3" stroke="#ea580c" stroke-width="1.5"/>
+<circle cx="801.0" cy="214.3" r="3.5" fill="#ea580c"><title>Java (manual), 16 calls: 7 357 calls/s (runs: 7 192 to 7 696)</title></circle>
+<line x1="825.8" y1="213.7" x2="825.8" y2="211.4" stroke="#ea580c" stroke-width="1.5"/>
+<circle cx="825.8" cy="213.5" r="3.5" fill="#ea580c"><title>Java (manual), 24 calls: 7 495 calls/s (runs: 7 459 to 7 850)</title></circle>
+<line x1="850.5" y1="214.1" x2="850.5" y2="211.3" stroke="#ea580c" stroke-width="1.5"/>
+<circle cx="850.5" cy="213.2" r="3.5" fill="#ea580c"><title>Java (manual), 32 calls: 7 555 calls/s (runs: 7 391 to 7 877)</title></circle>
+<line x1="875.2" y1="214.2" x2="875.2" y2="212.2" stroke="#ea580c" stroke-width="1.5"/>
+<circle cx="875.2" cy="213.4" r="3.5" fill="#ea580c"><title>Java (manual), 48 calls: 7 517 calls/s (runs: 7 386 to 7 725)</title></circle>
+<line x1="900.0" y1="214.1" x2="900.0" y2="212.8" stroke="#ea580c" stroke-width="1.5"/>
+<circle cx="900.0" cy="213.9" r="3.5" fill="#ea580c"><title>Java (manual), 64 calls: 7 425 calls/s (runs: 7 405 to 7 625)</title></circle>
+<polyline points="702.0,249.4 726.8,231.7 751.5,220.7 776.2,216.3 801.0,213.8 825.8,212.9 850.5,213.3 875.2,213.9 900.0,214.1" fill="none" stroke="#0d9488" stroke-width="2" stroke-linejoin="round"/>
+<line x1="707.0" y1="249.4" x2="707.0" y2="249.3" stroke="#0d9488" stroke-width="1.5"/>
+<circle cx="702.0" cy="249.4" r="3.5" fill="#0d9488"><title>Java (MapStruct), 1 calls: 1 452 calls/s (runs: 1 446 to 1 463)</title></circle>
+<line x1="731.8" y1="231.7" x2="731.8" y2="231.7" stroke="#0d9488" stroke-width="1.5"/>
+<circle cx="726.8" cy="231.7" r="3.5" fill="#0d9488"><title>Java (MapStruct), 4 calls: 4 427 calls/s (runs: 4 425 to 4 427)</title></circle>
+<line x1="756.5" y1="220.9" x2="756.5" y2="220.3" stroke="#0d9488" stroke-width="1.5"/>
+<circle cx="751.5" cy="220.7" r="3.5" fill="#0d9488"><title>Java (MapStruct), 8 calls: 6 284 calls/s (runs: 6 255 to 6 351)</title></circle>
+<line x1="781.2" y1="216.9" x2="781.2" y2="214.6" stroke="#0d9488" stroke-width="1.5"/>
+<circle cx="776.2" cy="216.3" r="3.5" fill="#0d9488"><title>Java (MapStruct), 12 calls: 7 030 calls/s (runs: 6 922 to 7 323)</title></circle>
+<line x1="806.0" y1="214.3" x2="806.0" y2="212.5" stroke="#0d9488" stroke-width="1.5"/>
+<circle cx="801.0" cy="213.8" r="3.5" fill="#0d9488"><title>Java (MapStruct), 16 calls: 7 454 calls/s (runs: 7 362 to 7 661)</title></circle>
+<line x1="830.8" y1="213.6" x2="830.8" y2="212.4" stroke="#0d9488" stroke-width="1.5"/>
+<circle cx="825.8" cy="212.9" r="3.5" fill="#0d9488"><title>Java (MapStruct), 24 calls: 7 607 calls/s (runs: 7 475 to 7 691)</title></circle>
+<line x1="855.5" y1="213.5" x2="855.5" y2="212.7" stroke="#0d9488" stroke-width="1.5"/>
+<circle cx="850.5" cy="213.3" r="3.5" fill="#0d9488"><title>Java (MapStruct), 32 calls: 7 536 calls/s (runs: 7 507 to 7 633)</title></circle>
+<line x1="880.2" y1="214.6" x2="880.2" y2="213.6" stroke="#0d9488" stroke-width="1.5"/>
+<circle cx="875.2" cy="213.9" r="3.5" fill="#0d9488"><title>Java (MapStruct), 48 calls: 7 434 calls/s (runs: 7 318 to 7 482)</title></circle>
+<line x1="905.0" y1="215.7" x2="905.0" y2="214.0" stroke="#0d9488" stroke-width="1.5"/>
+<circle cx="900.0" cy="214.1" r="3.5" fill="#0d9488"><title>Java (MapStruct), 64 calls: 7 392 calls/s (runs: 7 137 to 7 417)</title></circle>
+<text x="908.0" y="162.5" font-size="11" fill="#2563eb" text-anchor="start" font-weight="normal">16 768</text>
+<text x="908.0" y="217.9" font-size="11" fill="#ea580c" text-anchor="start" font-weight="normal">7 425</text>
+<text x="908.0" y="230.9" font-size="11" fill="#0d9488" text-anchor="start" font-weight="normal">7 392</text>
+<text x="480.0" y="290.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">simultaneous calls</text>
+</svg>

@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="275" viewBox="0 0 960 275" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" role="img">
+<title>Mean call duration (µs) per method, 1 simultaneous calls</title>
+<rect width="960" height="275" fill="#ffffff"/>
+<text x="0.0" y="18.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">Mean call duration (µs) per method, 1 simultaneous call</text>
+<rect x="0.0" y="33.0" width="10.0" height="10.0" fill="#2563eb" fill-opacity="1"></rect>
+<text x="15.0" y="42.0" font-size="12" fill="#6b7280" text-anchor="start" font-weight="normal">C++</text>
+<rect x="53.2" y="33.0" width="10.0" height="10.0" fill="#ea580c" fill-opacity="1"></rect>
+<text x="68.2" y="42.0" font-size="12" fill="#6b7280" text-anchor="start" font-weight="normal">Java (manual)</text>
+<rect x="173.5" y="33.0" width="10.0" height="10.0" fill="#0d9488" fill-opacity="1"></rect>
+<text x="188.5" y="42.0" font-size="12" fill="#6b7280" text-anchor="start" font-weight="normal">Java (MapStruct)</text>
+<rect x="314.0" y="33.0" width="10.0" height="10.0" fill="#9ca3af" fill-opacity="1"></rect>
+<text x="329.0" y="42.0" font-size="12" fill="#6b7280" text-anchor="start" font-weight="normal">dark: server time, light: client + network</text>
+<text x="50.0" y="70.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">REST (JSON)</text>
+<line x1="50.0" y1="78.0" x2="50.0" y2="249.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="50.0" y="263.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">0</text>
+<line x1="106.0" y1="78.0" x2="106.0" y2="249.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="106.0" y="263.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">250</text>
+<line x1="162.0" y1="78.0" x2="162.0" y2="249.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="162.0" y="263.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">500</text>
+<line x1="218.0" y1="78.0" x2="218.0" y2="249.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="218.0" y="263.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">750</text>
+<line x1="274.0" y1="78.0" x2="274.0" y2="249.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="274.0" y="263.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">1 000</text>
+<text x="44.0" y="107.5" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal">create</text>
+<rect x="50.0" y="82.0" width="135.8" height="12.0" fill="#2563eb" fill-opacity="1"><title>C++ create: 673 µs (server 606 µs, p50 661 µs, p95 748 µs)</title></rect>
+<rect x="185.8" y="82.0" width="14.9" height="12.0" fill="#2563eb" fill-opacity="0.35"><title>C++ create: 673 µs (server 606 µs, p50 661 µs, p95 748 µs)</title></rect>
+<text x="204.7" y="92.0" font-size="10" fill="#6b7280" text-anchor="start" font-weight="normal">673</text>
+<rect x="50.0" y="97.0" width="146.4" height="12.0" fill="#ea580c" fill-opacity="1"><title>Java (manual) create: 991 µs (server 654 µs, p50 925 µs, p95 1 329 µs)</title></rect>
+<rect x="196.4" y="97.0" width="75.5" height="12.0" fill="#ea580c" fill-opacity="0.35"><title>Java (manual) create: 991 µs (server 654 µs, p50 925 µs, p95 1 329 µs)</title></rect>
+<text x="275.9" y="107.0" font-size="10" fill="#6b7280" text-anchor="start" font-weight="normal">991</text>
+<rect x="50.0" y="112.0" width="146.5" height="12.0" fill="#0d9488" fill-opacity="1"><title>Java (MapStruct) create: 988 µs (server 654 µs, p50 927 µs, p95 1 268 µs)</title></rect>
+<rect x="196.5" y="112.0" width="74.9" height="12.0" fill="#0d9488" fill-opacity="0.35"><title>Java (MapStruct) create: 988 µs (server 654 µs, p50 927 µs, p95 1 268 µs)</title></rect>
+<text x="275.4" y="122.0" font-size="10" fill="#6b7280" text-anchor="start" font-weight="normal">988</text>
+<text x="44.0" y="166.5" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal">list</text>
+<rect x="50.0" y="141.0" width="56.9" height="12.0" fill="#2563eb" fill-opacity="1"><title>C++ list: 533 µs (server 254 µs, p50 522 µs, p95 602 µs)</title></rect>
+<rect x="106.9" y="141.0" width="62.4" height="12.0" fill="#2563eb" fill-opacity="0.35"><title>C++ list: 533 µs (server 254 µs, p50 522 µs, p95 602 µs)</title></rect>
+<text x="173.3" y="151.0" font-size="10" fill="#6b7280" text-anchor="start" font-weight="normal">533</text>
+<rect x="50.0" y="156.0" width="62.7" height="12.0" fill="#ea580c" fill-opacity="1"><title>Java (manual) list: 707 µs (server 280 µs, p50 666 µs, p95 869 µs)</title></rect>
+<rect x="112.7" y="156.0" width="95.7" height="12.0" fill="#ea580c" fill-opacity="0.35"><title>Java (manual) list: 707 µs (server 280 µs, p50 666 µs, p95 869 µs)</title></rect>
+<text x="212.4" y="166.0" font-size="10" fill="#6b7280" text-anchor="start" font-weight="normal">707</text>
+<rect x="50.0" y="171.0" width="63.6" height="12.0" fill="#0d9488" fill-opacity="1"><title>Java (MapStruct) list: 703 µs (server 284 µs, p50 657 µs, p95 868 µs)</title></rect>
+<rect x="113.6" y="171.0" width="93.8" height="12.0" fill="#0d9488" fill-opacity="0.35"><title>Java (MapStruct) list: 703 µs (server 284 µs, p50 657 µs, p95 868 µs)</title></rect>
+<text x="211.4" y="181.0" font-size="10" fill="#6b7280" text-anchor="start" font-weight="normal">703</text>
+<text x="44.0" y="225.5" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal">get</text>
+<rect x="50.0" y="200.0" width="39.3" height="12.0" fill="#2563eb" fill-opacity="1"><title>C++ get: 230 µs (server 175 µs, p50 230 µs, p95 262 µs)</title></rect>
+<rect x="89.3" y="200.0" width="12.2" height="12.0" fill="#2563eb" fill-opacity="0.35"><title>C++ get: 230 µs (server 175 µs, p50 230 µs, p95 262 µs)</title></rect>
+<text x="105.4" y="210.0" font-size="10" fill="#6b7280" text-anchor="start" font-weight="normal">230</text>
+<rect x="50.0" y="215.0" width="52.8" height="12.0" fill="#ea580c" fill-opacity="1"><title>Java (manual) get: 421 µs (server 236 µs, p50 405 µs, p95 554 µs)</title></rect>
+<rect x="102.8" y="215.0" width="41.6" height="12.0" fill="#ea580c" fill-opacity="0.35"><title>Java (manual) get: 421 µs (server 236 µs, p50 405 µs, p95 554 µs)</title></rect>
+<text x="148.4" y="225.0" font-size="10" fill="#6b7280" text-anchor="start" font-weight="normal">421</text>
+<rect x="50.0" y="230.0" width="53.0" height="12.0" fill="#0d9488" fill-opacity="1"><title>Java (MapStruct) get: 425 µs (server 237 µs, p50 409 µs, p95 566 µs)</title></rect>
+<rect x="103.0" y="230.0" width="42.1" height="12.0" fill="#0d9488" fill-opacity="0.35"><title>Java (MapStruct) get: 425 µs (server 237 µs, p50 409 µs, p95 566 µs)</title></rect>
+<text x="149.2" y="240.0" font-size="10" fill="#6b7280" text-anchor="start" font-weight="normal">425</text>
+<text x="370.0" y="70.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">Thrift (HTTP, compact)</text>
+<line x1="370.0" y1="78.0" x2="370.0" y2="249.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="370.0" y="263.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">0</text>
+<line x1="426.0" y1="78.0" x2="426.0" y2="249.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="426.0" y="263.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">250</text>
+<line x1="482.0" y1="78.0" x2="482.0" y2="249.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="482.0" y="263.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">500</text>
+<line x1="538.0" y1="78.0" x2="538.0" y2="249.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="538.0" y="263.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">750</text>
+<line x1="594.0" y1="78.0" x2="594.0" y2="249.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="594.0" y="263.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">1 000</text>
+<text x="364.0" y="107.5" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal">create</text>
+<rect x="370.0" y="82.0" width="138.2" height="12.0" fill="#2563eb" fill-opacity="1"><title>C++ create: 690 µs (server 617 µs, p50 681 µs, p95 764 µs)</title></rect>
+<rect x="508.2" y="82.0" width="16.3" height="12.0" fill="#2563eb" fill-opacity="0.35"><title>C++ create: 690 µs (server 617 µs, p50 681 µs, p95 764 µs)</title></rect>
+<text x="528.5" y="92.0" font-size="10" fill="#6b7280" text-anchor="start" font-weight="normal">690</text>
+<rect x="370.0" y="97.0" width="145.5" height="12.0" fill="#ea580c" fill-opacity="1"><title>Java (manual) create: 846 µs (server 649 µs, p50 778 µs, p95 1 028 µs)</title></rect>
+<rect x="515.5" y="97.0" width="43.9" height="12.0" fill="#ea580c" fill-opacity="0.35"><title>Java (manual) create: 846 µs (server 649 µs, p50 778 µs, p95 1 028 µs)</title></rect>
+<text x="563.4" y="107.0" font-size="10" fill="#6b7280" text-anchor="start" font-weight="normal">846</text>
+<rect x="370.0" y="112.0" width="144.6" height="12.0" fill="#0d9488" fill-opacity="1"><title>Java (MapStruct) create: 830 µs (server 646 µs, p50 771 µs, p95 1 030 µs)</title></rect>
+<rect x="514.6" y="112.0" width="41.4" height="12.0" fill="#0d9488" fill-opacity="0.35"><title>Java (MapStruct) create: 830 µs (server 646 µs, p50 771 µs, p95 1 030 µs)</title></rect>
+<text x="560.0" y="122.0" font-size="10" fill="#6b7280" text-anchor="start" font-weight="normal">830</text>
+<text x="364.0" y="166.5" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal">list</text>
+<rect x="370.0" y="141.0" width="71.2" height="12.0" fill="#2563eb" fill-opacity="1"><title>C++ list: 706 µs (server 318 µs, p50 691 µs, p95 813 µs)</title></rect>
+<rect x="441.2" y="141.0" width="87.0" height="12.0" fill="#2563eb" fill-opacity="0.35"><title>C++ list: 706 µs (server 318 µs, p50 691 µs, p95 813 µs)</title></rect>
+<text x="532.2" y="151.0" font-size="10" fill="#6b7280" text-anchor="start" font-weight="normal">706</text>
+<rect x="370.0" y="156.0" width="63.1" height="12.0" fill="#ea580c" fill-opacity="1"><title>Java (manual) list: 726 µs (server 282 µs, p50 671 µs, p95 881 µs)</title></rect>
+<rect x="433.1" y="156.0" width="99.6" height="12.0" fill="#ea580c" fill-opacity="0.35"><title>Java (manual) list: 726 µs (server 282 µs, p50 671 µs, p95 881 µs)</title></rect>
+<text x="536.7" y="166.0" font-size="10" fill="#6b7280" text-anchor="start" font-weight="normal">726</text>
+<rect x="370.0" y="171.0" width="62.5" height="12.0" fill="#0d9488" fill-opacity="1"><title>Java (MapStruct) list: 723 µs (server 279 µs, p50 672 µs, p95 885 µs)</title></rect>
+<rect x="432.5" y="171.0" width="99.5" height="12.0" fill="#0d9488" fill-opacity="0.35"><title>Java (MapStruct) list: 723 µs (server 279 µs, p50 672 µs, p95 885 µs)</title></rect>
+<text x="536.0" y="181.0" font-size="10" fill="#6b7280" text-anchor="start" font-weight="normal">723</text>
+<text x="364.0" y="225.5" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal">get</text>
+<rect x="370.0" y="200.0" width="41.4" height="12.0" fill="#2563eb" fill-opacity="1"><title>C++ get: 242 µs (server 185 µs, p50 236 µs, p95 290 µs)</title></rect>
+<rect x="411.4" y="200.0" width="12.8" height="12.0" fill="#2563eb" fill-opacity="0.35"><title>C++ get: 242 µs (server 185 µs, p50 236 µs, p95 290 µs)</title></rect>
+<text x="428.2" y="210.0" font-size="10" fill="#6b7280" text-anchor="start" font-weight="normal">242</text>
+<rect x="370.0" y="215.0" width="49.7" height="12.0" fill="#ea580c" fill-opacity="1"><title>Java (manual) get: 324 µs (server 222 µs, p50 306 µs, p95 435 µs)</title></rect>
+<rect x="419.7" y="215.0" width="22.9" height="12.0" fill="#ea580c" fill-opacity="0.35"><title>Java (manual) get: 324 µs (server 222 µs, p50 306 µs, p95 435 µs)</title></rect>
+<text x="446.6" y="225.0" font-size="10" fill="#6b7280" text-anchor="start" font-weight="normal">324</text>
+<rect x="370.0" y="230.0" width="49.1" height="12.0" fill="#0d9488" fill-opacity="1"><title>Java (MapStruct) get: 324 µs (server 219 µs, p50 309 µs, p95 396 µs)</title></rect>
+<rect x="419.1" y="230.0" width="23.5" height="12.0" fill="#0d9488" fill-opacity="0.35"><title>Java (MapStruct) get: 324 µs (server 219 µs, p50 309 µs, p95 396 µs)</title></rect>
+<text x="446.6" y="240.0" font-size="10" fill="#6b7280" text-anchor="start" font-weight="normal">324</text>
+<text x="690.0" y="70.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">Protocol Buffers</text>
+<line x1="690.0" y1="78.0" x2="690.0" y2="249.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="690.0" y="263.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">0</text>
+<line x1="746.0" y1="78.0" x2="746.0" y2="249.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="746.0" y="263.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">250</text>
+<line x1="802.0" y1="78.0" x2="802.0" y2="249.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="802.0" y="263.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">500</text>
+<line x1="858.0" y1="78.0" x2="858.0" y2="249.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="858.0" y="263.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">750</text>
+<line x1="914.0" y1="78.0" x2="914.0" y2="249.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="914.0" y="263.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">1 000</text>
+<text x="684.0" y="107.5" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal">create</text>
+<rect x="690.0" y="82.0" width="136.8" height="12.0" fill="#2563eb" fill-opacity="1"><title>C++ create: 679 µs (server 611 µs, p50 672 µs, p95 745 µs)</title></rect>
+<rect x="826.8" y="82.0" width="15.4" height="12.0" fill="#2563eb" fill-opacity="0.35"><title>C++ create: 679 µs (server 611 µs, p50 672 µs, p95 745 µs)</title></rect>
+<text x="846.2" y="92.0" font-size="10" fill="#6b7280" text-anchor="start" font-weight="normal">679</text>
+<rect x="690.0" y="97.0" width="146.9" height="12.0" fill="#ea580c" fill-opacity="1"><title>Java (manual) create: 985 µs (server 656 µs, p50 896 µs, p95 1 258 µs)</title></rect>
+<rect x="836.9" y="97.0" width="73.7" height="12.0" fill="#ea580c" fill-opacity="0.35"><title>Java (manual) create: 985 µs (server 656 µs, p50 896 µs, p95 1 258 µs)</title></rect>
+<text x="914.6" y="107.0" font-size="10" fill="#6b7280" text-anchor="start" font-weight="normal">985</text>
+<rect x="690.0" y="112.0" width="145.3" height="12.0" fill="#0d9488" fill-opacity="1"><title>Java (MapStruct) create: 980 µs (server 649 µs, p50 882 µs, p95 1 238 µs)</title></rect>
+<rect x="835.3" y="112.0" width="74.2" height="12.0" fill="#0d9488" fill-opacity="0.35"><title>Java (MapStruct) create: 980 µs (server 649 µs, p50 882 µs, p95 1 238 µs)</title></rect>
+<text x="913.5" y="122.0" font-size="10" fill="#6b7280" text-anchor="start" font-weight="normal">980</text>
+<text x="684.0" y="166.5" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal">list</text>
+<rect x="690.0" y="141.0" width="72.5" height="12.0" fill="#2563eb" fill-opacity="1"><title>C++ list: 684 µs (server 324 µs, p50 674 µs, p95 760 µs)</title></rect>
+<rect x="762.5" y="141.0" width="80.7" height="12.0" fill="#2563eb" fill-opacity="0.35"><title>C++ list: 684 µs (server 324 µs, p50 674 µs, p95 760 µs)</title></rect>
+<text x="847.2" y="151.0" font-size="10" fill="#6b7280" text-anchor="start" font-weight="normal">684</text>
+<rect x="690.0" y="156.0" width="67.8" height="12.0" fill="#ea580c" fill-opacity="1"><title>Java (manual) list: 588 µs (server 303 µs, p50 550 µs, p95 763 µs)</title></rect>
+<rect x="757.8" y="156.0" width="63.9" height="12.0" fill="#ea580c" fill-opacity="0.35"><title>Java (manual) list: 588 µs (server 303 µs, p50 550 µs, p95 763 µs)</title></rect>
+<text x="825.7" y="166.0" font-size="10" fill="#6b7280" text-anchor="start" font-weight="normal">588</text>
+<rect x="690.0" y="171.0" width="67.5" height="12.0" fill="#0d9488" fill-opacity="1"><title>Java (MapStruct) list: 581 µs (server 302 µs, p50 552 µs, p95 763 µs)</title></rect>
+<rect x="757.5" y="171.0" width="62.7" height="12.0" fill="#0d9488" fill-opacity="0.35"><title>Java (MapStruct) list: 581 µs (server 302 µs, p50 552 µs, p95 763 µs)</title></rect>
+<text x="824.2" y="181.0" font-size="10" fill="#6b7280" text-anchor="start" font-weight="normal">581</text>
+<text x="684.0" y="225.5" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal">get</text>
+<rect x="690.0" y="200.0" width="42.0" height="12.0" fill="#2563eb" fill-opacity="1"><title>C++ get: 242 µs (server 187 µs, p50 237 µs, p95 275 µs)</title></rect>
+<rect x="732.0" y="200.0" width="12.2" height="12.0" fill="#2563eb" fill-opacity="0.35"><title>C++ get: 242 µs (server 187 µs, p50 237 µs, p95 275 µs)</title></rect>
+<text x="748.2" y="210.0" font-size="10" fill="#6b7280" text-anchor="start" font-weight="normal">242</text>
+<rect x="690.0" y="215.0" width="53.9" height="12.0" fill="#ea580c" fill-opacity="1"><title>Java (manual) get: 409 µs (server 241 µs, p50 393 µs, p95 546 µs)</title></rect>
+<rect x="743.9" y="215.0" width="37.7" height="12.0" fill="#ea580c" fill-opacity="0.35"><title>Java (manual) get: 409 µs (server 241 µs, p50 393 µs, p95 546 µs)</title></rect>
+<text x="785.6" y="225.0" font-size="10" fill="#6b7280" text-anchor="start" font-weight="normal">409</text>
+<rect x="690.0" y="230.0" width="52.7" height="12.0" fill="#0d9488" fill-opacity="1"><title>Java (MapStruct) get: 402 µs (server 235 µs, p50 385 µs, p95 535 µs)</title></rect>
+<rect x="742.7" y="230.0" width="37.4" height="12.0" fill="#0d9488" fill-opacity="0.35"><title>Java (MapStruct) get: 402 µs (server 235 µs, p50 385 µs, p95 535 µs)</title></rect>
+<text x="784.1" y="240.0" font-size="10" fill="#6b7280" text-anchor="start" font-weight="normal">402</text>
+</svg>

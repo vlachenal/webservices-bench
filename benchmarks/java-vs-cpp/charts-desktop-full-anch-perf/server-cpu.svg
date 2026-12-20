@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="294" viewBox="0 0 960 294" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" role="img">
+<title>C++ server CPU time (ms) per 1000 calls by number of simultaneous calls</title>
+<rect width="960" height="294" fill="#ffffff"/>
+<text x="0.0" y="18.0" font-size="15" fill="#1f2937" text-anchor="start" font-weight="bold">C++ server CPU time (ms) per 1000 calls by number of simultaneous calls</text>
+<rect x="0.0" y="33.0" width="10.0" height="10.0" fill="#94a3b8" fill-opacity="1"></rect>
+<text x="15.0" y="42.0" font-size="12" fill="#6b7280" text-anchor="start" font-weight="normal">Before (12/12)</text>
+<rect x="127.1" y="33.0" width="10.0" height="10.0" fill="#2563eb" fill-opacity="1"></rect>
+<text x="142.1" y="42.0" font-size="12" fill="#6b7280" text-anchor="start" font-weight="normal">After (20/12)</text>
+<text x="52.0" y="66.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">REST (JSON)</text>
+<line x1="52.0" y1="258.0" x2="270.0" y2="258.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="46.0" y="262.0" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal">0</text>
+<line x1="52.0" y1="198.7" x2="270.0" y2="198.7" stroke="#e5e7eb" stroke-width="1"/>
+<text x="46.0" y="202.7" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal">100</text>
+<line x1="52.0" y1="139.3" x2="270.0" y2="139.3" stroke="#e5e7eb" stroke-width="1"/>
+<text x="46.0" y="143.3" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal">200</text>
+<line x1="52.0" y1="80.0" x2="270.0" y2="80.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="46.0" y="84.0" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal">300</text>
+<text x="62.0" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">1</text>
+<text x="86.8" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">4</text>
+<text x="111.5" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">8</text>
+<text x="136.2" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">12</text>
+<text x="161.0" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">16</text>
+<text x="185.8" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">24</text>
+<text x="210.5" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">32</text>
+<text x="235.2" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">48</text>
+<text x="260.0" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">64</text>
+<polyline points="62.0,158.3 86.8,157.1 111.5,147.0 136.2,138.7 161.0,138.7 185.8,140.5 210.5,140.5 235.2,142.3 260.0,140.5" fill="none" stroke="#94a3b8" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="62.0" cy="158.3" r="3.5" fill="#94a3b8"><title>Before (12/12), 1 calls: 168 ms</title></circle>
+<circle cx="86.8" cy="157.1" r="3.5" fill="#94a3b8"><title>Before (12/12), 4 calls: 170 ms</title></circle>
+<circle cx="111.5" cy="147.0" r="3.5" fill="#94a3b8"><title>Before (12/12), 8 calls: 187 ms</title></circle>
+<circle cx="136.2" cy="138.7" r="3.5" fill="#94a3b8"><title>Before (12/12), 12 calls: 201 ms</title></circle>
+<circle cx="161.0" cy="138.7" r="3.5" fill="#94a3b8"><title>Before (12/12), 16 calls: 201 ms</title></circle>
+<circle cx="185.8" cy="140.5" r="3.5" fill="#94a3b8"><title>Before (12/12), 24 calls: 198 ms</title></circle>
+<circle cx="210.5" cy="140.5" r="3.5" fill="#94a3b8"><title>Before (12/12), 32 calls: 198 ms</title></circle>
+<circle cx="235.2" cy="142.3" r="3.5" fill="#94a3b8"><title>Before (12/12), 48 calls: 195 ms</title></circle>
+<circle cx="260.0" cy="140.5" r="3.5" fill="#94a3b8"><title>Before (12/12), 64 calls: 198 ms</title></circle>
+<polyline points="62.0,174.9 86.8,172.0 111.5,161.3 136.2,158.3 161.0,157.1 185.8,159.5 210.5,156.5 235.2,157.1 260.0,158.3" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="62.0" cy="174.9" r="3.5" fill="#2563eb"><title>After (20/12), 1 calls: 140 ms</title></circle>
+<circle cx="86.8" cy="172.0" r="3.5" fill="#2563eb"><title>After (20/12), 4 calls: 145 ms</title></circle>
+<circle cx="111.5" cy="161.3" r="3.5" fill="#2563eb"><title>After (20/12), 8 calls: 163 ms</title></circle>
+<circle cx="136.2" cy="158.3" r="3.5" fill="#2563eb"><title>After (20/12), 12 calls: 168 ms</title></circle>
+<circle cx="161.0" cy="157.1" r="3.5" fill="#2563eb"><title>After (20/12), 16 calls: 170 ms</title></circle>
+<circle cx="185.8" cy="159.5" r="3.5" fill="#2563eb"><title>After (20/12), 24 calls: 166 ms</title></circle>
+<circle cx="210.5" cy="156.5" r="3.5" fill="#2563eb"><title>After (20/12), 32 calls: 171 ms</title></circle>
+<circle cx="235.2" cy="157.1" r="3.5" fill="#2563eb"><title>After (20/12), 48 calls: 170 ms</title></circle>
+<circle cx="260.0" cy="158.3" r="3.5" fill="#2563eb"><title>After (20/12), 64 calls: 168 ms</title></circle>
+<text x="268.0" y="144.5" font-size="11" fill="#94a3b8" text-anchor="start" font-weight="normal">198</text>
+<text x="268.0" y="162.3" font-size="11" fill="#2563eb" text-anchor="start" font-weight="normal">168</text>
+<text x="372.0" y="66.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">Thrift (HTTP, compact)</text>
+<line x1="372.0" y1="258.0" x2="590.0" y2="258.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="366.0" y="262.0" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal">0</text>
+<line x1="372.0" y1="198.7" x2="590.0" y2="198.7" stroke="#e5e7eb" stroke-width="1"/>
+<text x="366.0" y="202.7" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal">100</text>
+<line x1="372.0" y1="139.3" x2="590.0" y2="139.3" stroke="#e5e7eb" stroke-width="1"/>
+<text x="366.0" y="143.3" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal">200</text>
+<line x1="372.0" y1="80.0" x2="590.0" y2="80.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="366.0" y="84.0" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal">300</text>
+<text x="382.0" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">1</text>
+<text x="406.8" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">4</text>
+<text x="431.5" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">8</text>
+<text x="456.2" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">12</text>
+<text x="481.0" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">16</text>
+<text x="505.8" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">24</text>
+<text x="530.5" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">32</text>
+<text x="555.2" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">48</text>
+<text x="580.0" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">64</text>
+<polyline points="382.0,143.5 406.8,139.3 431.5,126.9 456.2,110.9 481.0,110.3 505.8,112.0 530.5,113.8 555.2,113.2 580.0,112.0" fill="none" stroke="#94a3b8" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="382.0" cy="143.5" r="3.5" fill="#94a3b8"><title>Before (12/12), 1 calls: 193 ms</title></circle>
+<circle cx="406.8" cy="139.3" r="3.5" fill="#94a3b8"><title>Before (12/12), 4 calls: 200 ms</title></circle>
+<circle cx="431.5" cy="126.9" r="3.5" fill="#94a3b8"><title>Before (12/12), 8 calls: 221 ms</title></circle>
+<circle cx="456.2" cy="110.9" r="3.5" fill="#94a3b8"><title>Before (12/12), 12 calls: 248 ms</title></circle>
+<circle cx="481.0" cy="110.3" r="3.5" fill="#94a3b8"><title>Before (12/12), 16 calls: 249 ms</title></circle>
+<circle cx="505.8" cy="112.0" r="3.5" fill="#94a3b8"><title>Before (12/12), 24 calls: 246 ms</title></circle>
+<circle cx="530.5" cy="113.8" r="3.5" fill="#94a3b8"><title>Before (12/12), 32 calls: 243 ms</title></circle>
+<circle cx="555.2" cy="113.2" r="3.5" fill="#94a3b8"><title>Before (12/12), 48 calls: 244 ms</title></circle>
+<circle cx="580.0" cy="112.0" r="3.5" fill="#94a3b8"><title>Before (12/12), 64 calls: 246 ms</title></circle>
+<polyline points="382.0,163.1 406.8,160.7 431.5,147.0 456.2,139.3 481.0,137.6 505.8,141.7 530.5,141.1 555.2,142.3 580.0,140.5" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="382.0" cy="163.1" r="3.5" fill="#2563eb"><title>After (20/12), 1 calls: 160 ms</title></circle>
+<circle cx="406.8" cy="160.7" r="3.5" fill="#2563eb"><title>After (20/12), 4 calls: 164 ms</title></circle>
+<circle cx="431.5" cy="147.0" r="3.5" fill="#2563eb"><title>After (20/12), 8 calls: 187 ms</title></circle>
+<circle cx="456.2" cy="139.3" r="3.5" fill="#2563eb"><title>After (20/12), 12 calls: 200 ms</title></circle>
+<circle cx="481.0" cy="137.6" r="3.5" fill="#2563eb"><title>After (20/12), 16 calls: 203 ms</title></circle>
+<circle cx="505.8" cy="141.7" r="3.5" fill="#2563eb"><title>After (20/12), 24 calls: 196 ms</title></circle>
+<circle cx="530.5" cy="141.1" r="3.5" fill="#2563eb"><title>After (20/12), 32 calls: 197 ms</title></circle>
+<circle cx="555.2" cy="142.3" r="3.5" fill="#2563eb"><title>After (20/12), 48 calls: 195 ms</title></circle>
+<circle cx="580.0" cy="140.5" r="3.5" fill="#2563eb"><title>After (20/12), 64 calls: 198 ms</title></circle>
+<text x="588.0" y="116.0" font-size="11" fill="#94a3b8" text-anchor="start" font-weight="normal">246</text>
+<text x="588.0" y="144.5" font-size="11" fill="#2563eb" text-anchor="start" font-weight="normal">198</text>
+<text x="692.0" y="66.0" font-size="13" fill="#1f2937" text-anchor="start" font-weight="bold">Protocol Buffers</text>
+<line x1="692.0" y1="258.0" x2="910.0" y2="258.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="686.0" y="262.0" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal">0</text>
+<line x1="692.0" y1="198.7" x2="910.0" y2="198.7" stroke="#e5e7eb" stroke-width="1"/>
+<text x="686.0" y="202.7" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal">100</text>
+<line x1="692.0" y1="139.3" x2="910.0" y2="139.3" stroke="#e5e7eb" stroke-width="1"/>
+<text x="686.0" y="143.3" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal">200</text>
+<line x1="692.0" y1="80.0" x2="910.0" y2="80.0" stroke="#e5e7eb" stroke-width="1"/>
+<text x="686.0" y="84.0" font-size="11" fill="#6b7280" text-anchor="end" font-weight="normal">300</text>
+<text x="702.0" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">1</text>
+<text x="726.8" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">4</text>
+<text x="751.5" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">8</text>
+<text x="776.2" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">12</text>
+<text x="801.0" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">16</text>
+<text x="825.8" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">24</text>
+<text x="850.5" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">32</text>
+<text x="875.2" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">48</text>
+<text x="900.0" y="276.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">64</text>
+<polyline points="702.0,147.6 726.8,144.1 751.5,129.2 776.2,117.4 801.0,115.0 825.8,118.0 850.5,118.0 875.2,118.0 900.0,117.4" fill="none" stroke="#94a3b8" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="702.0" cy="147.6" r="3.5" fill="#94a3b8"><title>Before (12/12), 1 calls: 186 ms</title></circle>
+<circle cx="726.8" cy="144.1" r="3.5" fill="#94a3b8"><title>Before (12/12), 4 calls: 192 ms</title></circle>
+<circle cx="751.5" cy="129.2" r="3.5" fill="#94a3b8"><title>Before (12/12), 8 calls: 217 ms</title></circle>
+<circle cx="776.2" cy="117.4" r="3.5" fill="#94a3b8"><title>Before (12/12), 12 calls: 237 ms</title></circle>
+<circle cx="801.0" cy="115.0" r="3.5" fill="#94a3b8"><title>Before (12/12), 16 calls: 241 ms</title></circle>
+<circle cx="825.8" cy="118.0" r="3.5" fill="#94a3b8"><title>Before (12/12), 24 calls: 236 ms</title></circle>
+<circle cx="850.5" cy="118.0" r="3.5" fill="#94a3b8"><title>Before (12/12), 32 calls: 236 ms</title></circle>
+<circle cx="875.2" cy="118.0" r="3.5" fill="#94a3b8"><title>Before (12/12), 48 calls: 236 ms</title></circle>
+<circle cx="900.0" cy="117.4" r="3.5" fill="#94a3b8"><title>Before (12/12), 64 calls: 237 ms</title></circle>
+<polyline points="702.0,157.7 726.8,155.4 751.5,139.3 776.2,129.8 801.0,129.8 825.8,131.0 850.5,131.0 875.2,129.2 900.0,132.8" fill="none" stroke="#2563eb" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="702.0" cy="157.7" r="3.5" fill="#2563eb"><title>After (20/12), 1 calls: 169 ms</title></circle>
+<circle cx="726.8" cy="155.4" r="3.5" fill="#2563eb"><title>After (20/12), 4 calls: 173 ms</title></circle>
+<circle cx="751.5" cy="139.3" r="3.5" fill="#2563eb"><title>After (20/12), 8 calls: 200 ms</title></circle>
+<circle cx="776.2" cy="129.8" r="3.5" fill="#2563eb"><title>After (20/12), 12 calls: 216 ms</title></circle>
+<circle cx="801.0" cy="129.8" r="3.5" fill="#2563eb"><title>After (20/12), 16 calls: 216 ms</title></circle>
+<circle cx="825.8" cy="131.0" r="3.5" fill="#2563eb"><title>After (20/12), 24 calls: 214 ms</title></circle>
+<circle cx="850.5" cy="131.0" r="3.5" fill="#2563eb"><title>After (20/12), 32 calls: 214 ms</title></circle>
+<circle cx="875.2" cy="129.2" r="3.5" fill="#2563eb"><title>After (20/12), 48 calls: 217 ms</title></circle>
+<circle cx="900.0" cy="132.8" r="3.5" fill="#2563eb"><title>After (20/12), 64 calls: 211 ms</title></circle>
+<text x="908.0" y="121.4" font-size="11" fill="#94a3b8" text-anchor="start" font-weight="normal">237</text>
+<text x="908.0" y="136.8" font-size="11" fill="#2563eb" text-anchor="start" font-weight="normal">211</text>
+<text x="480.0" y="290.0" font-size="11" fill="#6b7280" text-anchor="middle" font-weight="normal">simultaneous calls</text>
+</svg>
