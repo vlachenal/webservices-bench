@@ -145,6 +145,16 @@ You can consult results for my desktop configuration (Desktop Core i7 920, RAM 2
 
 You can consult the comparison between this server and its C++ implementation ([webservices-bench-cpp](https://github.com/vlachenal/webservices-bench-cpp), on PostgreSQL, with CPU and memory monitoring) [here](results-java-vs-cpp.md) (laptop, AMD Ryzen 5 5600H) and [here](results-java-vs-cpp-desktop.md) (desktop, AMD Ryzen 7 7800X3D), up to 64 simultaneous calls [here](results-java-vs-cpp-desktop-scale.md). The gain of the AnCH SQL and JSON optimizations on the C++ server is measured [here](results-cpp-anch-optimizations-desktop.md). The full comparison after the AnCH performance work is [here](results-java-vs-cpp-desktop-full.md). With more SQL connections than simultaneous calls (pools of 80 connections) [here](results-java-vs-cpp-desktop-pool80.md).
 
+Latest desktop results (2026-12-20, AnCH after its performance work), calls/s C++ / best Java mapping:
+
+| Protocol | 1 simultaneous call | 8 simultaneous calls | 16 simultaneous calls | 64 simultaneous calls |
+|---|---:|---:|---:|---:|
+| REST (JSON) | 2 069 / 1 404 (×1.47) | 12 054 / 6 309 (×1.91) | 18 232 / 6 965 (×2.62) | 17 760 / 7 012 (×2.53) |
+| Thrift | 1 809 / 1 590 (×1.14) | 11 178 / 7 177 (×1.56) | 16 083 / 8 564 (×1.88) | 16 923 / 9 025 (×1.88) |
+| Protocol Buffers | 1 859 / 1 516 (×1.23) | 10 959 / 6 506 (×1.68) | 16 081 / 7 375 (×2.18) | 15 636 / 7 522 (×2.08) |
+
+The Java server needs 995 to 1 003 MB of memory (40 to 42 MB for the C++ server) and 201 to 289 ms of CPU per 1000 calls (140 to 217 ms); the Java client 436 to 1 476 ms per 1000 calls (86 to 250 ms). With pools of 80 SQL connections, the Java stack does not change, the C++ stack reaches 20 277 calls/s in REST with 64 simultaneous calls (×2.94).
+
 ## Conclusions
 
 ### Server
